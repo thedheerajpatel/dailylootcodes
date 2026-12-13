@@ -979,6 +979,7 @@ def build_game_pages(db: dict[str, Any]) -> None:
         <span><strong>{len(active)}</strong> Active Codes</span>
         <span><strong>{len(expired)}</strong> Archived Expired</span>
         <span><a href="{html.escape(game['redeem_url'])}" target="_blank" rel="noopener noreferrer">Official Game / Redeem Portal ↗</a></span>
+        <span><button type="button" class="btn btn-secondary" data-share-btn data-share-title="{html.escape(game['name'])} Codes ({html.escape(month_year)})" data-share-url="{html.escape(canonical)}">Share Codes</button></span>
       </div>
     </section>
 
@@ -1001,6 +1002,7 @@ def build_game_pages(db: dict[str, Any]) -> None:
       <ol>
         {steps_html}
       </ol>
+      <p class="muted">Bonus: Upgrading your setup or buying mobile/PC accessories? Check <a href="https://www.amazon.in/s?k=gaming+accessories+headset&amp;tag=dheeraj141105-21" target="_blank" rel="noopener noreferrer sponsored">trending gaming gear deals on Amazon ↗</a>.</p>
     </section>
 
     <div id="ad-infeed-banner" class="ad-slot" aria-label="Advertisement"></div>

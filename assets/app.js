@@ -41,13 +41,13 @@
     });
   }
 
-  function loadExternalScript(src) {
-    if (!src) return;
+  function loadExternalScript(src, parent = document.body) {
+    if (!src || !parent) return;
     const s = document.createElement("script");
     s.src = src;
     s.async = true;
     s.dataset.cfasync = "false";
-    document.body.appendChild(s);
+    parent.appendChild(s);
   }
 
   function mountBannerSlot(slotEl, cfg) {
@@ -71,8 +71,8 @@
   }
 
   async function initAds() {
+    if (adsCfg.popunderSrc) loadExternalScript(adsCfg.popunderSrc, document.head || document.body);
     if (adsCfg.socialBarSrc) loadExternalScript(adsCfg.socialBarSrc);
-    if (adsCfg.popunderSrc) loadExternalScript(adsCfg.popunderSrc);
 
     const nativeSlot = document.getElementById("ad-native-slot");
     if (nativeSlot && adsCfg.nativeBanner && adsCfg.nativeBanner.containerId && adsCfg.nativeBanner.scriptSrc) {
@@ -276,9 +276,33 @@
     }
   }
 
+  function initShareButtons() {
+    document.addEventListener("click", async (e) => {
+      const btn = e.target.closest("[data-share-btn]");
+      if (!btn) return;
+      const title = btn.dataset.shareTitle || document.title;
+      const url = btn.dataset.shareUrl || window.location.href;
+      if (navigator.share) {
+        try {
+          await navigator.share({ title, text: `${title} — verified active codes:`, url });
+          return;
+        } catch (_) {
+          // user cancelled or fallback to clipboard
+        }
+      }
+      try {
+        await navigator.clipboard.writeText(url);
+        const prev = btn.textContent;
+        btn.textContent = "Link Copied!";
+        setTimeout(() => { btn.textContent = prev; }, 2000);
+      } catch (_) {}
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initCatalogFilters();
     initClaimDialog();
+    initShareButtons();
     hydrateClaimedButtons();
     // Defer non-critical ad script injection slightly so LCP renders immediately
     setTimeout(initAds, 350);

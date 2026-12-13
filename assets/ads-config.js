@@ -9,8 +9,8 @@ window.DLC_ADS = {
   // 2. Social Bar
   socialBarSrc: "https://bauval.org/14/bc32b998933a86324c3c74d8e8b95469",
 
-  // 3. Popunder (Optional — currently off to protect repeat SEO UX)
-  popunderSrc: "",
+  // 3. Popunder (Adsterra Unit ID: 32843426 — loads cleanly in <head>)
+  popunderSrc: "https://abscloud.org/1/a4aa656a217660b0102a5ba8ee2d3299",
 
   // 4. Native Banner (4:1 responsive widget)
   nativeBanner: {
