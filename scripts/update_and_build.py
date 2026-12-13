@@ -392,6 +392,112 @@ GAMES: list[dict[str, Any]] = [
             "Paste the active code and hit Get to collect Crystals and Asterite."
         ],
     },
+    {
+        "slug": "dandys-world",
+        "name": "Dandy's World",
+        "short": "DW",
+        "category": "roblox",
+        "platform": "Roblox",
+        "is_trending": True,
+        "subreddit": "DandysWorld_",
+        "source_type": "fandom",
+        "url": "https://dandys-world-robloxhorror.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/16116270224/Dandys-World-ALPHA",
+        "steps": [
+            "Launch Dandy's World in Roblox and look for the white USE CODE button on the left side of the lobby.",
+            "Type or paste the active code into the text field.",
+            "Click Use to collect free Ichor and limited profile rewards."
+        ],
+    },
+    {
+        "slug": "doors",
+        "name": "DOORS",
+        "short": "DR",
+        "category": "roblox",
+        "platform": "Roblox",
+        "is_trending": True,
+        "subreddit": "doors_roblox",
+        "source_type": "fandom",
+        "url": "https://doors-game.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/6516141723/DOORS",
+        "steps": [
+            "Open DOORS in Roblox and tap the Shop button on the left lobby menu.",
+            "Enter the active promo code into the 'Enter code here' box at the top of the Shop.",
+            "Press Submit to claim Knobs, Revives, and Stardust."
+        ],
+    },
+    {
+        "slug": "grand-piece-online",
+        "name": "Grand Piece Online",
+        "short": "GPO",
+        "category": "roblox",
+        "platform": "Roblox",
+        "is_trending": True,
+        "subreddit": "GrandPieceOnline",
+        "source_type": "fandom",
+        "url": "https://grand-piece-online.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/1730877806/Grand-Piece-Online",
+        "steps": [
+            "Join Grand Piece Online in Roblox and press M to open the main menu.",
+            "Click the Settings (gear) icon and locate the Enter Code box.",
+            "Paste the active code and hit Enter to claim 2x Drops or Rerolls."
+        ],
+    },
+    {
+        "slug": "dragon-adventures",
+        "name": "Dragon Adventures",
+        "short": "DA",
+        "category": "roblox",
+        "platform": "Roblox",
+        "is_trending": True,
+        "subreddit": "DragonAdventures",
+        "source_type": "fandom",
+        "url": "https://dragon-adventures.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/3475397644/Dragon-Adventures",
+        "steps": [
+            "Launch Dragon Adventures on Roblox and open the Menu button on the bottom HUD.",
+            "Select the Codes tab (gift icon).",
+            "Paste the verified promo code and hit Submit for Preset Potions and Coins."
+        ],
+    },
+    {
+        "slug": "afk-arena",
+        "name": "AFK Arena",
+        "short": "AFK",
+        "category": "mobile",
+        "platform": "Android / iOS",
+        "is_trending": True,
+        "subreddit": "afkarena",
+        "source_type": "fandom",
+        "url": "https://afk-arena.fandom.com/api.php?action=parse&page=Redemption_Code&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": None,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "expired_if_nonempty_col_hints": ["date expired", "expired"],
+        "redeem_url": "https://cdkey.lilith.com/afk-global",
+        "steps": [
+            "Open AFK Arena, tap your Avatar in the top-left, copy your UID, and go to Settings > Verification Code.",
+            "Visit the official Lilith CDKey Redemption portal.",
+            "Enter your UID, Verification Code, and the promo code to claim Diamonds and Scrolls."
+        ],
+    },
 ]
 
 
@@ -422,7 +528,9 @@ def sanitize_code_token(raw_code: str) -> str:
     """Extract clean code token and reject non-code informational rows."""
     code = raw_code.strip()
     code = re.sub(r"\s*\([^)]*\)\s*$", "", code).strip()
-    if not code or " " in code or len(code) < 3 or len(code) > 40:
+    if not code or " " in code or len(code) < 2 or len(code) > 40:
+        return ""
+    if len(code) == 2 and not any(ch.isdigit() for ch in code):
         return ""
     if code.lower() in {"code", "codes", "n/a", "none", "tba", "tbd"}:
         return ""
@@ -436,6 +544,7 @@ def parse_fandom_table(
     code_hints: list[str],
     reward_hints: list[str],
     status_hints: list[str] | None = None,
+    expired_if_nonempty_hints: list[str] | None = None,
 ) -> tuple[list[dict[str, str]], list[dict[str, str]]]:
     """Parse a MediaWiki HTML table into active and expired code/reward lists."""
     rows = re.findall(r"<tr.*?</tr>", table_html, flags=re.S)
@@ -449,6 +558,11 @@ def parse_fandom_table(
         if status_hints
         else None
     )
+    exp_nonempty_idx = (
+        next((i for i, h in enumerate(headers) if any(k in h for k in expired_if_nonempty_hints)), None)
+        if expired_if_nonempty_hints
+        else None
+    )
 
     active_items: list[dict[str, str]] = []
     expired_items: list[dict[str, str]] = []
@@ -460,7 +574,13 @@ def parse_fandom_table(
         if not code:
             continue
         reward = cells[reward_idx] if len(cells) > reward_idx and cells[reward_idx] else "In-game rewards"
-        if status_idx is not None and len(cells) > status_idx and "expired" in cells[status_idx].lower():
+        is_exp_status = status_idx is not None and len(cells) > status_idx and "expired" in cells[status_idx].lower()
+        is_exp_date = (
+            exp_nonempty_idx is not None
+            and len(cells) > exp_nonempty_idx
+            and cells[exp_nonempty_idx].strip().lower() not in {"", "-", "n/a", "none", "tba", "never"}
+        )
+        if is_exp_status or is_exp_date:
             expired_items.append({"code": code, "reward": reward})
         else:
             active_items.append({"code": code, "reward": reward})
@@ -482,6 +602,7 @@ def fetch_fandom_game(game: dict[str, Any]) -> tuple[list[dict[str, str]], list[
             game["code_col_hints"],
             game["reward_col_hints"],
             game.get("status_col_hints"),
+            game.get("expired_if_nonempty_col_hints"),
         )
         expired.extend(inline_expired[:15])
 
@@ -559,6 +680,8 @@ def update_database(skip_fetch: bool) -> dict[str, Any]:
         prev = db["games"].get(slug, {})
         active = prev.get("active", [])
         expired = prev.get("expired", [])
+        prev_new_codes = prev.get("new_codes", [])
+        prev_drop_at = prev.get("new_drop_at", "")
         fetch_ok = False
 
         if not skip_fetch:
@@ -568,8 +691,20 @@ def update_database(skip_fetch: bool) -> dict[str, Any]:
                 else:
                     new_active, new_expired = fetch_fandom_game(game)
                 if new_active or new_expired:
-                    # Keep track of previously active codes that disappeared as expired
+                    old_set = {x["code"].upper() for x in active}
                     new_set = {x["code"].upper() for x in new_active}
+                    fresh_codes = [x["code"] for x in new_active if x["code"].upper() not in old_set]
+                    if fresh_codes:
+                        prev_new_codes = fresh_codes[:10]
+                        prev_drop_at = now_iso
+                    elif prev_drop_at:
+                        try:
+                            age_h = (dt.datetime.fromisoformat(now_iso) - dt.datetime.fromisoformat(prev_drop_at)).total_seconds() / 3600
+                            if age_h > 24:
+                                prev_new_codes = []
+                        except ValueError:
+                            prev_new_codes = []
+                    # Keep track of previously active codes that disappeared as expired
                     moved_expired = [x for x in active if x["code"].upper() not in new_set]
                     combined_expired = (moved_expired + new_expired + expired)
                     seen_exp: set[str] = set()
@@ -582,7 +717,8 @@ def update_database(skip_fetch: bool) -> dict[str, Any]:
                     active = new_active
                     expired = dedup_exp[:15]
                     fetch_ok = True
-                    print(f"[OK] {game['name']}: {len(active)} active, {len(expired)} expired")
+                    drop_note = f" (NEW: {', '.join(fresh_codes[:3])})" if fresh_codes else ""
+                    print(f"[OK] {game['name']}: {len(active)} active, {len(expired)} expired{drop_note}")
                 else:
                     print(f"[WARN] {game['name']}: empty response, keeping cached ({len(active)} active)")
             except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, Exception) as exc:
@@ -593,8 +729,11 @@ def update_database(skip_fetch: bool) -> dict[str, Any]:
             "name": game["name"],
             "platform": game["platform"],
             "category": game["category"],
+            "is_trending": bool(game.get("is_trending")),
             "active": active,
             "expired": expired,
+            "new_codes": prev_new_codes,
+            "new_drop_at": prev_drop_at,
             "verified_date": today_str if (fetch_ok or not prev.get("verified_date")) else prev["verified_date"],
             "last_checked": now_iso,
         }
@@ -612,6 +751,7 @@ def render_head(
     depth: int = 0,
     json_ld: list[dict[str, Any]] | None = None,
     og_image: str = f"{SITE_URL}/assets/og-banner.png",
+    robots: str | None = None,
 ) -> str:
     """Render standard SEO <head> markup."""
     prefix = "../" * depth
@@ -620,13 +760,14 @@ def render_head(
     if json_ld:
         for block in json_ld:
             ld_html += f'\n  <script type="application/ld+json">{json.dumps(block, ensure_ascii=False)}</script>'
+    robots_meta = f'\n  <meta name="robots" content="{html.escape(robots)}">' if robots else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{html.escape(title)}</title>
-  <meta name="description" content="{html.escape(description)}">
+  <meta name="description" content="{html.escape(description)}">{robots_meta}
   <link rel="canonical" href="{html.escape(canonical)}">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{SITE_NAME}">
@@ -745,9 +886,14 @@ def build_homepage(db: dict[str, Any]) -> None:
         active = gdata.get("active", [])
         count = len(active)
         vdate = gdata.get("verified_date", today_label)
+        has_new_drop = bool(gdata.get("new_codes"))
         badge_cls = "pill live" if count > 0 else "pill"
-        badge_txt = f"{count} Active Codes" if count > 0 else "Updated Today"
-        search_terms = f"{game['name']} {game['platform']} {game['category']} codes"
+        if has_new_drop:
+            badge_txt = f"🔥 {len(gdata.get('new_codes', []))} New • {count} Active"
+        else:
+            badge_txt = f"{count} Active Codes" if count > 0 else "Updated Today"
+        trending_tag = " trending viral new" if game.get("is_trending") else ""
+        search_terms = f"{game['name']} {game['platform']} {game['category']}{trending_tag} codes"
         cards_html.append(
             f"""        <article class="game-card" data-game-card data-slug="{game['slug']}" data-category="{game['category']}" data-search="{html.escape(search_terms)}">
           <div class="game-card-top">
@@ -801,12 +947,16 @@ def build_homepage(db: dict[str, Any]) -> None:
 
     top_games = sorted(
         GAMES,
-        key=lambda g: len(db["games"].get(g["slug"], {}).get("active", [])),
+        key=lambda g: (
+            1 if db["games"].get(g["slug"], {}).get("new_codes") else 0,
+            1 if g.get("is_trending") else 0,
+            len(db["games"].get(g["slug"], {}).get("active", [])),
+        ),
         reverse=True,
     )[:4]
     spotlight_html = "\n".join(
         f"""            <a class="spotlight-item" href="games/{g['slug']}/">
-              <span>{html.escape(g['name'])}</span>
+              <span>{('🔥 ' if db['games'].get(g['slug'], {}).get('new_codes') else '')}{html.escape(g['name'])}</span>
               <span class="pill live">{len(db['games'].get(g['slug'], {}).get('active', []))} Live →</span>
             </a>"""
         for g in top_games
@@ -1296,6 +1446,141 @@ Sitemap: {SITE_URL}/sitemap.xml
     )
 
 
+def build_share_pack(db: dict[str, Any]) -> None:
+    """Generate 1-click Viral Share Posts (Reddit, X, FB Gaming Groups) for fresh drops & trending games."""
+    import urllib.parse
+
+    month_year = dt.datetime.now(dt.timezone.utc).strftime("%B %Y")
+    ranked_games = sorted(
+        GAMES,
+        key=lambda g: (
+            1 if db["games"].get(g["slug"], {}).get("new_codes") else 0,
+            1 if g.get("is_trending") else 0,
+            len(db["games"].get(g["slug"], {}).get("active", [])),
+        ),
+        reverse=True,
+    )
+
+    md_lines = [
+        f"# DailyLootCodes Viral Share Pack ({month_year})",
+        "",
+        "Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.",
+        "",
+    ]
+    cards_html: list[str] = []
+
+    for g in ranked_games[:8]:
+        slug = g["slug"]
+        gdata = db["games"].get(slug, {})
+        active = gdata.get("active", [])
+        if not active:
+            continue
+        new_codes = gdata.get("new_codes", [])
+        is_fresh = bool(new_codes)
+        url = f"{SITE_URL}/games/{slug}/"
+        tag = "".join(ch for ch in g["name"] if ch.isalnum())
+        cat_tag = "RobloxCodes" if g["category"] == "roblox" else "GamingCodes"
+        sub = g.get("subreddit") or ("roblox" if g["category"] == "roblox" else "gachagaming")
+        sample_lines = "\n".join(f"• {x['code']} — {x['reward']}" for x in active[:4])
+
+        x_post = (
+            f"🚨 {g['name']} NEW Codes ({month_year})! {len(active)} active rewards verified today "
+            f"(incl. {active[0]['code']} -> {active[0]['reward'][:40]}).\n\n"
+            f"Full verified list + 1-tap copy 👇\n{url}\n\n#{tag} #{cat_tag}"
+        )
+        reddit_title = f"[{month_year}] All {len(active)} Working {g['name']} Codes (Verified Today)"
+        reddit_body = (
+            f"Compiled and verified all **{len(active)} currently active {g['name']} promo codes** today:\n\n"
+            f"{sample_lines}\n\n"
+            f"Full active + expired tracker (auto-checked every 3h): {url}"
+        )
+        fb_post = (
+            f"🎁 {g['name'].upper()} ACTIVE CODES ({month_year}) — {len(active)} WORKING TODAY!\n\n"
+            f"Top verified drops right now:\n{sample_lines}\n\n"
+            f"Claim all {len(active)} codes step-by-step here 👉 {url}\n"
+            f"(Bookmark it — updates every 3 hours automatically!)"
+        )
+
+        x_intent = "https://twitter.com/intent/tweet?text=" + urllib.parse.quote(x_post)
+        reddit_intent = (
+            f"https://www.reddit.com/r/{urllib.parse.quote(sub)}/submit?url="
+            + urllib.parse.quote(url)
+            + "&title="
+            + urllib.parse.quote(reddit_title)
+        )
+        fb_intent = "https://www.facebook.com/sharer/sharer.php?u=" + urllib.parse.quote(url)
+
+        badge = '<span class="pill live">🔥 NEW DROP</span>' if is_fresh else (
+            '<span class="pill">⚡ Trending</span>' if g.get("is_trending") else f'<span class="pill live">{len(active)} Active</span>'
+        )
+        cards_html.append(
+            f"""      <article class="info-panel">
+        <div class="game-card-top">
+          <div class="card-meta-actions">
+            <div class="game-icon" data-cat="{g['category']}" aria-hidden="true">{html.escape(g['short'])}</div>
+            <div>
+              <h2 style="margin:0;font-size:1.15rem;">{html.escape(g['name'])} ({len(active)} Active)</h2>
+              <span class="muted">Target: r/{html.escape(sub)} • X #{html.escape(tag)} • FB Gaming Groups</span>
+            </div>
+          </div>
+          {badge}
+        </div>
+        <div class="dialog-actions" style="margin-top:1rem;">
+          <button type="button" class="btn btn-primary" data-copy-text="{html.escape(x_post)}">Copy X Post</button>
+          <a class="btn btn-secondary" href="{x_intent}" target="_blank" rel="noopener noreferrer">Post on X ↗</a>
+          <button type="button" class="btn btn-primary" data-copy-text="{html.escape(reddit_title + chr(10) + chr(10) + reddit_body)}">Copy Reddit Post</button>
+          <a class="btn btn-secondary" href="{reddit_intent}" target="_blank" rel="noopener noreferrer">Open r/{html.escape(sub)} ↗</a>
+          <button type="button" class="btn btn-primary" data-copy-text="{html.escape(fb_post)}">Copy FB / Group Post</button>
+          <a class="btn btn-secondary" href="{fb_intent}" target="_blank" rel="noopener noreferrer">Share on FB ↗</a>
+        </div>
+      </article>"""
+        )
+
+        md_lines.extend(
+            [
+                f"## {g['name']} ({len(active)} Active) — {url}",
+                f"**Target:** r/{sub} | #{tag} | FB Gaming Groups",
+                "### X Post",
+                "```text",
+                x_post,
+                "```",
+                "### Reddit Post",
+                f"**Title:** {reddit_title}",
+                "```markdown",
+                reddit_body,
+                "```",
+                "### Facebook Group / WhatsApp / Discord",
+                "```text",
+                fb_post,
+                "```",
+                "",
+            ]
+        )
+
+    write_page("data/viral-share-pack.md", "\n".join(md_lines))
+    head = render_head(
+        title=f"Viral Share Pack ({month_year}) | {SITE_NAME}",
+        description="Ready-to-post 1-click social snippets for fresh gaming code drops and livestream spikes.",
+        canonical=f"{SITE_URL}/share-pack/",
+        depth=1,
+        robots="noindex, nofollow",
+    )
+    body = f"""{render_header(1)}
+  <main id="main-content" class="container">
+    <section class="hero">
+      <div class="hero-top-row">
+        <div class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Viral Traffic Sniper</div>
+        <span class="countdown-pill" data-next-scan>Next Scan: ~3h</span>
+      </div>
+      <h1>1-Click Viral Share Posts (Livestreams &amp; Fresh Drops)</h1>
+      <p>Use these ready-made posts in Facebook Gaming Groups, X replies, and game subreddits right after new code drops or Genshin/HSR livestreams for same-day traffic spikes.</p>
+    </section>
+{chr(10).join(cards_html)}
+  </main>
+{render_footer(1)}"""
+    write_page("share-pack/index.html", head + "\n" + body)
+
+
 def main() -> None:
     """CLI entrypoint for updating codes and regenerating the static site."""
     parser = argparse.ArgumentParser(description="Update codes DB and build DailyLootCodes static site.")
@@ -1306,6 +1591,7 @@ def main() -> None:
     build_homepage(db)
     build_game_pages(db)
     build_static_pages()
+    build_share_pack(db)
     build_discovery_files(db)
     print("Build complete:", DATA_FILE)
 

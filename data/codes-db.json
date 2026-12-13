@@ -1,11 +1,12 @@
 {
-  "updated_at": "2026-12-13T17:55:06+00:00",
+  "updated_at": "2026-12-13T18:02:26+00:00",
   "games": {
     "blox-fruits": {
       "slug": "blox-fruits",
       "name": "Blox Fruits",
       "platform": "Roblox",
       "category": "roblox",
+      "is_trending": false,
       "active": [
         {
           "code": "EASTEREXP",
@@ -166,14 +167,17 @@
           "reward": "20 minutes of 2x Experience"
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "dress-to-impress": {
       "slug": "dress-to-impress",
       "name": "Dress To Impress",
       "platform": "Roblox",
       "category": "roblox",
+      "is_trending": false,
       "active": [
         {
           "code": "SNOWBALL",
@@ -242,14 +246,17 @@
           "reward": "Belala's Jacket"
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "fisch": {
       "slug": "fisch",
       "name": "Fisch",
       "platform": "Roblox",
       "category": "roblox",
+      "is_trending": false,
       "active": [
         {
           "code": "Happy2ndYear",
@@ -362,14 +369,17 @@
           "reward": "Dripstone Collapse Totem Skin for Tidemourner (Flamemourner) Halo (Snowflake) 500C$"
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "anime-vanguards": {
       "slug": "anime-vanguards",
       "name": "Anime Vanguards",
       "platform": "Roblox",
       "category": "roblox",
+      "is_trending": false,
       "active": [
         {
           "code": "BugDemonAttacked",
@@ -413,14 +423,17 @@
         }
       ],
       "expired": [],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "blue-lock-rivals": {
       "slug": "blue-lock-rivals",
       "name": "Blue Lock: Rivals",
       "platform": "Roblox",
       "category": "roblox",
+      "is_trending": false,
       "active": [
         {
           "code": "UBERSTAKEOVER",
@@ -497,14 +510,17 @@
           "reward": "In-game rewards"
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "bee-swarm-simulator": {
       "slug": "bee-swarm-simulator",
       "name": "Bee Swarm Simulator",
       "platform": "Roblox",
       "category": "roblox",
+      "is_trending": false,
       "active": [
         {
           "code": "FOURtunate",
@@ -621,14 +637,17 @@
           "reward": "Baby Love Mushroom Field Icon Mushroom Field Boost Sunflower Field Icon Sunflower Field Boost Dandelion Field Icon Dandelion Field Boost Blue Flower Field Icon Blue Flower Field Boost Royal Jelly 1 Ro"
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "anime-defenders": {
       "slug": "anime-defenders",
       "name": "Anime Defenders",
       "platform": "Roblox",
       "category": "roblox",
+      "is_trending": false,
       "active": [
         {
           "code": "merrychristmas",
@@ -801,14 +820,17 @@
           "reward": "250 Gems"
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "genshin-impact": {
       "slug": "genshin-impact",
       "name": "Genshin Impact",
       "platform": "PC / Mobile / Console",
       "category": "gacha",
+      "is_trending": false,
       "active": [
         {
           "code": "PJ2KEBRAYSRM",
@@ -921,14 +943,17 @@
           "reward": "Expired promo reward"
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "honkai-star-rail": {
       "slug": "honkai-star-rail",
       "name": "Honkai: Star Rail",
       "platform": "PC / Mobile / PS5",
       "category": "gacha",
+      "is_trending": false,
       "active": [
         {
           "code": "STARRAILGIFT",
@@ -1041,14 +1066,17 @@
           "reward": "In-game rewards"
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "zenless-zone-zero": {
       "slug": "zenless-zone-zero",
       "name": "Zenless Zone Zero",
       "platform": "PC / Mobile / PS5",
       "category": "gacha",
+      "is_trending": false,
       "active": [
         {
           "code": "ZENLESSGIFT",
@@ -1129,14 +1157,17 @@
           "reward": "Expired promo reward"
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "wuthering-waves": {
       "slug": "wuthering-waves",
       "name": "Wuthering Waves",
       "platform": "PC / Mobile / PS5",
       "category": "gacha",
+      "is_trending": false,
       "active": [
         {
           "code": "NEWFEDERATION",
@@ -1217,14 +1248,17 @@
           "reward": "Astrite 100 Premium Tuner 20 Advanced Sealed Tube 5"
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "cookie-run-kingdom": {
       "slug": "cookie-run-kingdom",
       "name": "Cookie Run: Kingdom",
       "platform": "Android / iOS / PC",
       "category": "mobile",
+      "is_trending": false,
       "active": [
         {
           "code": "CRKINTAIWAN2026",
@@ -1264,14 +1298,17 @@
         }
       ],
       "expired": [],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "shindo-life": {
       "slug": "shindo-life",
       "name": "Shindo Life",
       "platform": "Roblox",
       "category": "roblox",
+      "is_trending": false,
       "active": [
         {
           "code": "6Years0fSHINDOLIFE!",
@@ -1392,14 +1429,17 @@
           "reward": "10,000 Rell Coins and 100 Spins"
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "blade-ball": {
       "slug": "blade-ball",
       "name": "Blade Ball",
       "platform": "Roblox",
       "category": "roblox",
+      "is_trending": false,
       "active": [
         {
           "code": "RAMADAN",
@@ -1516,14 +1556,17 @@
           "reward": "Enter this code to get a Tournament Ticket ."
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "sols-rng": {
       "slug": "sols-rng",
       "name": "Sol's RNG",
       "platform": "Roblox",
       "category": "roblox",
+      "is_trending": false,
       "active": [
         {
           "code": "AdominAbuse",
@@ -1596,14 +1639,17 @@
           "reward": "15,000 Coin"
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "fruit-battlegrounds": {
       "slug": "fruit-battlegrounds",
       "name": "Fruit Battlegrounds",
       "platform": "Roblox",
       "category": "roblox",
+      "is_trending": false,
       "active": [
         {
           "code": "YOO1M110K!",
@@ -1611,14 +1657,17 @@
         }
       ],
       "expired": [],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "tower-defense-simulator": {
       "slug": "tower-defense-simulator",
       "name": "Tower Defense Simulator",
       "platform": "Roblox",
       "category": "roblox",
+      "is_trending": false,
       "active": [
         {
           "code": "1MILCOMMUNITY",
@@ -1691,14 +1740,17 @@
           "reward": "Gem 100"
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "anime-adventures": {
       "slug": "anime-adventures",
       "name": "Anime Adventures",
       "platform": "Roblox",
       "category": "roblox",
+      "is_trending": false,
       "active": [
         {
           "code": "2MILLIONFAVES",
@@ -1775,14 +1827,17 @@
           "reward": "Gems 500 Gems 500 Gems"
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "all-star-tower-defense": {
       "slug": "all-star-tower-defense",
       "name": "All Star Tower Defense",
       "platform": "Roblox",
       "category": "roblox",
+      "is_trending": false,
       "active": [
         {
           "code": "anniversarypreparation3",
@@ -1883,14 +1938,17 @@
           "reward": "Outdated"
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
     },
     "honkai-impact-3rd": {
       "slug": "honkai-impact-3rd",
       "name": "Honkai Impact 3rd",
       "platform": "PC / Mobile",
       "category": "gacha",
+      "is_trending": false,
       "active": [
         {
           "code": "SEEYOU2027",
@@ -1987,8 +2045,593 @@
           "reward": "Raven's Birthday Event"
         }
       ],
+      "new_codes": [],
+      "new_drop_at": "",
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:55:06+00:00"
+      "last_checked": "2026-12-13T18:02:26+00:00"
+    },
+    "dandys-world": {
+      "slug": "dandys-world",
+      "name": "Dandy's World",
+      "platform": "Roblox",
+      "category": "roblox",
+      "is_trending": true,
+      "active": [
+        {
+          "code": "ICHOR",
+          "reward": "50 Ichor"
+        },
+        {
+          "code": "AD2026",
+          "reward": "\"American Dream 2026\" Profile Print"
+        }
+      ],
+      "expired": [
+        {
+          "code": "ONETHOUSAND",
+          "reward": "50 Ichor"
+        },
+        {
+          "code": "TENMILLION",
+          "reward": "150 Ichor"
+        },
+        {
+          "code": "FIFTYMILLION",
+          "reward": "August 28, 2024"
+        },
+        {
+          "code": "HUNDREDMILLION",
+          "reward": "September 5, 2024"
+        },
+        {
+          "code": "2HUNDREDMILLION",
+          "reward": "October 5, 2024"
+        },
+        {
+          "code": "SKINTICKET",
+          "reward": "1500 Ichor"
+        },
+        {
+          "code": "300K",
+          "reward": "150 Ichor"
+        },
+        {
+          "code": "1BILLION",
+          "reward": "150 Ornaments"
+        },
+        {
+          "code": "FESTIVEGIFT",
+          "reward": "February 10, 2025"
+        },
+        {
+          "code": "APRIL1",
+          "reward": "Colorful April Yatta Skin"
+        },
+        {
+          "code": "EASTER2025",
+          "reward": "100 Baskets"
+        },
+        {
+          "code": "HAPPYHALLOWEEN",
+          "reward": "600 Pumpkins"
+        },
+        {
+          "code": "SPOOKYSEASON",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "RESEARCHMOBILE",
+          "reward": "Research-mobile Rodger Skin"
+        },
+        {
+          "code": "QoM",
+          "reward": "\"Queens of Mischief\" Sticker"
+        }
+      ],
+      "new_codes": [
+        "ICHOR",
+        "AD2026"
+      ],
+      "new_drop_at": "2026-12-13T18:01:14+00:00",
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T18:02:26+00:00"
+    },
+    "doors": {
+      "slug": "doors",
+      "name": "DOORS",
+      "platform": "Roblox",
+      "category": "roblox",
+      "is_trending": true,
+      "active": [
+        {
+          "code": "8B",
+          "reward": "Stardust 20, Knobs 800 and Revives 1"
+        },
+        {
+          "code": "PROTOCOL",
+          "reward": "Stardust 20"
+        },
+        {
+          "code": "PATHSWAP",
+          "reward": "Stardust 1"
+        },
+        {
+          "code": "REPRESSED",
+          "reward": "Stardust 10"
+        },
+        {
+          "code": "LAZYDEVS",
+          "reward": "Knobs 50"
+        },
+        {
+          "code": "3RD",
+          "reward": "Knobs 33"
+        },
+        {
+          "code": "SCREECHSUCKS",
+          "reward": "Knobs 25"
+        },
+        {
+          "code": "8BITRYAN",
+          "reward": "Knobs 5"
+        },
+        {
+          "code": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "reward": "Knobs 5"
+        },
+        {
+          "code": "DANTDM",
+          "reward": "Knobs 5"
+        },
+        {
+          "code": "ISHOWSPEED",
+          "reward": "Knobs 5"
+        },
+        {
+          "code": "KREEKCRAFT",
+          "reward": "Knobs 5"
+        },
+        {
+          "code": "LORE",
+          "reward": "Knobs 5"
+        },
+        {
+          "code": "PENGUINZ0",
+          "reward": "Knobs 5"
+        },
+        {
+          "code": "THINKNOODLES",
+          "reward": "Knobs 5"
+        },
+        {
+          "code": "XQC",
+          "reward": "Knobs 5"
+        },
+        {
+          "code": "41",
+          "reward": "Knobs 5"
+        },
+        {
+          "code": "54",
+          "reward": "Knobs 5"
+        },
+        {
+          "code": "67",
+          "reward": "Knobs 5"
+        },
+        {
+          "code": "CRUSADERS",
+          "reward": "Stardust 5"
+        }
+      ],
+      "expired": [
+        {
+          "code": "TEST",
+          "reward": "Knobs 1"
+        },
+        {
+          "code": "100MVISITS",
+          "reward": "Knobs 100 and Revives 1"
+        },
+        {
+          "code": "LOOKBEHINDYOU",
+          "reward": "Knobs 25"
+        },
+        {
+          "code": "PSST",
+          "reward": "Knobs 25"
+        },
+        {
+          "code": "500MVISITS",
+          "reward": "Knobs 100 and Revives 1"
+        },
+        {
+          "code": "ONEBILLIONVISITS",
+          "reward": "Knobs 100, Revives 1, and Knob Boost 1"
+        },
+        {
+          "code": "SORRYFORDELAY",
+          "reward": "Knobs 100 and Revives 1"
+        },
+        {
+          "code": "SORRYBOUTTHAT",
+          "reward": "Knobs 100 and Revives 1"
+        },
+        {
+          "code": "2BILLIONVISITS",
+          "reward": "Knobs 100, Revives 1, and Knob Boost 1"
+        },
+        {
+          "code": "THREE",
+          "reward": "Knobs 133, Revives 1, and Knob Boost 1"
+        },
+        {
+          "code": "4B",
+          "reward": "Knobs 144, and Revives 1"
+        },
+        {
+          "code": "THEHUNT",
+          "reward": "Revives 1"
+        },
+        {
+          "code": "5B",
+          "reward": "Knobs 105 and Revives 1"
+        },
+        {
+          "code": "SIX2025",
+          "reward": "Knobs 100 and Revives 1"
+        },
+        {
+          "code": "1000",
+          "reward": "Knobs 100"
+        }
+      ],
+      "new_codes": [
+        "8B",
+        "PROTOCOL",
+        "PATHSWAP",
+        "REPRESSED",
+        "LAZYDEVS",
+        "3RD",
+        "SCREECHSUCKS",
+        "8BITRYAN",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "DANTDM"
+      ],
+      "new_drop_at": "2026-12-13T18:01:14+00:00",
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T18:02:26+00:00"
+    },
+    "grand-piece-online": {
+      "slug": "grand-piece-online",
+      "name": "Grand Piece Online",
+      "platform": "Roblox",
+      "category": "roblox",
+      "is_trending": true,
+      "active": [
+        {
+          "code": "ILOVEGPO_5",
+          "reward": "3x Tailor Voucher"
+        },
+        {
+          "code": "FREE_Drops10",
+          "reward": "1 day of 2x drop rate"
+        },
+        {
+          "code": "FREE_EXP8",
+          "reward": "3 days of 2x EXP"
+        }
+      ],
+      "expired": [
+        {
+          "code": "5FREETAILORVOUCHERS_2",
+          "reward": "5 Tailor Voucher"
+        },
+        {
+          "code": "5FREETAILORVOUCHERS",
+          "reward": "5 Tailor Voucher"
+        },
+        {
+          "code": "ANOTHER3FREETAILORVOUCHERS!",
+          "reward": "3 Tailor Voucher"
+        },
+        {
+          "code": "3FREETAILORVOUCHERS!",
+          "reward": "3 Tailor Voucher"
+        },
+        {
+          "code": "CupidQueenDrops",
+          "reward": "72 hour 2x drop"
+        },
+        {
+          "code": "CupidQueenEXP",
+          "reward": "72 hour 2x exp"
+        },
+        {
+          "code": "RumblingDelay_1",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "RumblingDelay_2",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "RumblingDelay_3",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "ValentinesSoon_1",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "ValentinesSoon_2",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "HAPPYNEWYEARS2026_1",
+          "reward": "72 hour 2x drop"
+        },
+        {
+          "code": "HAPPYNEWYEARS2026_2",
+          "reward": "72 hour 2x exp"
+        },
+        {
+          "code": "MERRYCHRISTMAS2025_1",
+          "reward": "48 hour 2x drop"
+        },
+        {
+          "code": "MERRYCHRISTMAS2025_2",
+          "reward": "48 hour 2x exp"
+        }
+      ],
+      "new_codes": [
+        "ILOVEGPO_5",
+        "FREE_Drops10",
+        "FREE_EXP8"
+      ],
+      "new_drop_at": "2026-12-13T18:01:14+00:00",
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T18:02:26+00:00"
+    },
+    "dragon-adventures": {
+      "slug": "dragon-adventures",
+      "name": "Dragon Adventures",
+      "platform": "Roblox",
+      "category": "roblox",
+      "is_trending": true,
+      "active": [
+        {
+          "code": "AESubRealm",
+          "reward": "1 Subrealm Preset Potion"
+        },
+        {
+          "code": "Fluffy",
+          "reward": "1 FluffyTSG Preset Potion"
+        },
+        {
+          "code": "Galifran",
+          "reward": "1 Galifran Preset Potion"
+        },
+        {
+          "code": "Justyblox",
+          "reward": "1 Justyblox Preset Potion"
+        },
+        {
+          "code": "Shamewing",
+          "reward": "1 Shamewing Preset Potion"
+        },
+        {
+          "code": "SeasonXP3",
+          "reward": "1,500 Season Pass EXP"
+        }
+      ],
+      "expired": [
+        {
+          "code": "SeasonXP",
+          "reward": "1,500 Season Pass EXP"
+        },
+        {
+          "code": "100ktiktok",
+          "reward": "2 Spin Tokens"
+        },
+        {
+          "code": "100ktwitter",
+          "reward": "1 Favourites Theme Potion"
+        },
+        {
+          "code": "1bilvisits",
+          "reward": "1 Billion Theme Potion"
+        },
+        {
+          "code": "20k2020",
+          "reward": "2,500 Coins"
+        },
+        {
+          "code": "b0nd",
+          "reward": "1 Color Shuffle Potion"
+        },
+        {
+          "code": "BERRIES",
+          "reward": "Juniper Berries"
+        },
+        {
+          "code": "BRIGHT",
+          "reward": "15 Glowing Mushrooms"
+        },
+        {
+          "code": "Bunny",
+          "reward": "50 Bunnies"
+        },
+        {
+          "code": "CARROT",
+          "reward": "50 Carrot Cakes"
+        },
+        {
+          "code": "CELESTIAL",
+          "reward": "50 Meteor Shards"
+        },
+        {
+          "code": "CREEPY",
+          "reward": "30 Bats"
+        },
+        {
+          "code": "DA7THBIRTHDAY",
+          "reward": "1 Party Trait Potion 1 Sonar Studios Party Hat 10,000 Alchemy Elixir"
+        },
+        {
+          "code": "DA7THBIRTHDAY2",
+          "reward": "1 Party Trait Potion 1 Sonar Studios Party Hat 100 Alchemy Elixir"
+        },
+        {
+          "code": "DAValentines",
+          "reward": "1 Heart Preset Potion"
+        }
+      ],
+      "new_codes": [
+        "AESubRealm",
+        "Fluffy",
+        "Galifran",
+        "Justyblox",
+        "Shamewing",
+        "SeasonXP3"
+      ],
+      "new_drop_at": "2026-12-13T18:01:14+00:00",
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T18:02:26+00:00"
+    },
+    "afk-arena": {
+      "slug": "afk-arena",
+      "name": "AFK Arena",
+      "platform": "Android / iOS",
+      "category": "mobile",
+      "is_trending": true,
+      "active": [
+        {
+          "code": "misevj66yi",
+          "reward": "60 Rare Hero Soulstones , 500 Diamonds , & 5 Common Hero Scrolls"
+        },
+        {
+          "code": "afk888",
+          "reward": "300 Diamonds , 20,000 Gold , and 100 Hero's Essence"
+        },
+        {
+          "code": "uf4shqjngq",
+          "reward": "30 Common Hero Scrolls"
+        },
+        {
+          "code": "talene2022",
+          "reward": "300 Diamonds and 300K Gold"
+        },
+        {
+          "code": "i4hhzxxvj7",
+          "reward": "120 Rare Hero Soulstones, 60 Elite Hero Soulstones, XP & Dust Chests"
+        },
+        {
+          "code": "i43a5pk3jw",
+          "reward": "60 Elite Soulstones , 600 Diamonds , 24-hour worth of Gold ."
+        },
+        {
+          "code": "i4musq8dr6",
+          "reward": "1000 Diamonds + 10 Summon Scrolls"
+        },
+        {
+          "code": "jinsuo666",
+          "reward": "5 Large Crates of Hero EXP (8 Hours) , 500 Diamonds , 5 Large Crates of Gold (8 Hours) , and 5 Large Crates of Hero's Essence (8 Hours)"
+        },
+        {
+          "code": "iybkiwausg",
+          "reward": "500 Diamonds"
+        },
+        {
+          "code": "ithg8qup87",
+          "reward": "10 Time Emblems"
+        },
+        {
+          "code": "x7vxbnice7",
+          "reward": "300 Diamonds and 20 Elite Soulstones"
+        },
+        {
+          "code": "am2fc6hqmj",
+          "reward": "300 Diamonds and 20 Elite Soulstones"
+        }
+      ],
+      "expired": [
+        {
+          "code": "7r3bbdqth2",
+          "reward": "300 Diamonds and 20 Elite Hero Soulstones"
+        },
+        {
+          "code": "76shwcv6e4",
+          "reward": "300 Diamonds and 10 Elite Hero Soulstones"
+        },
+        {
+          "code": "g8jv646a3y",
+          "reward": "200 Diamonds"
+        },
+        {
+          "code": "christmas2018",
+          "reward": "Unknown"
+        },
+        {
+          "code": "happynewyear2019",
+          "reward": "2019 Diamonds"
+        },
+        {
+          "code": "AFKLAUNCH",
+          "reward": "5 Fortuitous Hourglass , 13 Hero Scrolls , and 100K Gold"
+        },
+        {
+          "code": "2019mothersday",
+          "reward": "500 Diamonds"
+        },
+        {
+          "code": "DADISAFK2019",
+          "reward": "500 Diamonds"
+        },
+        {
+          "code": "j8wspdd8rk",
+          "reward": "1000 Diamonds , 120 Rare Hero Soulstones , and 10 Elite Hero Soulstones"
+        },
+        {
+          "code": "JENRMB3N3A",
+          "reward": "500 Diamonds , 5 Hero Scrolls , and 60 Rare Hero Soulstones"
+        },
+        {
+          "code": "m6h4wepz7u",
+          "reward": "A free copy of Gwyneth"
+        },
+        {
+          "code": "Thanksgiving2019",
+          "reward": "300 Diamonds and 60 Elite Hero Soulstones"
+        },
+        {
+          "code": "pqgeimc6da",
+          "reward": "300 Diamonds"
+        },
+        {
+          "code": "afknewyear2020",
+          "reward": "300 Diamonds and 60 Elite Hero Soulstones"
+        },
+        {
+          "code": "1fanfengshun",
+          "reward": "188 Diamonds and 4 Gold Boosters"
+        }
+      ],
+      "new_codes": [
+        "misevj66yi",
+        "afk888",
+        "uf4shqjngq",
+        "talene2022",
+        "i4hhzxxvj7",
+        "i43a5pk3jw",
+        "i4musq8dr6",
+        "jinsuo666",
+        "iybkiwausg",
+        "ithg8qup87"
+      ],
+      "new_drop_at": "2026-12-13T18:01:14+00:00",
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T18:02:26+00:00"
     }
   }
 }

@@ -467,6 +467,20 @@
         setTimeout(() => { btn.textContent = prev; }, 2000);
       } catch (_) {}
     });
+
+    document.addEventListener("click", async (e) => {
+      const btn = e.target.closest("[data-copy-text]");
+      if (!btn) return;
+      const payload = btn.dataset.copyText || "";
+      if (!payload) return;
+      try {
+        await navigator.clipboard.writeText(payload);
+        const prev = btn.textContent;
+        btn.textContent = "Copied!";
+        showToast("Copied post to clipboard!");
+        setTimeout(() => { btn.textContent = prev; }, 2000);
+      } catch (_) {}
+    });
   }
 
   document.addEventListener("DOMContentLoaded", () => {
