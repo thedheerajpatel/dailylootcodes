@@ -71,12 +71,17 @@ def render_short_frame(game: dict, out_png: Path) -> None:
 
 
 def encode_mp4(frame_png: Path, out_mp4: Path, seconds: int = 8) -> None:
-    """Encode a crisp 1080x1920 vertical loop MP4 with subtle zoom motion."""
+    """Encode a crisp 1080x1920 vertical loop MP4 with silent AAC audio & faststart for YT/IG/FB."""
     cmd = [
-        "ffmpeg", "-y", "-loop", "1", "-i", str(frame_png),
+        "ffmpeg", "-y",
+        "-loop", "1", "-i", str(frame_png),
+        "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
         "-t", str(seconds),
+        "-shortest",
         "-vf", "scale=1080:1920,format=yuv420p",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
+        "-c:v", "libx264", "-profile:v", "high", "-level", "4.1",
+        "-preset", "veryfast", "-crf", "22",
+        "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2",
         "-movflags", "+faststart",
         str(out_mp4),
     ]
