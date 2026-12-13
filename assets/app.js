@@ -4,6 +4,31 @@
   const adsCfg = window.DLC_ADS || {};
   const DIRECT_LINK_KEY = "dlc_last_dl_ts";
   const CLAIMED_CODES_KEY = "dlc_claimed_codes_v1";
+  const FAV_GAMES_KEY = "dlc_fav_games_v1";
+  let toastTimer = null;
+
+  function showToast(msg) {
+    const el = document.getElementById("dlc-toast");
+    if (!el || !msg) return;
+    el.textContent = msg;
+    el.classList.add("is-visible");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove("is-visible"), 2400);
+  }
+
+  function getFavSet() {
+    try {
+      return new Set(JSON.parse(localStorage.getItem(FAV_GAMES_KEY) || "[]"));
+    } catch (_) {
+      return new Set();
+    }
+  }
+
+  function saveFavSet(s) {
+    try {
+      localStorage.setItem(FAV_GAMES_KEY, JSON.stringify([...s].slice(0, 60)));
+    } catch (_) {}
+  }
 
   function getClaimedSet() {
     try {
@@ -13,18 +38,39 @@
     }
   }
 
+  function updateGameProgress() {
+    const label = document.getElementById("claim-progress-label");
+    const bar = document.getElementById("claim-progress-bar");
+    const rowBtns = Array.from(document.querySelectorAll("[data-code-row] [data-claim-btn]"));
+    if (!label || !bar || !rowBtns.length) return;
+    const claimed = getClaimedSet();
+    const total = rowBtns.length;
+    const done = rowBtns.filter((b) => claimed.has(b.dataset.code || "")).length;
+    const pct = Math.round((done / total) * 100);
+    label.textContent = `${done} / ${total} Codes Claimed (${pct}%)`;
+    bar.style.width = `${pct}%`;
+
+    const toggle = document.querySelector("[data-unclaimed-toggle]");
+    const hideClaimed = toggle && toggle.getAttribute("aria-pressed") === "true";
+    for (const btn of rowBtns) {
+      const row = btn.closest("[data-code-row]");
+      if (row) row.hidden = Boolean(hideClaimed && claimed.has(btn.dataset.code || ""));
+    }
+  }
+
   function markCodeClaimed(code) {
     if (!code) return;
     try {
       const s = getClaimedSet();
       s.add(code);
-      localStorage.setItem(CLAIMED_CODES_KEY, JSON.stringify([...s].slice(-200)));
+      localStorage.setItem(CLAIMED_CODES_KEY, JSON.stringify([...s].slice(-300)));
       document.querySelectorAll("[data-claim-btn]").forEach((btn) => {
         if (btn.dataset.code === code) {
           btn.textContent = "Claimed ✓";
           btn.classList.add("is-claimed");
         }
       });
+      updateGameProgress();
     } catch (_) {
       // ignore storage errors
     }
@@ -32,13 +78,13 @@
 
   function hydrateClaimedButtons() {
     const claimed = getClaimedSet();
-    if (!claimed.size) return;
     document.querySelectorAll("[data-claim-btn]").forEach((btn) => {
       if (claimed.has(btn.dataset.code || "")) {
         btn.textContent = "Claimed ✓";
         btn.classList.add("is-claimed");
       }
     });
+    updateGameProgress();
   }
 
   function loadExternalScript(src, parent = document.body) {
@@ -111,7 +157,7 @@
     return true;
   }
 
-  // Filter Tabs + Live Search on Homepage
+  // Filter Tabs + Favorites + Live Search on Homepage
   function initCatalogFilters() {
     const searchInput = document.getElementById("game-search");
     const tabBtns = Array.from(document.querySelectorAll("[data-filter-tab]"));
@@ -123,18 +169,30 @@
 
     function applyFilter() {
       const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
+      const favs = getFavSet();
       let visibleCount = 0;
       for (const card of cards) {
+        const slug = card.dataset.slug || "";
         const cat = card.dataset.category || "";
         const hay = (card.dataset.search || "").toLowerCase();
-        const matchCat = activeCategory === "all" || cat === activeCategory;
+        const matchCat =
+          activeCategory === "all" ||
+          (activeCategory === "favorites" ? favs.has(slug) : cat === activeCategory);
         const matchQ = !q || hay.includes(q);
         const show = matchCat && matchQ;
         card.hidden = !show;
         if (show) visibleCount++;
       }
-      if (emptyState) emptyState.hidden = visibleCount > 0;
+      if (emptyState) {
+        emptyState.hidden = visibleCount > 0;
+        emptyState.textContent =
+          activeCategory === "favorites" && !q
+            ? "No pinned games yet. Tap ☆ on any game card to save your daily vaults here!"
+            : "No matching games found. Try clearing your search filter.";
+      }
     }
+
+    window.__dlcReapplyCatalog = applyFilter;
 
     for (const btn of tabBtns) {
       btn.addEventListener("click", () => {
@@ -149,6 +207,55 @@
     if (searchInput) {
       searchInput.addEventListener("input", applyFilter);
     }
+  }
+
+  function initFavorites() {
+    function syncFavUI() {
+      const favs = getFavSet();
+      document.querySelectorAll("[data-fav-btn]").forEach((btn) => {
+        const slug = btn.dataset.favBtn || "";
+        const on = favs.has(slug);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+        if (btn.dataset.favLabel === "full") {
+          btn.textContent = on ? "★ Pinned Game" : "☆ Pin Game";
+        } else {
+          btn.textContent = on ? "★" : "☆";
+        }
+      });
+      document.querySelectorAll("[data-fav-count]").forEach((el) => {
+        el.textContent = String(favs.size);
+      });
+      if (window.__dlcReapplyCatalog) window.__dlcReapplyCatalog();
+    }
+
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-fav-btn]");
+      if (!btn) return;
+      const slug = btn.dataset.favBtn || "";
+      if (!slug) return;
+      const favs = getFavSet();
+      if (favs.has(slug)) {
+        favs.delete(slug);
+        showToast("Removed from My Games");
+      } else {
+        favs.add(slug);
+        showToast("Pinned to ★ My Games!");
+      }
+      saveFavSet(favs);
+      syncFavUI();
+    });
+
+    const unclaimedToggle = document.querySelector("[data-unclaimed-toggle]");
+    if (unclaimedToggle) {
+      unclaimedToggle.addEventListener("click", () => {
+        const next = unclaimedToggle.getAttribute("aria-pressed") !== "true";
+        unclaimedToggle.setAttribute("aria-pressed", next ? "true" : "false");
+        unclaimedToggle.textContent = next ? "Showing Unclaimed Only" : "Unclaimed Only";
+        updateGameProgress();
+      });
+    }
+
+    syncFavUI();
   }
 
   // Native <dialog> 2-Step Reveal & Claim Flow
@@ -180,9 +287,24 @@
     const rewardTextEl = document.getElementById("revealed-reward-text");
     const copyBtn = document.getElementById("copy-code-btn");
     const redeemLink = document.getElementById("official-redeem-link");
+    const nextBtn = document.getElementById("next-unclaimed-btn");
 
     let timerId = null;
     let currentCode = "";
+
+    function findNextUnclaimedButton() {
+      const claimed = getClaimedSet();
+      return Array.from(document.querySelectorAll("[data-code-row] [data-claim-btn]")).find((b) => {
+        const c = b.dataset.code || "";
+        return c && c !== currentCode && !claimed.has(c);
+      }) || null;
+    }
+
+    function refreshNextButton() {
+      if (!nextBtn) return;
+      const nextEl = findNextUnclaimedButton();
+      nextBtn.hidden = !nextEl;
+    }
 
     function resetDialogState() {
       if (timerId) {
@@ -197,7 +319,7 @@
       dialog.returnValue = "";
     });
 
-    function openClaimFlow(btn) {
+    function openClaimFlow(btn, alreadyOpen = false) {
       resetDialogState();
       currentCode = btn.dataset.code || "";
       const game = btn.dataset.game || "Game";
@@ -216,9 +338,10 @@
       if (stepReadyEl) stepReadyEl.hidden = true;
       if (progressEl) progressEl.value = 10;
       if (statusEl) statusEl.textContent = "Checking live code status (3s)...";
+      refreshNextButton();
 
       maybeTriggerDirectLink();
-      dialog.showModal();
+      if (!alreadyOpen && !dialog.open) dialog.showModal();
 
       let pct = 10;
       const start = Date.now();
@@ -238,6 +361,7 @@
           timerId = null;
           if (stepVerifyEl) stepVerifyEl.hidden = true;
           if (stepReadyEl) stepReadyEl.hidden = false;
+          refreshNextButton();
           if (copyBtn) copyBtn.focus();
         }
       }, 120);
@@ -248,12 +372,20 @@
       if (btn) openClaimFlow(btn);
     });
 
+    if (nextBtn) {
+      nextBtn.addEventListener("click", () => {
+        const nextEl = findNextUnclaimedButton();
+        if (nextEl) openClaimFlow(nextEl, true);
+      });
+    }
+
     if (copyBtn) {
       copyBtn.addEventListener("click", async () => {
         if (!currentCode) return;
         try {
           await navigator.clipboard.writeText(currentCode);
           copyBtn.textContent = "Copied!";
+          showToast(`Copied ${currentCode}!`);
         } catch (_) {
           const range = document.createRange();
           if (codeTextEl) {
@@ -265,14 +397,52 @@
           copyBtn.textContent = "Selected — Copy Now";
         }
         markCodeClaimed(currentCode);
+        refreshNextButton();
       });
     }
 
     if (redeemLink) {
       redeemLink.addEventListener("click", () => {
         markCodeClaimed(currentCode);
+        refreshNextButton();
         maybeTriggerDirectLink();
       });
+    }
+  }
+
+  function initCountdownAndUX() {
+    const scanEls = Array.from(document.querySelectorAll("[data-next-scan]"));
+    function tick() {
+      const now = new Date();
+      const totalSec = now.getUTCHours() * 3600 + now.getUTCMinutes() * 60 + now.getUTCSeconds();
+      const period = 3 * 3600;
+      const rem = period - (totalSec % period);
+      const h = String(Math.floor(rem / 3600)).padStart(1, "0");
+      const m = String(Math.floor((rem % 3600) / 60)).padStart(2, "0");
+      const s = String(rem % 60).padStart(2, "0");
+      for (const el of scanEls) el.textContent = `Next Scan: ${h}h ${m}m ${s}s`;
+    }
+    if (scanEls.length) {
+      tick();
+      setInterval(tick, 1000);
+    }
+
+    const searchInput = document.getElementById("game-search");
+    if (searchInput) {
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "/" && !/INPUT|TEXTAREA/.test(document.activeElement?.tagName || "")) {
+          e.preventDefault();
+          searchInput.focus();
+        }
+      });
+    }
+
+    const topBtn = document.getElementById("back-to-top");
+    if (topBtn) {
+      const toggleVis = () => { topBtn.hidden = window.scrollY < 420; };
+      window.addEventListener("scroll", toggleVis, { passive: true });
+      toggleVis();
+      topBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
     }
   }
 
@@ -301,8 +471,10 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     initCatalogFilters();
+    initFavorites();
     initClaimDialog();
     initShareButtons();
+    initCountdownAndUX();
     hydrateClaimedButtons();
     // Defer non-critical ad script injection slightly so LCP renders immediately
     setTimeout(initAds, 350);

@@ -21,7 +21,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="manifest" href="manifest.json">
   <link rel="alternate" type="application/rss+xml" title="DailyLootCodes RSS Feed" href="https://dailylootcodes.com/feed.xml">
-  <link rel="stylesheet" href="assets/style.css?v=2026121317">
+  <link rel="stylesheet" href="assets/style.css?v=202612131754">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -60,6 +60,8 @@
       </ul>
     </div>
   </footer>
+  <div id="dlc-toast" class="dlc-toast" role="status" aria-live="polite"></div>
+  <button type="button" id="back-to-top" class="back-to-top" hidden aria-label="Back to top">↑ Top</button>
   <dialog id="claim-dialog" class="claim-dialog" closedby="any" aria-labelledby="claim-dialog-title">
     <div class="dialog-head">
       <h1 id="claim-dialog-title">Verify &amp; Claim Code</h1>
@@ -80,10 +82,11 @@
       <div class="dialog-actions">
         <button type="button" id="copy-code-btn" class="btn btn-primary">Copy Code</button>
         <a id="official-redeem-link" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer">Open Official Redeem</a>
+        <button type="button" id="next-unclaimed-btn" class="btn btn-secondary" hidden>Next Unclaimed Code →</button>
       </div>
     </div>
   </dialog>
-  <script src="assets/ads-config.js?v=2026121317" defer></script>
-  <script src="assets/app.js?v=2026121317" defer></script>
+  <script src="assets/ads-config.js?v=202612131754" defer></script>
+  <script src="assets/app.js?v=202612131754" defer></script>
 </body>
 </html>

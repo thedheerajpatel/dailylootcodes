@@ -21,7 +21,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="manifest" href="manifest.json">
   <link rel="alternate" type="application/rss+xml" title="DailyLootCodes RSS Feed" href="https://dailylootcodes.com/feed.xml">
-  <link rel="stylesheet" href="assets/style.css?v=2026121317">
+  <link rel="stylesheet" href="assets/style.css?v=202612131754">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "DailyLootCodes", "url": "https://dailylootcodes.com/", "description": "Daily verified gaming redeem codes and promo rewards updated automatically for December 2026."}</script>
 </head>
 <body>
@@ -44,26 +44,55 @@
   </header>
   <main id="main-content" class="container">
     <section class="hero">
-      <div class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Auto-Verified Today • December 13, 2026</div>
-      <h1>Working Game Redeem Codes &amp; Daily Rewards</h1>
-      <p>Freshly checked promo codes for top Roblox, HoYoverse, and mobile RPG titles. Verified every 3 hours — click any code to verify availability and copy in one tap.</p>
-      <div class="hero-stats">
-        <span><strong>20</strong> Tracked Games</span>
-        <span><strong>196</strong> Active Codes Live</span>
-        <span><strong>100%</strong> Official Developer Codes</span>
+      <div class="hero-grid">
+        <div>
+          <div class="hero-top-row">
+            <div class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Auto-Verified • December 13, 2026</div>
+            <span class="countdown-pill" data-next-scan>Next Scan: ~3h</span>
+          </div>
+          <h1>Working Game Redeem Codes &amp; Daily Rewards</h1>
+          <p>Freshly checked promo codes for top Roblox, HoYoverse, and mobile RPG titles. Verified every 3 hours — pin your favorite games, track claimed codes, and copy in one tap.</p>
+          <div class="hero-stats">
+            <span><strong>20</strong> Tracked Games</span>
+            <span><strong>196</strong> Active Codes Live</span>
+            <span><strong>100%</strong> Official Developer Codes</span>
+          </div>
+          <search>
+            <form class="search-box" role="search" onsubmit="return false">
+              <label for="game-search" class="skip-link">Search games</label>
+              <input type="search" id="game-search" placeholder="Search game (press / to jump, e.g. Blox Fruits, Shindo)..." autocomplete="off">
+            </form>
+          </search>
+        </div>
+        <aside class="hero-spotlight" aria-label="Top active game vaults">
+          <h2 class="hero-spotlight-title">Hottest Vaults Right Now</h2>
+          <div class="spotlight-list">
+            <a class="spotlight-item" href="games/anime-defenders/">
+              <span>Anime Defenders</span>
+              <span class="pill live">31 Live →</span>
+            </a>
+            <a class="spotlight-item" href="games/blox-fruits/">
+              <span>Blox Fruits</span>
+              <span class="pill live">24 Live →</span>
+            </a>
+            <a class="spotlight-item" href="games/genshin-impact/">
+              <span>Genshin Impact</span>
+              <span class="pill live">15 Live →</span>
+            </a>
+            <a class="spotlight-item" href="games/shindo-life/">
+              <span>Shindo Life</span>
+              <span class="pill live">14 Live →</span>
+            </a>
+          </div>
+        </aside>
       </div>
-      <search>
-        <form class="search-box" role="search" onsubmit="return false">
-          <label for="game-search" class="skip-link">Search games</label>
-          <input type="search" id="game-search" placeholder="Search game (e.g. Blox Fruits, Genshin, Fisch)..." autocomplete="off">
-        </form>
-      </search>
     </section>
 
     <div id="ad-top-banner" class="ad-slot" aria-label="Advertisement"></div>
 
     <div class="tabs-bar" role="tablist" aria-label="Filter games by category">
       <button type="button" class="tab-btn" role="tab" aria-selected="true" data-filter-tab="all">All Games (20)</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter-tab="favorites">★ My Games (<span data-fav-count>0</span>)</button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter-tab="roblox">Roblox</button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter-tab="gacha">HoYoverse &amp; Gacha</button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter-tab="mobile">Mobile RPG</button>
@@ -75,181 +104,241 @@
         <span class="muted">Updated every 3 hours</span>
       </div>
       <div class="games-grid">
-        <article class="game-card" data-game-card data-category="roblox" data-search="Blox Fruits Roblox roblox codes">
+        <article class="game-card" data-game-card data-slug="blox-fruits" data-category="roblox" data-search="Blox Fruits Roblox roblox codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">BF</div>
-            <span class="pill live">24 Active Codes</span>
+            <div class="game-icon" data-cat="roblox" aria-hidden="true">BF</div>
+            <div class="card-meta-actions">
+              <span class="pill live">24 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="blox-fruits" aria-pressed="false" aria-label="Pin Blox Fruits to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/blox-fruits/">Blox Fruits Codes</a></h3>
           <p>Roblox • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/blox-fruits/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="roblox" data-search="Dress To Impress Roblox roblox codes">
+        <article class="game-card" data-game-card data-slug="dress-to-impress" data-category="roblox" data-search="Dress To Impress Roblox roblox codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">DTI</div>
-            <span class="pill live">1 Active Codes</span>
+            <div class="game-icon" data-cat="roblox" aria-hidden="true">DTI</div>
+            <div class="card-meta-actions">
+              <span class="pill live">1 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="dress-to-impress" aria-pressed="false" aria-label="Pin Dress To Impress to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/dress-to-impress/">Dress To Impress Codes</a></h3>
           <p>Roblox • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/dress-to-impress/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="roblox" data-search="Fisch Roblox roblox codes">
+        <article class="game-card" data-game-card data-slug="fisch" data-category="roblox" data-search="Fisch Roblox roblox codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">FS</div>
-            <span class="pill live">12 Active Codes</span>
+            <div class="game-icon" data-cat="roblox" aria-hidden="true">FS</div>
+            <div class="card-meta-actions">
+              <span class="pill live">12 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="fisch" aria-pressed="false" aria-label="Pin Fisch to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/fisch/">Fisch Codes</a></h3>
           <p>Roblox • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/fisch/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="roblox" data-search="Anime Vanguards Roblox roblox codes">
+        <article class="game-card" data-game-card data-slug="anime-vanguards" data-category="roblox" data-search="Anime Vanguards Roblox roblox codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">AV</div>
-            <span class="pill live">10 Active Codes</span>
+            <div class="game-icon" data-cat="roblox" aria-hidden="true">AV</div>
+            <div class="card-meta-actions">
+              <span class="pill live">10 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="anime-vanguards" aria-pressed="false" aria-label="Pin Anime Vanguards to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/anime-vanguards/">Anime Vanguards Codes</a></h3>
           <p>Roblox • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/anime-vanguards/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="roblox" data-search="Blue Lock: Rivals Roblox roblox codes">
+        <article class="game-card" data-game-card data-slug="blue-lock-rivals" data-category="roblox" data-search="Blue Lock: Rivals Roblox roblox codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">BL</div>
-            <span class="pill live">3 Active Codes</span>
+            <div class="game-icon" data-cat="roblox" aria-hidden="true">BL</div>
+            <div class="card-meta-actions">
+              <span class="pill live">3 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="blue-lock-rivals" aria-pressed="false" aria-label="Pin Blue Lock: Rivals to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/blue-lock-rivals/">Blue Lock: Rivals Codes</a></h3>
           <p>Roblox • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/blue-lock-rivals/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="roblox" data-search="Bee Swarm Simulator Roblox roblox codes">
+        <article class="game-card" data-game-card data-slug="bee-swarm-simulator" data-category="roblox" data-search="Bee Swarm Simulator Roblox roblox codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">BS</div>
-            <span class="pill live">13 Active Codes</span>
+            <div class="game-icon" data-cat="roblox" aria-hidden="true">BS</div>
+            <div class="card-meta-actions">
+              <span class="pill live">13 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="bee-swarm-simulator" aria-pressed="false" aria-label="Pin Bee Swarm Simulator to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/bee-swarm-simulator/">Bee Swarm Simulator Codes</a></h3>
           <p>Roblox • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/bee-swarm-simulator/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="roblox" data-search="Anime Defenders Roblox roblox codes">
+        <article class="game-card" data-game-card data-slug="anime-defenders" data-category="roblox" data-search="Anime Defenders Roblox roblox codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">AD</div>
-            <span class="pill live">31 Active Codes</span>
+            <div class="game-icon" data-cat="roblox" aria-hidden="true">AD</div>
+            <div class="card-meta-actions">
+              <span class="pill live">31 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="anime-defenders" aria-pressed="false" aria-label="Pin Anime Defenders to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/anime-defenders/">Anime Defenders Codes</a></h3>
           <p>Roblox • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/anime-defenders/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="gacha" data-search="Genshin Impact PC / Mobile / Console gacha codes">
+        <article class="game-card" data-game-card data-slug="genshin-impact" data-category="gacha" data-search="Genshin Impact PC / Mobile / Console gacha codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">GI</div>
-            <span class="pill live">15 Active Codes</span>
+            <div class="game-icon" data-cat="gacha" aria-hidden="true">GI</div>
+            <div class="card-meta-actions">
+              <span class="pill live">15 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="genshin-impact" aria-pressed="false" aria-label="Pin Genshin Impact to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/genshin-impact/">Genshin Impact Codes</a></h3>
           <p>PC / Mobile / Console • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/genshin-impact/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="gacha" data-search="Honkai: Star Rail PC / Mobile / PS5 gacha codes">
+        <article class="game-card" data-game-card data-slug="honkai-star-rail" data-category="gacha" data-search="Honkai: Star Rail PC / Mobile / PS5 gacha codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">SR</div>
-            <span class="pill live">12 Active Codes</span>
+            <div class="game-icon" data-cat="gacha" aria-hidden="true">SR</div>
+            <div class="card-meta-actions">
+              <span class="pill live">12 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="honkai-star-rail" aria-pressed="false" aria-label="Pin Honkai: Star Rail to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/honkai-star-rail/">Honkai: Star Rail Codes</a></h3>
           <p>PC / Mobile / PS5 • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/honkai-star-rail/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="gacha" data-search="Zenless Zone Zero PC / Mobile / PS5 gacha codes">
+        <article class="game-card" data-game-card data-slug="zenless-zone-zero" data-category="gacha" data-search="Zenless Zone Zero PC / Mobile / PS5 gacha codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">ZZ</div>
-            <span class="pill live">7 Active Codes</span>
+            <div class="game-icon" data-cat="gacha" aria-hidden="true">ZZ</div>
+            <div class="card-meta-actions">
+              <span class="pill live">7 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="zenless-zone-zero" aria-pressed="false" aria-label="Pin Zenless Zone Zero to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/zenless-zone-zero/">Zenless Zone Zero Codes</a></h3>
           <p>PC / Mobile / PS5 • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/zenless-zone-zero/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="gacha" data-search="Wuthering Waves PC / Mobile / PS5 gacha codes">
+        <article class="game-card" data-game-card data-slug="wuthering-waves" data-category="gacha" data-search="Wuthering Waves PC / Mobile / PS5 gacha codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">WW</div>
-            <span class="pill live">4 Active Codes</span>
+            <div class="game-icon" data-cat="gacha" aria-hidden="true">WW</div>
+            <div class="card-meta-actions">
+              <span class="pill live">4 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="wuthering-waves" aria-pressed="false" aria-label="Pin Wuthering Waves to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/wuthering-waves/">Wuthering Waves Codes</a></h3>
           <p>PC / Mobile / PS5 • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/wuthering-waves/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="mobile" data-search="Cookie Run: Kingdom Android / iOS / PC mobile codes">
+        <article class="game-card" data-game-card data-slug="cookie-run-kingdom" data-category="mobile" data-search="Cookie Run: Kingdom Android / iOS / PC mobile codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">CK</div>
-            <span class="pill live">9 Active Codes</span>
+            <div class="game-icon" data-cat="mobile" aria-hidden="true">CK</div>
+            <div class="card-meta-actions">
+              <span class="pill live">9 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="cookie-run-kingdom" aria-pressed="false" aria-label="Pin Cookie Run: Kingdom to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/cookie-run-kingdom/">Cookie Run: Kingdom Codes</a></h3>
           <p>Android / iOS / PC • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/cookie-run-kingdom/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="roblox" data-search="Shindo Life Roblox roblox codes">
+        <article class="game-card" data-game-card data-slug="shindo-life" data-category="roblox" data-search="Shindo Life Roblox roblox codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">SL</div>
-            <span class="pill live">14 Active Codes</span>
+            <div class="game-icon" data-cat="roblox" aria-hidden="true">SL</div>
+            <div class="card-meta-actions">
+              <span class="pill live">14 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="shindo-life" aria-pressed="false" aria-label="Pin Shindo Life to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/shindo-life/">Shindo Life Codes</a></h3>
           <p>Roblox • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/shindo-life/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="roblox" data-search="Blade Ball Roblox roblox codes">
+        <article class="game-card" data-game-card data-slug="blade-ball" data-category="roblox" data-search="Blade Ball Roblox roblox codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">BB</div>
-            <span class="pill live">14 Active Codes</span>
+            <div class="game-icon" data-cat="roblox" aria-hidden="true">BB</div>
+            <div class="card-meta-actions">
+              <span class="pill live">14 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="blade-ball" aria-pressed="false" aria-label="Pin Blade Ball to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/blade-ball/">Blade Ball Codes</a></h3>
           <p>Roblox • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/blade-ball/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="roblox" data-search="Sol&#x27;s RNG Roblox roblox codes">
+        <article class="game-card" data-game-card data-slug="sols-rng" data-category="roblox" data-search="Sol&#x27;s RNG Roblox roblox codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">SRN</div>
-            <span class="pill live">2 Active Codes</span>
+            <div class="game-icon" data-cat="roblox" aria-hidden="true">SRN</div>
+            <div class="card-meta-actions">
+              <span class="pill live">2 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="sols-rng" aria-pressed="false" aria-label="Pin Sol&#x27;s RNG to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/sols-rng/">Sol&#x27;s RNG Codes</a></h3>
           <p>Roblox • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/sols-rng/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="roblox" data-search="Fruit Battlegrounds Roblox roblox codes">
+        <article class="game-card" data-game-card data-slug="fruit-battlegrounds" data-category="roblox" data-search="Fruit Battlegrounds Roblox roblox codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">FB</div>
-            <span class="pill live">1 Active Codes</span>
+            <div class="game-icon" data-cat="roblox" aria-hidden="true">FB</div>
+            <div class="card-meta-actions">
+              <span class="pill live">1 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="fruit-battlegrounds" aria-pressed="false" aria-label="Pin Fruit Battlegrounds to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/fruit-battlegrounds/">Fruit Battlegrounds Codes</a></h3>
           <p>Roblox • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/fruit-battlegrounds/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="roblox" data-search="Tower Defense Simulator Roblox roblox codes">
+        <article class="game-card" data-game-card data-slug="tower-defense-simulator" data-category="roblox" data-search="Tower Defense Simulator Roblox roblox codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">TDS</div>
-            <span class="pill live">2 Active Codes</span>
+            <div class="game-icon" data-cat="roblox" aria-hidden="true">TDS</div>
+            <div class="card-meta-actions">
+              <span class="pill live">2 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="tower-defense-simulator" aria-pressed="false" aria-label="Pin Tower Defense Simulator to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/tower-defense-simulator/">Tower Defense Simulator Codes</a></h3>
           <p>Roblox • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/tower-defense-simulator/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="roblox" data-search="Anime Adventures Roblox roblox codes">
+        <article class="game-card" data-game-card data-slug="anime-adventures" data-category="roblox" data-search="Anime Adventures Roblox roblox codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">AA</div>
-            <span class="pill live">5 Active Codes</span>
+            <div class="game-icon" data-cat="roblox" aria-hidden="true">AA</div>
+            <div class="card-meta-actions">
+              <span class="pill live">5 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="anime-adventures" aria-pressed="false" aria-label="Pin Anime Adventures to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/anime-adventures/">Anime Adventures Codes</a></h3>
           <p>Roblox • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/anime-adventures/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="roblox" data-search="All Star Tower Defense Roblox roblox codes">
+        <article class="game-card" data-game-card data-slug="all-star-tower-defense" data-category="roblox" data-search="All Star Tower Defense Roblox roblox codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">ASTD</div>
-            <span class="pill live">9 Active Codes</span>
+            <div class="game-icon" data-cat="roblox" aria-hidden="true">ASTD</div>
+            <div class="card-meta-actions">
+              <span class="pill live">9 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="all-star-tower-defense" aria-pressed="false" aria-label="Pin All Star Tower Defense to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/all-star-tower-defense/">All Star Tower Defense Codes</a></h3>
           <p>Roblox • Verified Dec 13, 2026</p>
           <a class="btn btn-primary" href="games/all-star-tower-defense/">View &amp; Claim Codes</a>
         </article>
-        <article class="game-card" data-game-card data-category="gacha" data-search="Honkai Impact 3rd PC / Mobile gacha codes">
+        <article class="game-card" data-game-card data-slug="honkai-impact-3rd" data-category="gacha" data-search="Honkai Impact 3rd PC / Mobile gacha codes">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">HI3</div>
-            <span class="pill live">8 Active Codes</span>
+            <div class="game-icon" data-cat="gacha" aria-hidden="true">HI3</div>
+            <div class="card-meta-actions">
+              <span class="pill live">8 Active Codes</span>
+              <button type="button" class="fav-btn" data-fav-btn="honkai-impact-3rd" aria-pressed="false" aria-label="Pin Honkai Impact 3rd to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/honkai-impact-3rd/">Honkai Impact 3rd Codes</a></h3>
           <p>PC / Mobile • Verified Dec 13, 2026</p>
@@ -420,6 +509,8 @@
       </ul>
     </div>
   </footer>
+  <div id="dlc-toast" class="dlc-toast" role="status" aria-live="polite"></div>
+  <button type="button" id="back-to-top" class="back-to-top" hidden aria-label="Back to top">↑ Top</button>
   <dialog id="claim-dialog" class="claim-dialog" closedby="any" aria-labelledby="claim-dialog-title">
     <div class="dialog-head">
       <h1 id="claim-dialog-title">Verify &amp; Claim Code</h1>
@@ -440,10 +531,11 @@
       <div class="dialog-actions">
         <button type="button" id="copy-code-btn" class="btn btn-primary">Copy Code</button>
         <a id="official-redeem-link" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer">Open Official Redeem</a>
+        <button type="button" id="next-unclaimed-btn" class="btn btn-secondary" hidden>Next Unclaimed Code →</button>
       </div>
     </div>
   </dialog>
-  <script src="assets/ads-config.js?v=2026121317" defer></script>
-  <script src="assets/app.js?v=2026121317" defer></script>
+  <script src="assets/ads-config.js?v=202612131754" defer></script>
+  <script src="assets/app.js?v=202612131754" defer></script>
 </body>
 </html>

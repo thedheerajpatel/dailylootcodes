@@ -615,7 +615,7 @@ def render_head(
 ) -> str:
     """Render standard SEO <head> markup."""
     prefix = "../" * depth
-    asset_v = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H")
+    asset_v = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M")
     ld_html = ""
     if json_ld:
         for block in json_ld:
@@ -693,6 +693,7 @@ def render_claim_dialog() -> str:
       <div class="dialog-actions">
         <button type="button" id="copy-code-btn" class="btn btn-primary">Copy Code</button>
         <a id="official-redeem-link" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer">Open Official Redeem</a>
+        <button type="button" id="next-unclaimed-btn" class="btn btn-secondary" hidden>Next Unclaimed Code →</button>
       </div>
     </div>
   </dialog>"""
@@ -701,7 +702,7 @@ def render_claim_dialog() -> str:
 def render_footer(depth: int = 0) -> str:
     """Render site footer and deferred scripts."""
     prefix = "../" * depth
-    asset_v = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H")
+    asset_v = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M")
     year = dt.datetime.now(dt.timezone.utc).year
     return f"""  <footer class="site-footer">
     <div class="container footer-inner">
@@ -715,6 +716,8 @@ def render_footer(depth: int = 0) -> str:
       </ul>
     </div>
   </footer>
+  <div id="dlc-toast" class="dlc-toast" role="status" aria-live="polite"></div>
+  <button type="button" id="back-to-top" class="back-to-top" hidden aria-label="Back to top">↑ Top</button>
 {render_claim_dialog()}
   <script src="{prefix}assets/ads-config.js?v={asset_v}" defer></script>
   <script src="{prefix}assets/app.js?v={asset_v}" defer></script>
@@ -746,10 +749,13 @@ def build_homepage(db: dict[str, Any]) -> None:
         badge_txt = f"{count} Active Codes" if count > 0 else "Updated Today"
         search_terms = f"{game['name']} {game['platform']} {game['category']} codes"
         cards_html.append(
-            f"""        <article class="game-card" data-game-card data-category="{game['category']}" data-search="{html.escape(search_terms)}">
+            f"""        <article class="game-card" data-game-card data-slug="{game['slug']}" data-category="{game['category']}" data-search="{html.escape(search_terms)}">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">{html.escape(game['short'])}</div>
-            <span class="{badge_cls}">{html.escape(badge_txt)}</span>
+            <div class="game-icon" data-cat="{game['category']}" aria-hidden="true">{html.escape(game['short'])}</div>
+            <div class="card-meta-actions">
+              <span class="{badge_cls}">{html.escape(badge_txt)}</span>
+              <button type="button" class="fav-btn" data-fav-btn="{game['slug']}" aria-pressed="false" aria-label="Pin {html.escape(game['name'])} to My Games">☆</button>
+            </div>
           </div>
           <h3><a href="games/{game['slug']}/">{html.escape(game['name'])} Codes</a></h3>
           <p>{html.escape(game['platform'])} • Verified {html.escape(vdate)}</p>
@@ -793,29 +799,56 @@ def build_homepage(db: dict[str, Any]) -> None:
         json_ld=schema,
     )
 
+    top_games = sorted(
+        GAMES,
+        key=lambda g: len(db["games"].get(g["slug"], {}).get("active", [])),
+        reverse=True,
+    )[:4]
+    spotlight_html = "\n".join(
+        f"""            <a class="spotlight-item" href="games/{g['slug']}/">
+              <span>{html.escape(g['name'])}</span>
+              <span class="pill live">{len(db['games'].get(g['slug'], {}).get('active', []))} Live →</span>
+            </a>"""
+        for g in top_games
+    )
+
     body = f"""{render_header(0)}
   <main id="main-content" class="container">
     <section class="hero">
-      <div class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Auto-Verified Today • {html.escape(today_label)}</div>
-      <h1>Working Game Redeem Codes &amp; Daily Rewards</h1>
-      <p>Freshly checked promo codes for top Roblox, HoYoverse, and mobile RPG titles. Verified every 3 hours — click any code to verify availability and copy in one tap.</p>
-      <div class="hero-stats">
-        <span><strong>{len(GAMES)}</strong> Tracked Games</span>
-        <span><strong>{total_active}</strong> Active Codes Live</span>
-        <span><strong>100%</strong> Official Developer Codes</span>
+      <div class="hero-grid">
+        <div>
+          <div class="hero-top-row">
+            <div class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Auto-Verified • {html.escape(today_label)}</div>
+            <span class="countdown-pill" data-next-scan>Next Scan: ~3h</span>
+          </div>
+          <h1>Working Game Redeem Codes &amp; Daily Rewards</h1>
+          <p>Freshly checked promo codes for top Roblox, HoYoverse, and mobile RPG titles. Verified every 3 hours — pin your favorite games, track claimed codes, and copy in one tap.</p>
+          <div class="hero-stats">
+            <span><strong>{len(GAMES)}</strong> Tracked Games</span>
+            <span><strong>{total_active}</strong> Active Codes Live</span>
+            <span><strong>100%</strong> Official Developer Codes</span>
+          </div>
+          <search>
+            <form class="search-box" role="search" onsubmit="return false">
+              <label for="game-search" class="skip-link">Search games</label>
+              <input type="search" id="game-search" placeholder="Search game (press / to jump, e.g. Blox Fruits, Shindo)..." autocomplete="off">
+            </form>
+          </search>
+        </div>
+        <aside class="hero-spotlight" aria-label="Top active game vaults">
+          <h2 class="hero-spotlight-title">Hottest Vaults Right Now</h2>
+          <div class="spotlight-list">
+{spotlight_html}
+          </div>
+        </aside>
       </div>
-      <search>
-        <form class="search-box" role="search" onsubmit="return false">
-          <label for="game-search" class="skip-link">Search games</label>
-          <input type="search" id="game-search" placeholder="Search game (e.g. Blox Fruits, Genshin, Fisch)..." autocomplete="off">
-        </form>
-      </search>
     </section>
 
     <div id="ad-top-banner" class="ad-slot" aria-label="Advertisement"></div>
 
     <div class="tabs-bar" role="tablist" aria-label="Filter games by category">
       <button type="button" class="tab-btn" role="tab" aria-selected="true" data-filter-tab="all">All Games ({len(GAMES)})</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter-tab="favorites">★ My Games (<span data-fav-count>0</span>)</button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter-tab="roblox">Roblox</button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter-tab="gacha">HoYoverse &amp; Gacha</button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter-tab="mobile">Mobile RPG</button>
@@ -884,7 +917,7 @@ def build_game_pages(db: dict[str, Any]) -> None:
             code = item["code"]
             reward = item["reward"]
             active_html.append(
-                f"""        <div class="code-row">
+                f"""        <div class="code-row" data-code-row>
           <div class="code-info">
             <span class="code-mask">{html.escape(mask_code(code))}</span>
             <p class="code-reward">{html.escape(reward)}</p>
@@ -911,7 +944,7 @@ def build_game_pages(db: dict[str, Any]) -> None:
         related_html = "".join(
             f"""        <article class="game-card">
           <div class="game-card-top">
-            <div class="game-icon" aria-hidden="true">{html.escape(r['short'])}</div>
+            <div class="game-icon" data-cat="{r['category']}" aria-hidden="true">{html.escape(r['short'])}</div>
             <span class="pill live">{len(db['games'].get(r['slug'], {}).get('active', []))} Active</span>
           </div>
           <h3><a href="../../games/{r['slug']}/">{html.escape(r['name'])} Codes</a></h3>
@@ -972,13 +1005,17 @@ def build_game_pages(db: dict[str, Any]) -> None:
     </nav>
 
     <section class="hero">
-      <div class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Verified {html.escape(vdate)} • {html.escape(game['platform'])}</div>
+      <div class="hero-top-row">
+        <div class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Verified {html.escape(vdate)} • {html.escape(game['platform'])}</div>
+        <span class="countdown-pill" data-next-scan>Next Scan: ~3h</span>
+      </div>
       <h1>{html.escape(game['name'])} Codes ({html.escape(month_year)})</h1>
-      <p>Claim all active <strong>{html.escape(game['name'])}</strong> promo codes below. Click <strong>Reveal &amp; Claim</strong> to verify status, copy the exact code, and open the official redemption page.</p>
+      <p>Claim all active <strong>{html.escape(game['name'])}</strong> promo codes below. Click <strong>Reveal &amp; Claim</strong> to verify status, copy the exact code, and track your claimed progress automatically.</p>
       <div class="hero-stats">
         <span><strong>{len(active)}</strong> Active Codes</span>
         <span><strong>{len(expired)}</strong> Archived Expired</span>
         <span><a href="{html.escape(game['redeem_url'])}" target="_blank" rel="noopener noreferrer">Official Game / Redeem Portal ↗</a></span>
+        <span><button type="button" class="btn btn-secondary" data-fav-btn="{slug}" data-fav-label="full" aria-pressed="false">☆ Pin Game</button></span>
         <span><button type="button" class="btn btn-secondary" data-share-btn data-share-title="{html.escape(game['name'])} Codes ({html.escape(month_year)})" data-share-url="{html.escape(canonical)}">Share Codes</button></span>
       </div>
     </section>
@@ -989,6 +1026,16 @@ def build_game_pages(db: dict[str, Any]) -> None:
       <div class="section-head">
         <h2 id="active-codes-heading">Active {html.escape(game['name'])} Codes</h2>
         <span class="pill live">Live List</span>
+      </div>
+      <div class="progress-card">
+        <div class="progress-meta">
+          <div class="progress-meta-head">
+            <span>Your Claim Progress</span>
+            <span id="claim-progress-label">0 / {len(active)} Codes Claimed (0%)</span>
+          </div>
+          <div class="progress-track"><div id="claim-progress-bar" class="progress-fill"></div></div>
+        </div>
+        <button type="button" class="btn btn-secondary" data-unclaimed-toggle aria-pressed="false">Unclaimed Only</button>
       </div>
       <div class="codes-list">
 {chr(10).join(active_html)}
