@@ -1,39 +1,39 @@
 /* ==========================================================================
-   DailyLootCodes.com — Adsterra Configuration
-   Paste your Adsterra publisher tags/URLs below and push to go live.
-   Leave empty ("") for any placement you want disabled.
+   DailyLootCodes.com — Live Adsterra Configuration (Site ID: 6276973)
    ========================================================================== */
 window.DLC_ADS = {
-  // 1. Direct Link (Smartlink) — highest converter on "Reveal / Claim Code" buttons
-  directLinkUrl: "",
-  // Minimum seconds between automatic Direct Link tab opens per visitor (prevents spam)
+  // 1. Direct Link (Smartlink) — triggered on "Reveal & Claim" & Official Redeem clicks
+  directLinkUrl: "https://araplhn.org/4/09a58586d0a479f42c6d0bd01f5ef1f4",
   directLinkCooldownSec: 25,
 
-  // 2. Social Bar — paste ONLY the <script src="..."> URL from Adsterra
-  socialBarSrc: "",
+  // 2. Social Bar
+  socialBarSrc: "https://bauval.org/14/bc32b998933a86324c3c74d8e8b95469",
 
-  // 3. Popunder (Optional) — paste ONLY the <script src="..."> URL
+  // 3. Popunder (Optional — currently off to protect repeat SEO UX)
   popunderSrc: "",
 
-  // 4. Native Banner — paste containerId (e.g. "container-xxxxx") and invoke.js src
+  // 4. Native Banner (4:1 responsive widget)
   nativeBanner: {
-    containerId: "",
-    scriptSrc: ""
+    containerId: "container-288acd235550e8462c487ecb0f1e0c00",
+    scriptSrc: "https://bauval.org/21/288acd235550e8462c487ecb0f1e0c00"
   },
 
-  // 5. Responsive Top / In-Feed Display Banners (Adsterra atOptions)
+  // 5. Display Banners
   desktopBanner: {
-    key: "",
+    key: "3b126c1876bc94a614ff224b06dc7c64",
+    scriptSrc: "https://bauval.org/22/3b126c1876bc94a614ff224b06dc7c64",
     width: 728,
     height: 90
   },
   mobileBanner: {
-    key: "",
+    key: "cec1f77e186c05065eef0bacf80ad2f8",
+    scriptSrc: "https://bauval.org/22/cec1f77e186c05065eef0bacf80ad2f8",
     width: 320,
     height: 50
   },
   inFeedBanner: {
-    key: "",
+    key: "8dc768c3c27aab8eb8d1a95c3d67e714",
+    scriptSrc: "https://bauval.org/22/8dc768c3c27aab8eb8d1a95c3d67e714",
     width: 300,
     height: 250
   }

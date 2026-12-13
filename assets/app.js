@@ -14,37 +14,28 @@
   }
 
   function mountBannerSlot(slotEl, cfg) {
-    if (!slotEl || !cfg || !cfg.key) return;
-    slotEl.style.minHeight = `${cfg.height}px`;
-    const optScript = document.createElement("script");
-    optScript.textContent = `window.atOptions = ${JSON.stringify({
-      key: cfg.key,
-      format: "iframe",
-      height: cfg.height,
-      width: cfg.width,
-      params: {}
-    })};`;
-    const invokeScript = document.createElement("script");
-    invokeScript.src = `https://www.highperformanceformat.com/${cfg.key}/invoke.js`;
-    invokeScript.async = true;
-    slotEl.appendChild(optScript);
-    slotEl.appendChild(invokeScript);
+    return new Promise((resolve) => {
+      if (!slotEl || !cfg || !cfg.key) return resolve();
+      slotEl.style.minHeight = `${cfg.height}px`;
+      window.atOptions = {
+        key: cfg.key,
+        format: "iframe",
+        height: cfg.height,
+        width: cfg.width,
+        params: {}
+      };
+      const invokeScript = document.createElement("script");
+      invokeScript.src = cfg.scriptSrc || `https://www.highperformanceformat.com/${cfg.key}/invoke.js`;
+      invokeScript.dataset.cfasync = "false";
+      invokeScript.onload = resolve;
+      invokeScript.onerror = resolve;
+      slotEl.appendChild(invokeScript);
+    });
   }
 
-  function initAds() {
+  async function initAds() {
     if (adsCfg.socialBarSrc) loadExternalScript(adsCfg.socialBarSrc);
     if (adsCfg.popunderSrc) loadExternalScript(adsCfg.popunderSrc);
-
-    const topSlot = document.getElementById("ad-top-banner");
-    if (topSlot) {
-      const isMobile = window.matchMedia("(max-width: 760px)").matches;
-      mountBannerSlot(topSlot, isMobile ? adsCfg.mobileBanner : adsCfg.desktopBanner);
-    }
-
-    const midSlot = document.getElementById("ad-infeed-banner");
-    if (midSlot) {
-      mountBannerSlot(midSlot, adsCfg.inFeedBanner);
-    }
 
     const nativeSlot = document.getElementById("ad-native-slot");
     if (nativeSlot && adsCfg.nativeBanner && adsCfg.nativeBanner.containerId && adsCfg.nativeBanner.scriptSrc) {
@@ -52,6 +43,18 @@
       div.id = adsCfg.nativeBanner.containerId;
       nativeSlot.appendChild(div);
       loadExternalScript(adsCfg.nativeBanner.scriptSrc);
+    }
+
+    // Mount atOptions iframe banners sequentially so global window.atOptions never races
+    const topSlot = document.getElementById("ad-top-banner");
+    if (topSlot) {
+      const isMobile = window.matchMedia("(max-width: 760px)").matches;
+      await mountBannerSlot(topSlot, isMobile ? adsCfg.mobileBanner : adsCfg.desktopBanner);
+    }
+
+    const midSlot = document.getElementById("ad-infeed-banner");
+    if (midSlot) {
+      await mountBannerSlot(midSlot, adsCfg.inFeedBanner);
     }
   }
 
