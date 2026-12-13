@@ -969,7 +969,7 @@ def build_homepage(db: dict[str, Any]) -> None:
         <div>
           <div class="hero-top-row">
             <div class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Auto-Verified • {html.escape(today_label)}</div>
-            <span class="countdown-pill" data-next-scan>Next Scan: ~3h</span>
+            <span class="countdown-pill" data-next-scan>Next Update: ~3h</span>
           </div>
           <h1>Working Game Redeem Codes &amp; Daily Rewards</h1>
           <p>Freshly checked promo codes for top Roblox, HoYoverse, and mobile RPG titles. Verified every 3 hours — pin your favorite games, track claimed codes, and copy in one tap.</p>
@@ -1157,7 +1157,7 @@ def build_game_pages(db: dict[str, Any]) -> None:
     <section class="hero">
       <div class="hero-top-row">
         <div class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Verified {html.escape(vdate)} • {html.escape(game['platform'])}</div>
-        <span class="countdown-pill" data-next-scan>Next Scan: ~3h</span>
+        <span class="countdown-pill" data-next-scan>Next Update: ~3h</span>
       </div>
       <h1>{html.escape(game['name'])} Codes ({html.escape(month_year)})</h1>
       <p>Claim all active <strong>{html.escape(game['name'])}</strong> promo codes below. Click <strong>Reveal &amp; Claim</strong> to verify status, copy the exact code, and track your claimed progress automatically.</p>
@@ -1570,7 +1570,7 @@ def build_share_pack(db: dict[str, Any]) -> None:
     <section class="hero">
       <div class="hero-top-row">
         <div class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Viral Traffic Sniper</div>
-        <span class="countdown-pill" data-next-scan>Next Scan: ~3h</span>
+        <span class="countdown-pill" data-next-scan>Next Update: ~3h</span>
       </div>
       <h1>1-Click Viral Share Posts (Livestreams &amp; Fresh Drops)</h1>
       <p>Use these ready-made posts in Facebook Gaming Groups, X replies, and game subreddits right after new code drops or Genshin/HSR livestreams for same-day traffic spikes.</p>

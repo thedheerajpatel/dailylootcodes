@@ -420,7 +420,7 @@
       const h = String(Math.floor(rem / 3600)).padStart(1, "0");
       const m = String(Math.floor((rem % 3600) / 60)).padStart(2, "0");
       const s = String(rem % 60).padStart(2, "0");
-      for (const el of scanEls) el.textContent = `Next Scan: ${h}h ${m}m ${s}s`;
+      for (const el of scanEls) el.textContent = `Next Update: ${h}h ${m}m ${s}s`;
     }
     if (scanEls.length) {
       tick();
