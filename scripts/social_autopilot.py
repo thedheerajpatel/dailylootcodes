@@ -264,13 +264,20 @@ def maybe_post_hashnode(db: dict[str, Any], state: dict[str, Any], token: str, p
         "https://gql.hashnode.com/",
         headers={"Authorization": token, "Content-Type": "application/json"},
         json={"query": query, "variables": variables},
+        allow_redirects=False,
         timeout=15,
     )
-    if resp.status_code == 200 and not resp.json().get("errors"):
-        state["last_hashnode_ts"] = now_ts
-        print("[Hashnode] Published:", resp.json().get("data", {}).get("publishPost", {}).get("post", {}).get("url"))
-    else:
-        print(f"[Hashnode] Failed: {resp.status_code} {resp.text[:200]}")
+    if resp.status_code == 200:
+        try:
+            payload = resp.json()
+        except ValueError:
+            print("[Hashnode] Non-JSON response; skipping.")
+            return
+        if not payload.get("errors"):
+            state["last_hashnode_ts"] = now_ts
+            print("[Hashnode] Published:", payload.get("data", {}).get("publishPost", {}).get("post", {}).get("url"))
+            return
+    print(f"[Hashnode] Skipped/Requires Pro: {resp.status_code}")
 
 
 def main() -> None:
