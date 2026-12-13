@@ -433,6 +433,7 @@ def update_database(skip_fetch: bool) -> dict[str, Any]:
 def render_head(title: str, description: str, canonical: str, depth: int = 0, json_ld: list[dict[str, Any]] | None = None) -> str:
     """Render standard SEO <head> markup."""
     prefix = "../" * depth
+    asset_v = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H")
     ld_html = ""
     if json_ld:
         for block in json_ld:
@@ -455,7 +456,7 @@ def render_head(title: str, description: str, canonical: str, depth: int = 0, js
   <link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg">
   <link rel="manifest" href="{prefix}manifest.json">
   <link rel="alternate" type="application/rss+xml" title="{SITE_NAME} RSS Feed" href="{SITE_URL}/feed.xml">
-  <link rel="stylesheet" href="{prefix}assets/style.css">{ld_html}
+  <link rel="stylesheet" href="{prefix}assets/style.css?v={asset_v}">{ld_html}
 </head>"""
 
 
@@ -513,6 +514,7 @@ def render_claim_dialog() -> str:
 def render_footer(depth: int = 0) -> str:
     """Render site footer and deferred scripts."""
     prefix = "../" * depth
+    asset_v = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H")
     year = dt.datetime.now(dt.timezone.utc).year
     return f"""  <footer class="site-footer">
     <div class="container footer-inner">
@@ -527,8 +529,8 @@ def render_footer(depth: int = 0) -> str:
     </div>
   </footer>
 {render_claim_dialog()}
-  <script src="{prefix}assets/ads-config.js" defer></script>
-  <script src="{prefix}assets/app.js" defer></script>
+  <script src="{prefix}assets/ads-config.js?v={asset_v}" defer></script>
+  <script src="{prefix}assets/app.js?v={asset_v}" defer></script>
 </body>
 </html>"""
 
@@ -1012,7 +1014,7 @@ Sitemap: {SITE_URL}/sitemap.xml
   X-Frame-Options: SAMEORIGIN
 
 /assets/*
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=300
 """,
     )
 
