@@ -1,0 +1,16 @@
+# DailyLootCodes
+> Automated daily tracker for official, active video game redeem codes (https://dailylootcodes.com/).
+
+## Tracked Game Hubs
+- [Blox Fruits Codes](https://dailylootcodes.com/games/blox-fruits/): 24 active codes (Roblox)
+- [Dress To Impress Codes](https://dailylootcodes.com/games/dress-to-impress/): 1 active codes (Roblox)
+- [Fisch Codes](https://dailylootcodes.com/games/fisch/): 12 active codes (Roblox)
+- [Anime Vanguards Codes](https://dailylootcodes.com/games/anime-vanguards/): 10 active codes (Roblox)
+- [Blue Lock: Rivals Codes](https://dailylootcodes.com/games/blue-lock-rivals/): 3 active codes (Roblox)
+- [Bee Swarm Simulator Codes](https://dailylootcodes.com/games/bee-swarm-simulator/): 13 active codes (Roblox)
+- [Anime Defenders Codes](https://dailylootcodes.com/games/anime-defenders/): 31 active codes (Roblox)
+- [Genshin Impact Codes](https://dailylootcodes.com/games/genshin-impact/): 15 active codes (PC / Mobile / Console)
+- [Honkai: Star Rail Codes](https://dailylootcodes.com/games/honkai-star-rail/): 15 active codes (PC / Mobile / PS5)
+- [Zenless Zone Zero Codes](https://dailylootcodes.com/games/zenless-zone-zero/): 7 active codes (PC / Mobile / PS5)
+- [Wuthering Waves Codes](https://dailylootcodes.com/games/wuthering-waves/): 4 active codes (PC / Mobile / PS5)
+- [Cookie Run: Kingdom Codes](https://dailylootcodes.com/games/cookie-run-kingdom/): 9 active codes (Android / iOS / PC)

@@ -1,0 +1,46 @@
+name: DailyLootCodes 24x7 Autopilot
+
+on:
+  schedule:
+    # Runs every 3 hours 24x7
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch Live Codes & Rebuild Static Site
+        run: |
+          python scripts/update_and_build.py
+          python tests/verify_site.py
+
+      - name: Commit & Push Updates
+        run: |
+          git config user.name "DailyLootCodes Autopilot"
+          git config user.email "bot@dailylootcodes.com"
+          git add data/codes-db.json index.html games/ about/ privacy-policy/ terms/ contact/ 404.html sitemap.xml feed.xml llms.txt robots.txt manifest.json _headers
+          git diff --cached --quiet || (git commit -m "chore(autopilot): refresh verified game codes & sitemap" && git push)
+
+      - name: Deploy to Cloudflare Pages (if token configured)
+        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy . --project-name=dailylootcodes --branch=main
+
+      - name: Ping IndexNow (if key configured)
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: python scripts/ping_indexnow.py

@@ -1,0 +1,1271 @@
+{
+  "updated_at": "2026-12-13T12:13:57+00:00",
+  "games": {
+    "blox-fruits": {
+      "slug": "blox-fruits",
+      "name": "Blox Fruits",
+      "platform": "Roblox",
+      "category": "roblox",
+      "active": [
+        {
+          "code": "EASTEREXP",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "fudd10",
+          "reward": "$ 1"
+        },
+        {
+          "code": "fudd10_V2",
+          "reward": "$ 2"
+        },
+        {
+          "code": "Chandler",
+          "reward": "$ 0"
+        },
+        {
+          "code": "BIGNEWS",
+          "reward": "Unlocks the title Big News. (The title is given only when the player first enters the Second Sea , but the code itself can be redeemed in the First Sea .)"
+        },
+        {
+          "code": "KITT_RESET",
+          "reward": "Free Stat Reset"
+        },
+        {
+          "code": "Sub2UncleKizaru",
+          "reward": "Free Stat Reset"
+        },
+        {
+          "code": "SUB2GAMERROBOT_RESET1",
+          "reward": "Free Stat Reset"
+        },
+        {
+          "code": "Sub2Fer999",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "Enyu_is_Pro",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "JCWK",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "StarcodeHEO",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "MagicBUS",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "KittGaming",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "Sub2CaptainMaui",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "Sub2OfficialNoobie",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "TheGreatAce",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "Sub2NoobMaster123",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "Sub2Daigrock",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "Axiore",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "StrawHatMaine",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "TantaiGaming",
+          "reward": "20 Minutes of 2x Experience"
+        },
+        {
+          "code": "Bluxxy",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "SUB2GAMERROBOT_EXP1",
+          "reward": "30 minutes of 2x Experience"
+        }
+      ],
+      "expired": [
+        {
+          "code": "ADMINFIGHT",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "GIFTING_HOURS",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "EARN_FRUITS",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "FIGHT4FRUIT",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "NOEXPLOITER",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "ADMINHACKED",
+          "reward": "Free Stat Reset"
+        },
+        {
+          "code": "NOOB2ADMIN",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "CODESLIDE",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "ADMINDARES",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "fruitconcepts",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "krazydares",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "TRIPLEABUSE",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "SEATROLLING",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "24NOADMIN",
+          "reward": "20 minutes of 2x Experience"
+        },
+        {
+          "code": "REWARDFUN",
+          "reward": "20 minutes of 2x Experience"
+        }
+      ],
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T12:13:57+00:00"
+    },
+    "dress-to-impress": {
+      "slug": "dress-to-impress",
+      "name": "Dress To Impress",
+      "platform": "Roblox",
+      "category": "roblox",
+      "active": [
+        {
+          "code": "SNOWBALL",
+          "reward": "Puppy"
+        }
+      ],
+      "expired": [
+        {
+          "code": "LANADOLLDRESS",
+          "reward": "Lana Doll Dress"
+        },
+        {
+          "code": "CA11MEHHALEY",
+          "reward": "CMH Bear Ears CMH Bear Onesie CMH Bear Dress"
+        },
+        {
+          "code": "CH00P1E_B4CK_AGA1N",
+          "reward": "Choopie's Jacket Choopie's Skirt Choopie's Shorts Choopie's Shoes"
+        },
+        {
+          "code": "VANILLAMACE",
+          "reward": "Vanillamace's Hat"
+        },
+        {
+          "code": "PIXIIUWU",
+          "reward": "Pixiiuwu's Iridescent Dress"
+        },
+        {
+          "code": "3NCHANTEDD1ZZY",
+          "reward": "Izzy's Wand"
+        },
+        {
+          "code": "ANGELT4NKED",
+          "reward": "Biker Helmet"
+        },
+        {
+          "code": "ELLA",
+          "reward": "Ella's Skirt"
+        },
+        {
+          "code": "1CON1CF4TMA",
+          "reward": "Iconicfatma's School Clothing"
+        },
+        {
+          "code": "KITTYUUHH",
+          "reward": "Caseoh's Kitty"
+        },
+        {
+          "code": "MEGANPLAYSBOOTS",
+          "reward": "MeganPlays' Boots"
+        },
+        {
+          "code": "D1ORST4R",
+          "reward": "Dior's Star Bow Dior's Star Purse"
+        },
+        {
+          "code": "S3M_0W3N_Y4Y",
+          "reward": "Motoprincess' Axe"
+        },
+        {
+          "code": "UMOYAE",
+          "reward": "Umoyae's Dress"
+        },
+        {
+          "code": "BELALASLAY",
+          "reward": "Belala's Jacket"
+        }
+      ],
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T12:13:57+00:00"
+    },
+    "fisch": {
+      "slug": "fisch",
+      "name": "Fisch",
+      "platform": "Roblox",
+      "category": "roblox",
+      "active": [
+        {
+          "code": "Happy2ndYear",
+          "reward": "2026 Coins, Giant Fisch Cake boat, 25 Cupcakes, and a Random item"
+        },
+        {
+          "code": "VroomVroom",
+          "reward": "1000 Coins, Pancaked Flimsy rod skin, 10x Instant Catcher, 5x Luminous Larva, and a Random item"
+        },
+        {
+          "code": "MarianaIsGoingCrazy",
+          "reward": "1000 Coins, 10x Instant Catcher, 5x Luminous Larva, Him companion, and a Random item"
+        },
+        {
+          "code": "LittleBudlingUpdate",
+          "reward": "1000 Coins, Walrus boat, 5x Icy Fisch’n Dots, 5x Coral Pearl, 5x Cotton Candy Pieces, 5x Tropical Fruit mix, and a Random Item"
+        },
+        {
+          "code": "SkycrestIsInTheSky",
+          "reward": "1000 Coins, Banana boat, 5x Icy Fisch’n Dots, 5x Coral Pearl, 5x Cotton Candy Pieces, 5x Tropical Fruit mix, and a Random Item"
+        },
+        {
+          "code": "SkycrestNextWeek",
+          "reward": "1000 Coins, Little Sei Whale boat, 5x Icy Fisch’n Dots, 5x Coral Pearl, 5x Cotton Candy Pieces, 5x Tropical Fruit mix, and a Random Totem"
+        },
+        {
+          "code": "TemporarySubmarine",
+          "reward": "1x Back Fins, 1x Metal Panels, 1x Side Fins, 1x Submarine Top, 1x Windows"
+        },
+        {
+          "code": "CARBON",
+          "reward": "Bobber reward (Carbon Bobber)"
+        },
+        {
+          "code": "SCARLET",
+          "reward": "Skin for Nates Blade (Scarlet)"
+        },
+        {
+          "code": "HarpoonGunsNextWeek",
+          "reward": "1,000C$, Grandpa Horseshoe Crab (boat), Coral Pearl ×5, Cotton Candy Pieces ×5, Icy Fisch'n Dots ×5, Tropical Fruit Mix ×5, and a random item: Dripstone Collapse Totem, Starfall Totem, Rainbow Totem,"
+        },
+        {
+          "code": "Sorry4Delay",
+          "reward": "1,000C$, Shiny Terroscuttler, 🎣 Title, and a random item: Rainbow Totem or a Aurora Totem"
+        },
+        {
+          "code": "SorryForShopShenanigans",
+          "reward": "150S$, Rainbow Totem"
+        }
+      ],
+      "expired": [
+        {
+          "code": "CREWS",
+          "reward": "1,000C$, Silver Crew Rod, Starlight Worm ×5, and a random item: Starfall Totem, Dripstone Collapse Totem, Rainbow Totem, Bloop Whistle, Megalodon Hunt Totem, Kraken Hunt Totem, Scylla Hunt Totem or Co"
+        },
+        {
+          "code": "YESIMBEINGFRTHISISTHEMAKHCODE",
+          "reward": "Magical Leek"
+        },
+        {
+          "code": "SLOPSKINSFORMIGUROD",
+          "reward": "Skins for MiguRod (Chroma MiguRod and Baguette)"
+        },
+        {
+          "code": "nickandsnothegoat",
+          "reward": "C$43,110 Skin for Duskwire (Bassanjo) Fish Head x20 Minnow x20 Shark Head x20"
+        },
+        {
+          "code": "MermaidCove",
+          "reward": "TBA"
+        },
+        {
+          "code": "thisisaveryevilcode",
+          "reward": "Evilwire (Duskwire Skin)"
+        },
+        {
+          "code": "Easter2026",
+          "reward": "TBA"
+        },
+        {
+          "code": "wowyoufigureditout",
+          "reward": "Dragon Slayer (Demon Slayer rod Skin)"
+        },
+        {
+          "code": "EverturnForest",
+          "reward": "TBA"
+        },
+        {
+          "code": "NewIslandSoon",
+          "reward": "TBA"
+        },
+        {
+          "code": "StPatricks",
+          "reward": "TBA"
+        },
+        {
+          "code": "JOUNCE",
+          "reward": "Skin for Blade of Glorp (Chromatic)"
+        },
+        {
+          "code": "LunarNewYears",
+          "reward": "Skin for Dave Rod (Lunar New Year Rocket)"
+        },
+        {
+          "code": "ValenTides",
+          "reward": "Skin for Onirifalx (Amorifalx)"
+        },
+        {
+          "code": "Brinestorm",
+          "reward": "Dripstone Collapse Totem Skin for Tidemourner (Flamemourner) Halo (Snowflake) 500C$"
+        }
+      ],
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T12:13:57+00:00"
+    },
+    "anime-vanguards": {
+      "slug": "anime-vanguards",
+      "name": "Anime Vanguards",
+      "platform": "Roblox",
+      "category": "roblox",
+      "active": [
+        {
+          "code": "BugDemonAttacked",
+          "reward": "Trait Reroll Trait Reroll 100 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats. Gems 100,000 Gems Type: Currency Obtainment: Gamemodes , Quests , Ba"
+        },
+        {
+          "code": "NoCustoms",
+          "reward": "Trait Reroll Trait Reroll 30 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats. Memoria Shard Memoria Shard 30 Memoria Shard Mythic Type: Currency Ob"
+        },
+        {
+          "code": "1WeekDelay",
+          "reward": "Trait Reroll Trait Reroll 50 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats. Memoria Shard Memoria Shard 50 Memoria Shard Mythic Type: Currency Ob"
+        },
+        {
+          "code": "Chainsaws",
+          "reward": "Trait Reroll Trait Reroll 20 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats. Memoria Shard Memoria Shard 20 Memoria Shard Mythic Type: Currency Ob"
+        },
+        {
+          "code": "ALMOST100K",
+          "reward": "Trait Reroll Trait Reroll 100 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats. Memoria Shard Memoria Shard 100 Memoria Shard Mythic Type: Currency"
+        },
+        {
+          "code": "ItsCold",
+          "reward": "Trait Reroll Trait Reroll 20 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats. Memoria Shard Memoria Shard 20 Memoria Shard Mythic Type: Currency Ob"
+        },
+        {
+          "code": "Memoria",
+          "reward": "Memoria Shard Memoria Shard 50 Memoria Shard Mythic Type: Currency Obtainment: Gamemodes , Bundles , Events , Codes ,... Stat Chip Stat Chip 25 Stat Chip Mythic Type: Misc Obtainment: Daily Challenge,"
+        },
+        {
+          "code": "Winter26",
+          "reward": "Trait Reroll Trait Reroll 50 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats. Stat Chip Stat Chip 25 Stat Chip Mythic Type: Misc Obtainment: Daily"
+        },
+        {
+          "code": "SorryForBugs",
+          "reward": "Trait Reroll Trait Reroll 50 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats. Memoria Shard Memoria Shard 50 Memoria Shard Mythic Type: Currency Ob"
+        },
+        {
+          "code": "PinkVillainRaid",
+          "reward": "Trait Reroll Trait Reroll 50 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats."
+        }
+      ],
+      "expired": [],
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T12:13:57+00:00"
+    },
+    "blue-lock-rivals": {
+      "slug": "blue-lock-rivals",
+      "name": "Blue Lock: Rivals",
+      "platform": "Roblox",
+      "category": "roblox",
+      "active": [
+        {
+          "code": "UBERSTAKEOVER",
+          "reward": "5 LuckySpinRGB Lucky Spins & 5 LuckyFlowSpin Lucky Spins"
+        },
+        {
+          "code": "KINGNEXTWEEK",
+          "reward": "5 LuckySpinRGB Lucky Spins"
+        },
+        {
+          "code": "EGODEFENSE",
+          "reward": "5 LuckyFlowSpin Lucky Spins"
+        }
+      ],
+      "expired": [
+        {
+          "code": "RINTODAY",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "DESTROYERMODE",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "INSANETRAILERSOON",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "FIXESLATERTODAY",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "SORRY4DELAY!!",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "RINSOON",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "HALFBAKED",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "SAEREWORK",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "SAERRY4DELAY",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "MAGICIAN",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "BIGTRAILERSOON",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "NESSTODAY",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "NESSNEXTWEEK",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "TEAMSPAIN",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "TEAMBRAZIL",
+          "reward": "In-game rewards"
+        }
+      ],
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T12:13:57+00:00"
+    },
+    "bee-swarm-simulator": {
+      "slug": "bee-swarm-simulator",
+      "name": "Bee Swarm Simulator",
+      "platform": "Roblox",
+      "category": "roblox",
+      "active": [
+        {
+          "code": "FOURtunate",
+          "reward": "Present Honeyday Event Marshmallow Bee 1 Marshmallow Bee Strawberry 4 Strawberries Sunflower Seed 4 Sunflower Seeds Blueberry 4 Blueberries Pineapple 4 Pineapples Micro-Converter 4 Micro-Converters Fi"
+        },
+        {
+          "code": "ThreeBeeVee",
+          "reward": "Marshmallow Bee 1 Marshmallow Bee Loaded Dice 1 Loaded Dice Mountain Top Field Icon Mountain Top Field Code Mountain Top Field Icon Mountain Top Field Boost x3 Mountain Top Field Icon Mountain Top Fie"
+        },
+        {
+          "code": "15MMembers",
+          "reward": "Red Balloon 1 Red Balloon Marshmallow Bee 1 Marshmallow Bee Strawberry 15 Strawberries Blueberry 15 Blueberries Sunflower Seed 15 Sunflower Seeds Pineapple 15 Pineapples Bitterberry 15 Bitterberries G"
+        },
+        {
+          "code": "BeesBuzz123",
+          "reward": "Cloud Vial 1 Cloud Vial Bitterberry 5 Bitterberries Gumdrops 10 Gumdrops"
+        },
+        {
+          "code": "GumdropsForScience",
+          "reward": "Gumdrops 15 Gumdrops"
+        },
+        {
+          "code": "ClubBean",
+          "reward": "Magic Bean 1 Magic Bean Pineapple Patch Icon Pineapple Patch Boost x2"
+        },
+        {
+          "code": "38217",
+          "reward": "Ticket 5 Tickets"
+        },
+        {
+          "code": "Bopmaster",
+          "reward": "Ticket 5 Tickets"
+        },
+        {
+          "code": "Connoisseur",
+          "reward": "Ticket 5 Tickets"
+        },
+        {
+          "code": "Crawlers",
+          "reward": "Ticket 5 Tickets"
+        },
+        {
+          "code": "Nectar",
+          "reward": "Honey 5,000 Honey"
+        },
+        {
+          "code": "Roof",
+          "reward": "Ticket 5 Tickets"
+        },
+        {
+          "code": "Wax",
+          "reward": "Ticket 5 Tickets Honey 5,000 Honey"
+        }
+      ],
+      "expired": [
+        {
+          "code": "Soup",
+          "reward": "Ticket 10 Tickets Royal Jelly 1 Royal Jelly Honey 5,000 Honey"
+        },
+        {
+          "code": "General",
+          "reward": "Honey 10,000 Honey Ticket 5 Tickets"
+        },
+        {
+          "code": "ThoseEyes",
+          "reward": "Looker Bee Jelly x1 Ticket 2 Tickets Honey 4,000 Honey"
+        },
+        {
+          "code": "NotHoney",
+          "reward": "Honey 1 Honey turns you into a bear ( Bear Morph )"
+        },
+        {
+          "code": "Decaboost",
+          "reward": "Every buff in the game at x10 where applicable (Red/Blue Boost x10, Focus x10, Baby Love, Melody, etc., but not Tabby Love)"
+        },
+        {
+          "code": "DontUseThisJelly",
+          "reward": "Basic Bee Jelly x1"
+        },
+        {
+          "code": "OnettJelly",
+          "reward": "Exhausted Bee Jelly x1"
+        },
+        {
+          "code": "Nonchalant",
+          "reward": "Rad Bee Jelly x1 Red Boost x10 Mushroom Field Icon Mushroom Field Boost Ticket 5 Tickets Honey 5,000 Honey"
+        },
+        {
+          "code": "Change",
+          "reward": "Royal Jelly 1 Royal Jelly"
+        },
+        {
+          "code": "Keen4",
+          "reward": "Commander Bee Jelly x1 Mountain Top Field Icon Mountain Top Field Boost x3 Ticket 3 Tickets Honey 10,000 Honey"
+        },
+        {
+          "code": "PandaPower",
+          "reward": "Panda Bear Morph Bamboo Field Icon Bamboo Field Boost Haste x10 Focus x10 Rage Ticket 3 Tickets Honey 3,000 Honey"
+        },
+        {
+          "code": "Friday",
+          "reward": "Honey 10,000 Honey Ticket 5 Tickets Bamboo Field Icon Bamboo Field Boost x5 Strawberry Field Icon Strawberry Field x5 Royal Jelly 1 Royal Jelly Haste+"
+        },
+        {
+          "code": "Wax2",
+          "reward": "Ticket 5 Tickets (\"wax2 was a code by accident for a while. When I was testing codes I put it in there and forgot to take it out\")"
+        },
+        {
+          "code": "Arizona",
+          "reward": "Ticket 5 Tickets Gumdrops 10 Gumdrops Baby Love Polar Bear Morph Haste+ Cactus Field Icon Cactus Field Boost x4"
+        },
+        {
+          "code": "AccentMaster",
+          "reward": "Baby Love Mushroom Field Icon Mushroom Field Boost Sunflower Field Icon Sunflower Field Boost Dandelion Field Icon Dandelion Field Boost Blue Flower Field Icon Blue Flower Field Boost Royal Jelly 1 Ro"
+        }
+      ],
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T12:13:57+00:00"
+    },
+    "anime-defenders": {
+      "slug": "anime-defenders",
+      "name": "Anime Defenders",
+      "platform": "Roblox",
+      "category": "roblox",
+      "active": [
+        {
+          "code": "merrychristmas",
+          "reward": "1,000 SnowFlakes"
+        },
+        {
+          "code": "hollydefenders",
+          "reward": "1 Wish"
+        },
+        {
+          "code": "xmassoon",
+          "reward": "1 Wish"
+        },
+        {
+          "code": "sowy4delay",
+          "reward": "5 Divine Trait Crystal"
+        },
+        {
+          "code": "goodbyehelene",
+          "reward": "800 Ancient Relic"
+        },
+        {
+          "code": "sayonaramilton",
+          "reward": "8 Divine Trait Crystal"
+        },
+        {
+          "code": "redone",
+          "reward": "1 Wish"
+        },
+        {
+          "code": "elements",
+          "reward": "1000 Ancient Relic"
+        },
+        {
+          "code": "skilltrees",
+          "reward": "5 Divine Trait Crystal"
+        },
+        {
+          "code": "update6",
+          "reward": "1,000 gems"
+        },
+        {
+          "code": "qolupdate",
+          "reward": "1,000 gems"
+        },
+        {
+          "code": "Fivepointfive",
+          "reward": "100 Solar token"
+        },
+        {
+          "code": "tyforfeedback",
+          "reward": "100 Aqua token"
+        },
+        {
+          "code": "adforever",
+          "reward": "100 Flame token"
+        },
+        {
+          "code": "apologydefenders",
+          "reward": "4 Wish"
+        },
+        {
+          "code": "athenyxlivex",
+          "reward": "100 Solar token"
+        },
+        {
+          "code": "newrealmx",
+          "reward": "100 Aqua token"
+        },
+        {
+          "code": "megaupdatex",
+          "reward": "100 flame token"
+        },
+        {
+          "code": "fortunetickets",
+          "reward": "100 tickets"
+        },
+        {
+          "code": "codeis",
+          "reward": "500 gems"
+        },
+        {
+          "code": "incredibilli",
+          "reward": "1500 gems"
+        },
+        {
+          "code": "dragonpart1",
+          "reward": "1000 gems"
+        },
+        {
+          "code": "divinespirits",
+          "reward": "500 gems"
+        },
+        {
+          "code": "summertime",
+          "reward": "800 gems"
+        },
+        {
+          "code": "subcool",
+          "reward": "50 Gems"
+        },
+        {
+          "code": "sub2toadboigaming",
+          "reward": "50 Gems"
+        },
+        {
+          "code": "sub2mozking",
+          "reward": "50 Gems"
+        },
+        {
+          "code": "sub2karizmaqt",
+          "reward": "50 Gems"
+        },
+        {
+          "code": "sub2jonaslyz",
+          "reward": "50 Gems"
+        },
+        {
+          "code": "sub2riktime",
+          "reward": "50 Gems"
+        },
+        {
+          "code": "sub2nagblox",
+          "reward": "50 Gems"
+        }
+      ],
+      "expired": [
+        {
+          "code": "thanks500k",
+          "reward": "500 Gems"
+        },
+        {
+          "code": "idk",
+          "reward": "750 Gems"
+        },
+        {
+          "code": "release2024",
+          "reward": "500 Gems"
+        },
+        {
+          "code": "200kholymoly",
+          "reward": "1000 Gems"
+        },
+        {
+          "code": "update2",
+          "reward": "600 Gems"
+        },
+        {
+          "code": "wsindach4ht",
+          "reward": "500 Gems"
+        },
+        {
+          "code": "dayum100m",
+          "reward": "500 Gems"
+        },
+        {
+          "code": "thanks400k",
+          "reward": "500 Gems"
+        },
+        {
+          "code": "sorry4delay",
+          "reward": "500 Gems"
+        },
+        {
+          "code": "raidsarecool",
+          "reward": "500 Gems"
+        },
+        {
+          "code": "adontop",
+          "reward": "250 Gems"
+        }
+      ],
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T12:13:57+00:00"
+    },
+    "genshin-impact": {
+      "slug": "genshin-impact",
+      "name": "Genshin Impact",
+      "platform": "PC / Mobile / Console",
+      "category": "gacha",
+      "active": [
+        {
+          "code": "PJ2KEBRAYSRM",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
+        },
+        {
+          "code": "QYJWQVRI39BE",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
+        },
+        {
+          "code": "CDOF4X83H7X2",
+          "reward": "Mora ×10000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Stir-Fried Fish Noodles ×5, Jueyun Chili Chicken ×5"
+        },
+        {
+          "code": "QYJW21ZVV5Z8",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
+        },
+        {
+          "code": "QYJW92K1DS3X",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
+        },
+        {
+          "code": "QYJWFB784MFL",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
+        },
+        {
+          "code": "POYMANSXF877",
+          "reward": "Primogem ×20, Geode of Replication ×160"
+        },
+        {
+          "code": "AZHGG7H2ZQZS",
+          "reward": "Mora ×10000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Jueyun Chili Chicken ×5, Stir-Fried Fish Noodles ×5"
+        },
+        {
+          "code": "KHTQ9H12ZRJO",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
+        },
+        {
+          "code": "BDDXLL2RKD9S",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
+        },
+        {
+          "code": "YSUQJBOHAYII",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
+        },
+        {
+          "code": "ANASTASYA",
+          "reward": "Mora ×20000, Hero's Wit ×2, Mystic Enhancement Ore ×2"
+        },
+        {
+          "code": "GS73XOQOTQ",
+          "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5"
+        },
+        {
+          "code": "GS73XIABBB",
+          "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5"
+        },
+        {
+          "code": "GS73XANLRT",
+          "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5"
+        }
+      ],
+      "expired": [
+        {
+          "code": "6ALMWAVKLK35",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "7TLMXSD243JR",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "AEXK6S4U93CF",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "DEOB21CK9Y6N",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "EMVDL6W28D8A",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "GENSHINGIFT",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "HVDLLZ29Y26W",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "HVQAUTYB8NKE",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "JS45ETDJLKMD",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "LA5E77CLZX5V",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "MTLF6DKA7PQZ",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "PAGG9M78TJBQ",
+          "reward": "Expired promo reward"
+        }
+      ],
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T12:13:57+00:00"
+    },
+    "honkai-star-rail": {
+      "slug": "honkai-star-rail",
+      "name": "Honkai: Star Rail",
+      "platform": "PC / Mobile / PS5",
+      "category": "gacha",
+      "active": [
+        {
+          "code": "STARRAILGIFT",
+          "reward": "Stellar Jade x100, Traveler's Guide x4, Bottled Soda x5, Credit x50,000"
+        },
+        {
+          "code": "4TKSX77Y58QK",
+          "reward": "Free items"
+        },
+        {
+          "code": "CREATIONNYMPH",
+          "reward": "Stellar Jade x60, Fuel x1, Heroic Variable x1"
+        },
+        {
+          "code": "OMEGA",
+          "reward": "Stellar Jade x60, Fuel x1"
+        },
+        {
+          "code": "AEONAHA",
+          "reward": "Traveler's Guide ×3, Aeon Balloon ×2"
+        },
+        {
+          "code": "7B4VU9SSYEVT",
+          "reward": "Stellar Jade ×50, Credit ×10000"
+        },
+        {
+          "code": "HT4DV8SBYFTB",
+          "reward": "Stellar Jade ×100, Credit ×50000"
+        },
+        {
+          "code": "7SLDDQTSZESF",
+          "reward": "Stellar Jade ×100, Traveler's Guide ×5"
+        },
+        {
+          "code": "4A5DU8BBHXT3",
+          "reward": "Stellar Jade ×100, Refined Aether ×4"
+        },
+        {
+          "code": "REDVELVETFR1",
+          "reward": "Stellar Jade ×60"
+        },
+        {
+          "code": "2026HYFXOXO",
+          "reward": "Stellar Jade ×60"
+        },
+        {
+          "code": "5S6ZHRWTDNJB",
+          "reward": "60 stellar jade"
+        },
+        {
+          "code": "IFYOUAREREADINGTHIS",
+          "reward": "60 stellar jade and one fuel"
+        },
+        {
+          "code": "FAREWELL",
+          "reward": "60 stellar jade and one fuel"
+        },
+        {
+          "code": "CTK5DRQVT48F",
+          "reward": "In-game rewards"
+        }
+      ],
+      "expired": [
+        {
+          "code": "0206GRANDOPEN",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "0206PENACONY",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "0206STARRAIL",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "0327CARNIVAL",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "2AQA294J5R37",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "2B8PN53ABVQT",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "2S8N6M3ATV6T",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "2SP2XE4YBJBB",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "2T3Z77PLCK67",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "2T7BP4JVEBT7",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "3A23UG9FR24T",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "3AJUD36P766B",
+          "reward": "Expired promo reward"
+        }
+      ],
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T12:13:57+00:00"
+    },
+    "zenless-zone-zero": {
+      "slug": "zenless-zone-zero",
+      "name": "Zenless Zone Zero",
+      "platform": "PC / Mobile / PS5",
+      "category": "gacha",
+      "active": [
+        {
+          "code": "ZENLESSGIFT",
+          "reward": "Polychrome x50, Official Investigator Log x2, W-Engine Power Supply x3, Bangboo Algorithm Module x1"
+        },
+        {
+          "code": "ZZZ34SUNBRINGER",
+          "reward": "Polychrome ×60, Denny ×6666"
+        },
+        {
+          "code": "ZZZHSRCOLLAB",
+          "reward": "Polychrome ×50"
+        },
+        {
+          "code": "INKSHIFT34",
+          "reward": "Polychrome ×20, Denny ×2,222"
+        },
+        {
+          "code": "LEVELUP34",
+          "reward": "Polychrome ×20, Denny ×2,222"
+        },
+        {
+          "code": "HOLLOWRUN34",
+          "reward": "Polychrome ×20, Denny ×2,222"
+        },
+        {
+          "code": "RETURN2ZZZ",
+          "reward": "Polychrome ×60, Denny ×6,666"
+        }
+      ],
+      "expired": [
+        {
+          "code": "4BPDRBT459RH",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "BANDP43VWC7H",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "CATCHABOO",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "HSAHLWFEFE",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "KANURBT5MQ8D",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "NB6D9SB4MPSZ",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "NS6U9TTLM6AV",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "SGJADSHBF",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "USNC9SB4499R",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "VIRTUALREVENGE",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "XTNDQAS44985",
+          "reward": "Expired promo reward"
+        },
+        {
+          "code": "ZENLESSLAUNCH",
+          "reward": "Expired promo reward"
+        }
+      ],
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T12:13:57+00:00"
+    },
+    "wuthering-waves": {
+      "slug": "wuthering-waves",
+      "name": "Wuthering Waves",
+      "platform": "PC / Mobile / PS5",
+      "category": "gacha",
+      "active": [
+        {
+          "code": "NEWFEDERATION",
+          "reward": "Astrite 100 Premium Resonance Potion 3 Advanced Revival Inhaler 2"
+        },
+        {
+          "code": "CHAPTEROFTHEYEAR",
+          "reward": "Astrite 100 Premium Enclosure Tank III 2 Shell Credit 40,000"
+        },
+        {
+          "code": "MECHREADY",
+          "reward": "Astrite 100 Premium Tuner 20 Advanced Sealed Tube 5"
+        },
+        {
+          "code": "WUTHERINGGIFT",
+          "reward": "Astrite 50 Premium Resonance Potion 2 Medium Revival Inhaler 2 Medium Energy Bag 2 Shell Credit 10,000"
+        }
+      ],
+      "expired": [
+        {
+          "code": "FALLINGSANCTUM",
+          "reward": "Astrite 100 Premium Resonance Potion 3 Advanced Revival Inhaler 2"
+        },
+        {
+          "code": "FINDSENTINEL",
+          "reward": "Astrite 100 Premium Enclosure Tank 2 Shell Credit 40,000"
+        },
+        {
+          "code": "WAKINGMOON",
+          "reward": "Astrite 100 Premium Tuner 20 Advanced Sealed Tube 5"
+        },
+        {
+          "code": "HEARTOFSWORD",
+          "reward": "Astrite 100 Advanced Resonance Potion 3 Medium Revival Inhaler 2"
+        },
+        {
+          "code": "ETERNALFLAME",
+          "reward": "Astrite 100 Advanced Energy Core 3 Medium Nutrient Block 2"
+        },
+        {
+          "code": "THEANSWER",
+          "reward": "Astrite 100 Advanced Enclosure Tank 3 Shell Credit 20,000"
+        },
+        {
+          "code": "MECHANISMCITY",
+          "reward": "Astrite 100 Premium Resonance Potion 4 Advanced Energy Core 5"
+        },
+        {
+          "code": "INTOTHEFOG",
+          "reward": "Astrite 100 Forgery Premium Supply 2 Shell Credit 20,000"
+        },
+        {
+          "code": "REUNION",
+          "reward": "Astrite 100 Premium Tuner 20 Advanced Sealed Tube 5"
+        },
+        {
+          "code": "STRANGEVISITORS",
+          "reward": "Astrite 100 Advanced Resonance Potion 3 Medium Revival Inhaler 2"
+        },
+        {
+          "code": "BEYONDTHEDOOR",
+          "reward": "Astrite 100 Advanced Energy Core 3 Medium Nutrient Block 2"
+        },
+        {
+          "code": "SAYCHEESE",
+          "reward": "Astrite 100 Advanced Enclosure Tank 3 Shell Credit 20,000"
+        },
+        {
+          "code": "FACEALEPH1",
+          "reward": "Astrite 100 Premium Resonance Potion 4 Advanced Energy Core 5"
+        },
+        {
+          "code": "2NDANNIVERSARY",
+          "reward": "Astrite 100 Forgery Premium Supply 2 Shell Credit 40,000"
+        },
+        {
+          "code": "EVERSHINE",
+          "reward": "Astrite 100 Premium Tuner 20 Advanced Sealed Tube 5"
+        }
+      ],
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T12:13:57+00:00"
+    },
+    "cookie-run-kingdom": {
+      "slug": "cookie-run-kingdom",
+      "name": "Cookie Run: Kingdom",
+      "platform": "Android / iOS / PC",
+      "category": "mobile",
+      "active": [
+        {
+          "code": "CRKINTAIWAN2026",
+          "reward": "Butter Amber Butter Amber 1 Radiant Beascuit Dough Radiant Beascuit Dough 50 Skill Powder Concentrate Lv.80 Skill Powder Concentrate Lv.80 1 Star Jelly Concentrate Lv.80 Star Jelly Concentrate Lv.80 1"
+        },
+        {
+          "code": "CRKINTAIPEI2026",
+          "reward": "Fateful Cookie Cutter Fateful Cookie Cutter 5 Crystals 3,000 Rainbow Cube Rainbow Cube 1,500 Radiant Beascuit Dough Radiant Beascuit Dough 50 Butter Amber Butter Amber 1"
+        },
+        {
+          "code": "CRKTWILIGHTLIVE",
+          "reward": "Fateful Cookie Cutter Fateful Cookie Cutter 15 Crystals 5,000 Rainbow Cube Rainbow Cube 4,500 Radiant Beascuit Dough Radiant Beascuit Dough 200 Butter Amber Butter Amber 3"
+        },
+        {
+          "code": "KINGDOMSTAR2026",
+          "reward": "EXP Star Jelly Lv.3 EXP Star Jelly Lv.3 555 EXP Star Jelly Lv.4 EXP Star Jelly Lv.4 555 EXP Star Jelly Lv.5 EXP Star Jelly Lv.5 555 EXP Star Jelly Lv.6 EXP Star Jelly Lv.6 555 EXP Star Jelly Lv.7 EXP"
+        },
+        {
+          "code": "CRKANIMEIMPULSE2026",
+          "reward": "Crystals 5,000 Rainbow Cube Rainbow Cube 3,000"
+        },
+        {
+          "code": "XMASINKINGDOM",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "TRENDYCOOKIESYT",
+          "reward": "Crystals 3,000 Rainbow Cube Rainbow Cube 1,500 Choco Chalk Choco Chalk 1,000"
+        },
+        {
+          "code": "THANX300MPLAYERS",
+          "reward": "Crystals 3,000"
+        },
+        {
+          "code": "SPECIALONAIR",
+          "reward": "Fateful Cookie Cutter Fateful Cookie Cutter 15 Crystals 5,000 Rainbow Cube Rainbow Cube 4,500 Radiant Beascuit Dough Radiant Beascuit Dough 200 Butter Amber Butter Amber 3"
+        }
+      ],
+      "expired": [],
+      "verified_date": "Dec 13, 2026",
+      "last_checked": "2026-12-13T12:13:57+00:00"
+    }
+  }
+}

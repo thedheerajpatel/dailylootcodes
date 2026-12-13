@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | DailyLootCodes</title>
+  <meta name="description" content="Privacy Policy for DailyLootCodes.com including cookies and third-party advertising disclosures.">
+  <link rel="canonical" href="https://dailylootcodes.com/privacy-policy/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DailyLootCodes">
+  <meta property="og:title" content="Privacy Policy | DailyLootCodes">
+  <meta property="og:description" content="Privacy Policy for DailyLootCodes.com including cookies and third-party advertising disclosures.">
+  <meta property="og:url" content="https://dailylootcodes.com/privacy-policy/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#070b14">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="alternate" type="application/rss+xml" title="DailyLootCodes RSS Feed" href="https://dailylootcodes.com/feed.xml">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <img src="../assets/favicon.svg" alt="" width="30" height="30" fetchpriority="high">
+        <span>Daily<span class="brand-accent">LootCodes</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="../">All Games</a></li>
+          <li><a href="../games/blox-fruits/">Blox Fruits</a></li>
+          <li><a href="../games/genshin-impact/">Genshin</a></li>
+          <li><a href="../about/">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" class="container">
+    <article class="info-panel">
+      <h1>Privacy Policy</h1>
+      <p>At DailyLootCodes.com, we respect your privacy. We do not require account registration or collect personal information to browse or copy redeem codes.</p>
+      <h2>Third-Party Advertising &amp; Cookies</h2>
+      <p>We partner with third-party advertising networks (including Adsterra) to keep this service free. These partners may use cookies, web beacons, or anonymous browser identifiers to serve relevant ads and cap ad frequency.</p>
+      <h2>Browser Storage</h2>
+      <p>We use local <code>sessionStorage</code> strictly to pace verification prompts and enhance your browsing experience.</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 DailyLootCodes.com — Independent Game Reward &amp; Redeem Code Tracker. Not affiliated with game publishers.</p>
+      <ul class="footer-links">
+        <li><a href="../about/">About</a></li>
+        <li><a href="../privacy-policy/">Privacy Policy</a></li>
+        <li><a href="../terms/">Terms</a></li>
+        <li><a href="../contact/">Contact</a></li>
+        <li><a href="../sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </footer>
+  <dialog id="claim-dialog" class="claim-dialog" closedby="any" aria-labelledby="claim-dialog-title">
+    <div class="dialog-head">
+      <h1 id="claim-dialog-title">Verify &amp; Claim Code</h1>
+      <form method="dialog">
+        <button type="submit" class="dialog-close" aria-label="Close dialog">✕</button>
+      </form>
+    </div>
+    <div id="claim-step-verify">
+      <p id="claim-status-text" class="muted">Checking live code status...</p>
+      <progress id="claim-progress" class="claim-progress" value="10" max="100"></progress>
+      <p class="muted">Hang tight — verifying active reward availability.</p>
+    </div>
+    <div id="claim-step-ready" hidden>
+      <p class="muted" id="revealed-reward-text"></p>
+      <div class="revealed-box">
+        <div id="revealed-code-text" class="revealed-code"></div>
+      </div>
+      <div class="dialog-actions">
+        <button type="button" id="copy-code-btn" class="btn btn-primary">Copy Code</button>
+        <a id="official-redeem-link" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer">Open Official Redeem</a>
+      </div>
+    </div>
+  </dialog>
+  <script src="../assets/ads-config.js" defer></script>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

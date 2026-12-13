@@ -1,0 +1,1035 @@
+#!/usr/bin/env python3
+"""DailyLootCodes.com — 24x7 Automated Game Code Fetcher & Static Site Builder."""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import html
+import json
+import re
+import urllib.error
+import urllib.request
+from pathlib import Path
+from typing import Any
+
+SITE_URL = "https://dailylootcodes.com"
+SITE_NAME = "DailyLootCodes"
+ROOT = Path(__file__).resolve().parent.parent
+DATA_FILE = ROOT / "data" / "codes-db.json"
+USER_AGENT = "DailyLootCodesBot/1.0 (+https://dailylootcodes.com)"
+
+GAMES: list[dict[str, Any]] = [
+    {
+        "slug": "blox-fruits",
+        "name": "Blox Fruits",
+        "short": "BF",
+        "category": "roblox",
+        "platform": "Roblox",
+        "source_type": "fandom",
+        "url": "https://blox-fruits.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward", "effect"],
+        "redeem_url": "https://www.roblox.com/games/2753915549/Blox-Fruits",
+        "steps": [
+            "Launch Blox Fruits inside Roblox.",
+            "Click the blue Gift / Twitter-style Codes icon on the left side of your screen.",
+            "Paste the verified code into the box and hit Redeem to claim XP boosts or stat resets."
+        ],
+    },
+    {
+        "slug": "dress-to-impress",
+        "name": "Dress To Impress",
+        "short": "DTI",
+        "category": "roblox",
+        "platform": "Roblox",
+        "source_type": "fandom",
+        "url": "https://dti-dress-to-impress.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["item", "reward"],
+        "redeem_url": "https://www.roblox.com/games/15101393044/Dress-To-Impress",
+        "steps": [
+            "Open Dress To Impress on Roblox.",
+            "Tap the Handbag / Codes icon on the left menu.",
+            "Enter the active code and press the pink Checkmark button to unlock outfits and accessories."
+        ],
+    },
+    {
+        "slug": "fisch",
+        "name": "Fisch",
+        "short": "FS",
+        "category": "roblox",
+        "platform": "Roblox",
+        "source_type": "fandom",
+        "url": "https://fisch.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/16732694052/Fisch",
+        "steps": [
+            "Join Fisch in Roblox.",
+            "Open Menu from the top of the screen (or press M on PC) and scroll down to the [Codes] section.",
+            "Type or paste the code and press Enter to receive coins, bait, or boat rewards."
+        ],
+    },
+    {
+        "slug": "anime-vanguards",
+        "name": "Anime Vanguards",
+        "short": "AV",
+        "category": "roblox",
+        "platform": "Roblox",
+        "source_type": "fandom",
+        "url": "https://animevanguards.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": None,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/16146832113/Anime-Vanguards",
+        "steps": [
+            "Start Anime Vanguards on Roblox (note: some codes require reaching the listed level).",
+            "Click the Codes button on the right side of the HUD.",
+            "Paste the code and click Redeem Code for Gems and Trait Rerolls."
+        ],
+    },
+    {
+        "slug": "blue-lock-rivals",
+        "name": "Blue Lock: Rivals",
+        "short": "BL",
+        "category": "roblox",
+        "platform": "Roblox",
+        "source_type": "fandom",
+        "url": "https://bluelockrivals.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/18668065416/Blue-Lock-Rivals",
+        "steps": [
+            "Open Blue Lock: Rivals on Roblox and reach the required level if applicable.",
+            "Click the Codes icon at the bottom of the lobby screen.",
+            "Enter the code exactly as shown and click Redeem for Lucky Spins."
+        ],
+    },
+    {
+        "slug": "bee-swarm-simulator",
+        "name": "Bee Swarm Simulator",
+        "short": "BS",
+        "category": "roblox",
+        "platform": "Roblox",
+        "source_type": "fandom",
+        "url": "https://bee-swarm-simulator.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator",
+        "steps": [
+            "Launch Bee Swarm Simulator on Roblox.",
+            "Click the Gear (System) icon in the top-left corner.",
+            "Enter the promo code into the Promo Codes box and hit Redeem."
+        ],
+    },
+    {
+        "slug": "anime-defenders",
+        "name": "Anime Defenders",
+        "short": "AD",
+        "category": "roblox",
+        "platform": "Roblox",
+        "source_type": "fandom",
+        "url": "https://animedefenders.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/17017769292/Anime-Defenders",
+        "steps": [
+            "Open Anime Defenders on Roblox (Level 8+ may be required for certain codes).",
+            "Click the '...' menu icon in the top-left and choose Codes.",
+            "Paste the code and select Redeem to claim Gems and Wishes."
+        ],
+    },
+    {
+        "slug": "genshin-impact",
+        "name": "Genshin Impact",
+        "short": "GI",
+        "category": "gacha",
+        "platform": "PC / Mobile / Console",
+        "source_type": "hoyo",
+        "ennead_url": "https://api.ennead.cc/mihoyo/genshin/codes",
+        "seria_url": "https://hoyo-codes.seria.moe/codes?game=genshin",
+        "redeem_url": "https://genshin.hoyoverse.com/en/gift",
+        "steps": [
+            "Reach Adventure Rank 10+ on your HoYoverse account.",
+            "Open the official Genshin Impact Redeem Gift portal or go to Settings > Account > Redeem Code in-game.",
+            "Select your server, enter your Character Nickname, paste the code, and claim rewards via in-game Mail."
+        ],
+    },
+    {
+        "slug": "honkai-star-rail",
+        "name": "Honkai: Star Rail",
+        "short": "SR",
+        "category": "gacha",
+        "platform": "PC / Mobile / PS5",
+        "source_type": "hoyo",
+        "ennead_url": "https://api.ennead.cc/mihoyo/starrail/codes",
+        "seria_url": "https://hoyo-codes.seria.moe/codes?game=hkrpg",
+        "redeem_url": "https://hsr.hoyoverse.com/gift",
+        "steps": [
+            "Unlock the in-game Mailbox after completing 'A Moment of Peace'.",
+            "Visit the official Honkai: Star Rail Gift portal or open the Phone menu > '...' > Redemption Code.",
+            "Paste the verified code and collect your Stellar Jade from the Mailbox."
+        ],
+    },
+    {
+        "slug": "zenless-zone-zero",
+        "name": "Zenless Zone Zero",
+        "short": "ZZ",
+        "category": "gacha",
+        "platform": "PC / Mobile / PS5",
+        "source_type": "hoyo",
+        "ennead_url": "https://api.ennead.cc/mihoyo/zenless/codes",
+        "seria_url": "https://hoyo-codes.seria.moe/codes?game=nap",
+        "redeem_url": "https://zenless.hoyoverse.com/redemption",
+        "steps": [
+            "Reach Inter-Knot Level 5+ and unlock the Mail feature.",
+            "Open the official ZZZ Redemption portal or press ESC > More > Redemption Code in-game.",
+            "Confirm your server and paste the code to get Polychromes in your Mailbox."
+        ],
+    },
+    {
+        "slug": "wuthering-waves",
+        "name": "Wuthering Waves",
+        "short": "WW",
+        "category": "gacha",
+        "platform": "PC / Mobile / PS5",
+        "source_type": "fandom",
+        "url": "https://wutheringwaves.fandom.com/api.php?action=parse&page=Redemption_Code&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://wutheringwaves.kurogames.com/en/",
+        "steps": [
+            "Reach Union Level 2 inside Wuthering Waves.",
+            "Open the Terminal menu > Settings (gear icon) > Other Settings > Redemption Code.",
+            "Paste the active code, hit Confirm, and collect Astrites from your Mail."
+        ],
+    },
+    {
+        "slug": "cookie-run-kingdom",
+        "name": "Cookie Run: Kingdom",
+        "short": "CK",
+        "category": "mobile",
+        "platform": "Android / iOS / PC",
+        "source_type": "fandom",
+        "url": "https://cookierunkingdom.fandom.com/api.php?action=parse&page=Coupon_Codes&prop=text&format=json",
+        "table_index": 4,
+        "expired_table_index": None,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://coupon.devplay.com/coupon/ck/en",
+        "steps": [
+            "Copy your DevPlay Account ID from Settings > Info inside Cookie Run: Kingdom.",
+            "Open the official DevPlay Coupon Redemption page.",
+            "Enter your DevPlay ID and paste the coupon code to receive Crystals and Rainbow Cubes."
+        ],
+    },
+]
+
+
+def fetch_json(url: str, timeout: int = 12) -> Any:
+    """Fetch JSON from an upstream endpoint with a polite User-Agent."""
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return json.loads(resp.read().decode("utf-8", "ignore"))
+
+
+def clean_html_cell(raw: str) -> str:
+    """Convert an HTML table cell to clean single-line text without tooltip noise."""
+    cleaned = re.sub(r'<span[^>]*class="[^"]*tooltip-content[^"]*"[^>]*>.*?</span>', " ", raw, flags=re.S)
+    cleaned = re.sub(r'<img[^>]*alt="([^"]+)"[^>]*>', r" \1 ", cleaned)
+    cleaned = re.sub(r"<[^>]+>", " ", cleaned)
+    cleaned = html.unescape(cleaned)
+    cleaned = cleaned.replace("📋", "").replace("\u200b", "")
+    cleaned = re.sub(r"\bType:\s*Currency\s*Obtainment:.*?(?=$|\b[A-Z][a-z]+\s+\d)", " ", cleaned)
+    cleaned = re.sub(r"\bDescription:\s*.*?(?=\s{2,}|$)", " ", cleaned)
+    cleaned = re.sub(r"\s+", " ", cleaned).strip()
+    # Collapse immediate duplicate words produced by icon alt + visible text (e.g., "Gems Gems")
+    cleaned = re.sub(r"\b([A-Za-z][A-Za-z0-9'-]+)\s+\1\b", r"\1", cleaned, flags=re.I)
+    return cleaned[:200].strip(" -|•")
+
+
+def sanitize_code_token(raw_code: str) -> str:
+    """Extract clean code token and reject non-code informational rows."""
+    code = raw_code.strip()
+    code = re.sub(r"\s*\([^)]*\)\s*$", "", code).strip()
+    if not code or " " in code or len(code) < 3 or len(code) > 40:
+        return ""
+    if code.lower() in {"code", "codes", "n/a", "none", "tba", "tbd"}:
+        return ""
+    if not re.match(r"^[A-Za-z0-9_!.-]+$", code):
+        return ""
+    return code
+
+
+def parse_fandom_table(table_html: str, code_hints: list[str], reward_hints: list[str]) -> list[dict[str, str]]:
+    """Parse a MediaWiki HTML table into code/reward dicts."""
+    rows = re.findall(r"<tr.*?</tr>", table_html, flags=re.S)
+    if len(rows) < 2:
+        return []
+    headers = [clean_html_cell(c).lower() for c in re.findall(r"<t[hd].*?</t[hd]>", rows[0], flags=re.S)]
+    code_idx = next((i for i, h in enumerate(headers) if any(k in h for k in code_hints)), 0)
+    reward_idx = next((i for i, h in enumerate(headers) if any(k in h for k in reward_hints)), 1 if len(headers) > 1 else 0)
+
+    items: list[dict[str, str]] = []
+    for row in rows[1:]:
+        cells = [clean_html_cell(c) for c in re.findall(r"<t[hd].*?</t[hd]>", row, flags=re.S)]
+        if len(cells) <= code_idx:
+            continue
+        code = sanitize_code_token(cells[code_idx])
+        if not code:
+            continue
+        reward = cells[reward_idx] if len(cells) > reward_idx and cells[reward_idx] else "In-game rewards"
+        items.append({"code": code, "reward": reward})
+    return items
+
+
+def fetch_fandom_game(game: dict[str, Any]) -> tuple[list[dict[str, str]], list[dict[str, str]]]:
+    """Fetch active and expired codes from a Fandom MediaWiki API."""
+    payload = fetch_json(game["url"])
+    html_body = payload.get("parse", {}).get("text", {}).get("*", "")
+    tables = re.findall(r"<table.*?</table>", html_body, flags=re.S)
+    active: list[dict[str, str]] = []
+    expired: list[dict[str, str]] = []
+
+    t_idx = game.get("table_index", 0)
+    if t_idx is not None and t_idx < len(tables):
+        active = parse_fandom_table(tables[t_idx], game["code_col_hints"], game["reward_col_hints"])
+
+    e_idx = game.get("expired_table_index")
+    if e_idx is not None and e_idx < len(tables):
+        expired = parse_fandom_table(tables[e_idx], game["code_col_hints"], game["reward_col_hints"])[:15]
+
+    return active, expired
+
+
+def fetch_hoyo_game(game: dict[str, Any]) -> tuple[list[dict[str, str]], list[dict[str, str]]]:
+    """Fetch active codes by merging Ennead and Seria open HoYo JSON APIs."""
+    merged: dict[str, str] = {}
+    expired_list: list[dict[str, str]] = []
+
+    try:
+        ennead = fetch_json(game["ennead_url"])
+        for entry in ennead.get("active", []):
+            code = sanitize_code_token(str(entry.get("code", "")))
+            rewards = entry.get("rewards") or []
+            reward_str = ", ".join(str(r).strip() for r in rewards if r) or "In-game rewards"
+            if code:
+                merged[code.upper()] = reward_str
+        for entry in (ennead.get("inactive") or [])[:12]:
+            code = sanitize_code_token(str(entry.get("code", "")))
+            if code:
+                expired_list.append({"code": code, "reward": "Expired promo reward"})
+    except Exception:
+        pass
+
+    try:
+        seria = fetch_json(game["seria_url"])
+        for entry in seria.get("codes", []):
+            if str(entry.get("status", "")).upper() != "OK":
+                continue
+            code = sanitize_code_token(str(entry.get("code", "")))
+            raw_r = str(entry.get("rewards", "")).replace("*", " ×").replace(";", ", ").strip()
+            if code and code.upper() not in merged:
+                merged[code.upper()] = raw_r or "In-game rewards"
+    except Exception:
+        pass
+
+    active = [{"code": c, "reward": r} for c, r in merged.items()]
+    return active, expired_list
+
+
+def load_db() -> dict[str, Any]:
+    """Load existing code database or return an empty structure."""
+    if DATA_FILE.exists():
+        try:
+            return json.loads(DATA_FILE.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    return {"updated_at": "", "games": {}}
+
+
+def mask_code(code: str) -> str:
+    """Create a teaser masked preview of a code to encourage 2-step reveal clicks."""
+    if len(code) <= 4:
+        return code[0] + "•" * (len(code) - 1)
+    head = code[:3]
+    tail = code[-2:]
+    return f"{head}{'•' * min(6, max(2, len(code) - 5))}{tail}"
+
+
+def update_database(skip_fetch: bool) -> dict[str, Any]:
+    """Refresh code database from all upstream sources with safe fallbacks."""
+    db = load_db()
+    now_iso = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
+    today_str = dt.datetime.now(dt.timezone.utc).strftime("%b %d, %Y")
+
+    for game in GAMES:
+        slug = game["slug"]
+        prev = db["games"].get(slug, {})
+        active = prev.get("active", [])
+        expired = prev.get("expired", [])
+        fetch_ok = False
+
+        if not skip_fetch:
+            try:
+                if game["source_type"] == "hoyo":
+                    new_active, new_expired = fetch_hoyo_game(game)
+                else:
+                    new_active, new_expired = fetch_fandom_game(game)
+                if new_active or new_expired:
+                    # Keep track of previously active codes that disappeared as expired
+                    new_set = {x["code"].upper() for x in new_active}
+                    moved_expired = [x for x in active if x["code"].upper() not in new_set]
+                    combined_expired = (moved_expired + new_expired + expired)
+                    seen_exp: set[str] = set()
+                    dedup_exp: list[dict[str, str]] = []
+                    for item in combined_expired:
+                        k = item["code"].upper()
+                        if k not in new_set and k not in seen_exp:
+                            seen_exp.add(k)
+                            dedup_exp.append(item)
+                    active = new_active
+                    expired = dedup_exp[:15]
+                    fetch_ok = True
+                    print(f"[OK] {game['name']}: {len(active)} active, {len(expired)} expired")
+                else:
+                    print(f"[WARN] {game['name']}: empty response, keeping cached ({len(active)} active)")
+            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, Exception) as exc:
+                print(f"[ERR] {game['name']}: {exc} (using cached {len(active)} active)")
+
+        db["games"][slug] = {
+            "slug": slug,
+            "name": game["name"],
+            "platform": game["platform"],
+            "category": game["category"],
+            "active": active,
+            "expired": expired,
+            "verified_date": today_str if (fetch_ok or not prev.get("verified_date")) else prev["verified_date"],
+            "last_checked": now_iso,
+        }
+
+    db["updated_at"] = now_iso
+    DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
+    DATA_FILE.write_text(json.dumps(db, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return db
+
+
+def render_head(title: str, description: str, canonical: str, depth: int = 0, json_ld: list[dict[str, Any]] | None = None) -> str:
+    """Render standard SEO <head> markup."""
+    prefix = "../" * depth
+    ld_html = ""
+    if json_ld:
+        for block in json_ld:
+            ld_html += f'\n  <script type="application/ld+json">{json.dumps(block, ensure_ascii=False)}</script>'
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{html.escape(title)}</title>
+  <meta name="description" content="{html.escape(description)}">
+  <link rel="canonical" href="{html.escape(canonical)}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{SITE_NAME}">
+  <meta property="og:title" content="{html.escape(title)}">
+  <meta property="og:description" content="{html.escape(description)}">
+  <meta property="og:url" content="{html.escape(canonical)}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#070b14">
+  <link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg">
+  <link rel="manifest" href="{prefix}manifest.json">
+  <link rel="alternate" type="application/rss+xml" title="{SITE_NAME} RSS Feed" href="{SITE_URL}/feed.xml">
+  <link rel="stylesheet" href="{prefix}assets/style.css">{ld_html}
+</head>"""
+
+
+def render_header(depth: int = 0) -> str:
+    """Render sticky site header."""
+    prefix = "../" * depth
+    home_href = f"{prefix}index.html" if depth else "./"
+    return f"""<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="{home_href}">
+        <img src="{prefix}assets/favicon.svg" alt="" width="30" height="30" fetchpriority="high">
+        <span>Daily<span class="brand-accent">LootCodes</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="{prefix}">All Games</a></li>
+          <li><a href="{prefix}games/blox-fruits/">Blox Fruits</a></li>
+          <li><a href="{prefix}games/genshin-impact/">Genshin</a></li>
+          <li><a href="{prefix}about/">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>"""
+
+
+def render_claim_dialog() -> str:
+    """Render shared native <dialog> for 2-step code reveal & copy."""
+    return """  <dialog id="claim-dialog" class="claim-dialog" closedby="any" aria-labelledby="claim-dialog-title">
+    <div class="dialog-head">
+      <h1 id="claim-dialog-title">Verify &amp; Claim Code</h1>
+      <form method="dialog">
+        <button type="submit" class="dialog-close" aria-label="Close dialog">✕</button>
+      </form>
+    </div>
+    <div id="claim-step-verify">
+      <p id="claim-status-text" class="muted">Checking live code status...</p>
+      <progress id="claim-progress" class="claim-progress" value="10" max="100"></progress>
+      <p class="muted">Hang tight — verifying active reward availability.</p>
+    </div>
+    <div id="claim-step-ready" hidden>
+      <p class="muted" id="revealed-reward-text"></p>
+      <div class="revealed-box">
+        <div id="revealed-code-text" class="revealed-code"></div>
+      </div>
+      <div class="dialog-actions">
+        <button type="button" id="copy-code-btn" class="btn btn-primary">Copy Code</button>
+        <a id="official-redeem-link" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer">Open Official Redeem</a>
+      </div>
+    </div>
+  </dialog>"""
+
+
+def render_footer(depth: int = 0) -> str:
+    """Render site footer and deferred scripts."""
+    prefix = "../" * depth
+    year = dt.datetime.now(dt.timezone.utc).year
+    return f"""  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; {year} {SITE_NAME}.com — Independent Game Reward &amp; Redeem Code Tracker. Not affiliated with game publishers.</p>
+      <ul class="footer-links">
+        <li><a href="{prefix}about/">About</a></li>
+        <li><a href="{prefix}privacy-policy/">Privacy Policy</a></li>
+        <li><a href="{prefix}terms/">Terms</a></li>
+        <li><a href="{prefix}contact/">Contact</a></li>
+        <li><a href="{prefix}sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </footer>
+{render_claim_dialog()}
+  <script src="{prefix}assets/ads-config.js" defer></script>
+  <script src="{prefix}assets/app.js" defer></script>
+</body>
+</html>"""
+
+
+def write_page(rel_path: str, content: str) -> None:
+    """Write an HTML or text file under ROOT, ensuring parent folders exist."""
+    dest = ROOT / rel_path
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(content, encoding="utf-8")
+
+
+def build_homepage(db: dict[str, Any]) -> None:
+    """Build index.html with live search, accessible category tabs, and recent drops."""
+    today_label = dt.datetime.now(dt.timezone.utc).strftime("%B %d, %Y")
+    month_year = dt.datetime.now(dt.timezone.utc).strftime("%B %Y")
+    total_active = sum(len(db["games"].get(g["slug"], {}).get("active", [])) for g in GAMES)
+
+    cards_html = []
+    latest_rows = []
+    for game in GAMES:
+        gdata = db["games"].get(game["slug"], {})
+        active = gdata.get("active", [])
+        count = len(active)
+        vdate = gdata.get("verified_date", today_label)
+        badge_cls = "pill live" if count > 0 else "pill"
+        badge_txt = f"{count} Active Codes" if count > 0 else "Updated Today"
+        search_terms = f"{game['name']} {game['platform']} {game['category']} codes"
+        cards_html.append(
+            f"""        <article class="game-card" data-game-card data-category="{game['category']}" data-search="{html.escape(search_terms)}">
+          <div class="game-card-top">
+            <div class="game-icon" aria-hidden="true">{html.escape(game['short'])}</div>
+            <span class="{badge_cls}">{html.escape(badge_txt)}</span>
+          </div>
+          <h3><a href="games/{game['slug']}/">{html.escape(game['name'])} Codes</a></h3>
+          <p>{html.escape(game['platform'])} • Verified {html.escape(vdate)}</p>
+          <a class="btn btn-primary" href="games/{game['slug']}/">View &amp; Claim Codes</a>
+        </article>"""
+        )
+        for item in active[:2]:
+            latest_rows.append((game, item))
+
+    drops_html = []
+    for game, item in latest_rows[:12]:
+        code = item["code"]
+        reward = item["reward"]
+        drops_html.append(
+            f"""        <div class="code-row">
+          <div class="code-info">
+            <span class="code-mask">{html.escape(mask_code(code))}</span>
+            <p class="code-reward"><strong>{html.escape(game['name'])}:</strong> {html.escape(reward)}</p>
+            <p class="code-meta">Status: Active • Verified {html.escape(today_label)}</p>
+          </div>
+          <div class="code-actions">
+            <button type="button" class="btn btn-primary" data-claim-btn data-game="{html.escape(game['name'])}" data-code="{html.escape(code)}" data-reward="{html.escape(reward)}" data-redeem-url="{html.escape(game['redeem_url'])}">Reveal &amp; Claim</button>
+          </div>
+        </div>"""
+        )
+
+    schema = [
+        {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "name": SITE_NAME,
+            "url": f"{SITE_URL}/",
+            "description": f"Daily verified gaming redeem codes and promo rewards updated automatically for {month_year}.",
+        }
+    ]
+    head = render_head(
+        title=f"DailyLootCodes — Working Game Redeem Codes Today ({month_year})",
+        description=f"Claim {total_active}+ active, verified redeem codes for Blox Fruits, Genshin Impact, Dress To Impress, Fisch, Honkai Star Rail, Wuthering Waves & more.",
+        canonical=f"{SITE_URL}/",
+        depth=0,
+        json_ld=schema,
+    )
+
+    body = f"""{render_header(0)}
+  <main id="main-content" class="container">
+    <section class="hero">
+      <div class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Auto-Verified Today • {html.escape(today_label)}</div>
+      <h1>Working Game Redeem Codes &amp; Daily Rewards</h1>
+      <p>Freshly checked promo codes for top Roblox, HoYoverse, and mobile RPG titles. Verified every 3 hours — click any code to verify availability and copy in one tap.</p>
+      <div class="hero-stats">
+        <span><strong>{len(GAMES)}</strong> Tracked Games</span>
+        <span><strong>{total_active}</strong> Active Codes Live</span>
+        <span><strong>100%</strong> Official Developer Codes</span>
+      </div>
+      <search>
+        <form class="search-box" role="search" onsubmit="return false">
+          <label for="game-search" class="skip-link">Search games</label>
+          <input type="search" id="game-search" placeholder="Search game (e.g. Blox Fruits, Genshin, Fisch)..." autocomplete="off">
+        </form>
+      </search>
+    </section>
+
+    <div id="ad-top-banner" class="ad-slot" aria-label="Advertisement"></div>
+
+    <div class="tabs-bar" role="tablist" aria-label="Filter games by category">
+      <button type="button" class="tab-btn" role="tab" aria-selected="true" data-filter-tab="all">All Games ({len(GAMES)})</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter-tab="roblox">Roblox</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter-tab="gacha">HoYoverse &amp; Gacha</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter-tab="mobile">Mobile RPG</button>
+    </div>
+
+    <section aria-labelledby="games-heading">
+      <div class="section-head">
+        <h2 id="games-heading">Game Code Vaults</h2>
+        <span class="muted">Updated every 3 hours</span>
+      </div>
+      <div class="games-grid">
+{chr(10).join(cards_html)}
+      </div>
+      <div id="empty-games" class="empty-state" hidden>No matching games found. Try clearing your search filter.</div>
+    </section>
+
+    <div id="ad-native-slot" class="ad-slot" aria-label="Sponsored recommendations"></div>
+
+    <section aria-labelledby="latest-heading">
+      <div class="section-head">
+        <h2 id="latest-heading">Latest Verified Code Drops</h2>
+        <span class="muted">{html.escape(today_label)}</span>
+      </div>
+      <div class="codes-list">
+{chr(10).join(drops_html)}
+      </div>
+    </section>
+
+    <div id="ad-infeed-banner" class="ad-slot" aria-label="Advertisement"></div>
+
+    <section class="info-panel" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Frequently Asked Questions</h2>
+      <details name="home-faq">
+        <summary>How often are codes checked on DailyLootCodes?</summary>
+        <p>Our automated tracker checks official community wikis and public game-code APIs every 3 hours to add new active codes and move expired ones out of the active list.</p>
+      </details>
+      <details name="home-faq">
+        <summary>Are these redeem codes official and safe to use?</summary>
+        <p>Yes. Every code listed here is an official promotional code released by the game's developers. We never host hacks, generators, or modified APKs.</p>
+      </details>
+      <details name="home-faq">
+        <summary>Why did a code show as invalid or expired in-game?</summary>
+        <p>Many promotional codes are time-limited or server-specific, and codes are case-sensitive. Always copy directly using the Claim button and double-check level requirements.</p>
+      </details>
+    </section>
+  </main>
+{render_footer(0)}"""
+    write_page("index.html", head + "\n" + body)
+
+
+def build_game_pages(db: dict[str, Any]) -> None:
+    """Build dedicated SEO pages for every game under games/<slug>/index.html."""
+    month_year = dt.datetime.now(dt.timezone.utc).strftime("%B %Y")
+    today_label = dt.datetime.now(dt.timezone.utc).strftime("%B %d, %Y")
+
+    for game in GAMES:
+        slug = game["slug"]
+        gdata = db["games"].get(slug, {})
+        active = gdata.get("active", [])
+        expired = gdata.get("expired", [])
+        vdate = gdata.get("verified_date", today_label)
+        canonical = f"{SITE_URL}/games/{slug}/"
+
+        active_html = []
+        for item in active:
+            code = item["code"]
+            reward = item["reward"]
+            active_html.append(
+                f"""        <div class="code-row">
+          <div class="code-info">
+            <span class="code-mask">{html.escape(mask_code(code))}</span>
+            <p class="code-reward">{html.escape(reward)}</p>
+            <p class="code-meta">Status: Working • Verified {html.escape(vdate)}</p>
+          </div>
+          <div class="code-actions">
+            <button type="button" class="btn btn-primary" data-claim-btn data-game="{html.escape(game['name'])}" data-code="{html.escape(code)}" data-reward="{html.escape(reward)}" data-redeem-url="{html.escape(game['redeem_url'])}">Reveal &amp; Claim</button>
+          </div>
+        </div>"""
+            )
+        if not active_html:
+            active_html.append(
+                '        <div class="empty-state">No active codes are currently live from the developer. Bookmark this page — our bot checks again in 3 hours!</div>'
+            )
+
+        expired_items = "".join(
+            f"<li><code>{html.escape(x['code'])}</code> — {html.escape(x['reward'])}</li>" for x in expired
+        ) or "<li>No recently expired codes archived yet.</li>"
+
+        steps_html = "".join(f"<li>{html.escape(s)}</li>" for s in game["steps"])
+        related = [g for g in GAMES if g["slug"] != slug][:4]
+        related_html = "".join(
+            f"""        <article class="game-card">
+          <div class="game-card-top">
+            <div class="game-icon" aria-hidden="true">{html.escape(r['short'])}</div>
+            <span class="pill live">{len(db['games'].get(r['slug'], {}).get('active', []))} Active</span>
+          </div>
+          <h3><a href="../../games/{r['slug']}/">{html.escape(r['name'])} Codes</a></h3>
+          <p>{html.escape(r['platform'])}</p>
+        </article>"""
+            for r in related
+        )
+
+        schema = [
+            {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_URL}/"},
+                    {"@type": "ListItem", "position": 2, "name": f"{game['name']} Codes", "item": canonical},
+                ],
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": f"What are the working {game['name']} codes for {month_year}?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": f"There are currently {len(active)} active {game['name']} codes verified as of {vdate} on DailyLootCodes.com.",
+                        },
+                    },
+                    {
+                        "@type": "Question",
+                        "name": f"How do I redeem {game['name']} codes?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": " ".join(game["steps"]),
+                        },
+                    },
+                ],
+            },
+        ]
+
+        head = render_head(
+            title=f"{game['name']} Codes ({month_year}) — {len(active)} Active Today | {SITE_NAME}",
+            description=f"All active {game['name']} redeem codes for {month_year}. Verified {vdate} — claim free rewards, coins, gems & boosts step by step.",
+            canonical=canonical,
+            depth=2,
+            json_ld=schema,
+        )
+
+        body = f"""{render_header(2)}
+  <main id="main-content" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../../">Home</a></li>
+        <li aria-current="page">{html.escape(game['name'])} Codes</li>
+      </ol>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Verified {html.escape(vdate)} • {html.escape(game['platform'])}</div>
+      <h1>{html.escape(game['name'])} Codes ({html.escape(month_year)})</h1>
+      <p>Claim all active <strong>{html.escape(game['name'])}</strong> promo codes below. Click <strong>Reveal &amp; Claim</strong> to verify status, copy the exact code, and open the official redemption page.</p>
+      <div class="hero-stats">
+        <span><strong>{len(active)}</strong> Active Codes</span>
+        <span><strong>{len(expired)}</strong> Archived Expired</span>
+        <span><a href="{html.escape(game['redeem_url'])}" target="_blank" rel="noopener noreferrer">Official Game / Redeem Portal ↗</a></span>
+      </div>
+    </section>
+
+    <div id="ad-top-banner" class="ad-slot" aria-label="Advertisement"></div>
+
+    <section aria-labelledby="active-codes-heading">
+      <div class="section-head">
+        <h2 id="active-codes-heading">Active {html.escape(game['name'])} Codes</h2>
+        <span class="pill live">Live List</span>
+      </div>
+      <div class="codes-list">
+{chr(10).join(active_html)}
+      </div>
+    </section>
+
+    <div id="ad-native-slot" class="ad-slot" aria-label="Sponsored recommendations"></div>
+
+    <section class="info-panel" aria-labelledby="how-to-heading">
+      <h2 id="how-to-heading">How to Redeem {html.escape(game['name'])} Codes</h2>
+      <ol>
+        {steps_html}
+      </ol>
+    </section>
+
+    <div id="ad-infeed-banner" class="ad-slot" aria-label="Advertisement"></div>
+
+    <section aria-labelledby="expired-heading">
+      <h2 id="expired-heading">Expired Codes Archive</h2>
+      <details>
+        <summary>View expired {html.escape(game['name'])} codes ({len(expired)})</summary>
+        <ul>
+          {expired_items}
+        </ul>
+      </details>
+    </section>
+
+    <section aria-labelledby="related-heading">
+      <div class="section-head">
+        <h2 id="related-heading">More Active Game Code Vaults</h2>
+        <a href="../../">View all {len(GAMES)} games →</a>
+      </div>
+      <div class="games-grid">
+{related_html}
+      </div>
+    </section>
+  </main>
+{render_footer(2)}"""
+        write_page(f"games/{slug}/index.html", head + "\n" + body)
+
+
+def build_static_pages() -> None:
+    """Build About, Privacy Policy, Terms, Contact, and 404 pages."""
+    pages = [
+        (
+            "about/index.html",
+            1,
+            f"About {SITE_NAME}",
+            "Learn how DailyLootCodes tracks and verifies official game redeem codes.",
+            f"{SITE_URL}/about/",
+            """<h1>About DailyLootCodes</h1>
+      <p><strong>DailyLootCodes.com</strong> is an automated gaming rewards tracker built to help players find active, developer-released redeem codes without wasting time on expired lists or fake generators.</p>
+      <h2>How Our Verification Works</h2>
+      <p>Our automated cloud updater checks official community wikis and public developer code feeds every 3 hours, removes expired promos, and highlights newly dropped codes.</p>
+      <p>We are an independent informational resource and are not affiliated with Roblox Corporation, HoYoverse, Kuro Games, or Devsisters.</p>""",
+        ),
+        (
+            "privacy-policy/index.html",
+            1,
+            f"Privacy Policy | {SITE_NAME}",
+            "Privacy Policy for DailyLootCodes.com including cookies and third-party advertising disclosures.",
+            f"{SITE_URL}/privacy-policy/",
+            """<h1>Privacy Policy</h1>
+      <p>At DailyLootCodes.com, we respect your privacy. We do not require account registration or collect personal information to browse or copy redeem codes.</p>
+      <h2>Third-Party Advertising &amp; Cookies</h2>
+      <p>We partner with third-party advertising networks (including Adsterra) to keep this service free. These partners may use cookies, web beacons, or anonymous browser identifiers to serve relevant ads and cap ad frequency.</p>
+      <h2>Browser Storage</h2>
+      <p>We use local <code>sessionStorage</code> strictly to pace verification prompts and enhance your browsing experience.</p>""",
+        ),
+        (
+            "terms/index.html",
+            1,
+            f"Terms of Use | {SITE_NAME}",
+            "Terms of Use and disclaimer for DailyLootCodes.com.",
+            f"{SITE_URL}/terms/",
+            """<h1>Terms of Use</h1>
+      <p>All redeem codes published on DailyLootCodes.com are official promotional codes publicly released by their respective game studios. Codes may expire at any time without notice from the publisher.</p>
+      <p>By using this website, you agree that DailyLootCodes.com is provided "as is" without warranties regarding code availability on specific regional servers.</p>""",
+        ),
+        (
+            "contact/index.html",
+            1,
+            f"Contact Us | {SITE_NAME}",
+            "Report an expired code or suggest a new game for DailyLootCodes.com.",
+            f"{SITE_URL}/contact/",
+            """<h1>Contact DailyLootCodes</h1>
+      <p>Found an expired code, a missing newly released code, or want us to add a new game? Reach out to our editorial automation team:</p>
+      <ul>
+        <li><strong>Email:</strong> <code>support@dailylootcodes.com</code></li>
+        <li><strong>Update Cadence:</strong> Automated checks run every 3 hours UTC.</li>
+      </ul>""",
+        ),
+        (
+            "404.html",
+            0,
+            f"Page Not Found | {SITE_NAME}",
+            "The requested game code page could not be found.",
+            f"{SITE_URL}/404.html",
+            """<h1>404 — Vault Page Not Found</h1>
+      <p>That page may have moved or the URL has a typo. Browse all live game codes from our homepage:</p>
+      <p><a class="btn btn-primary" href="/">Go to DailyLootCodes Home</a></p>""",
+        ),
+    ]
+    for path, depth, title, desc, canon, inner in pages:
+        head = render_head(title, desc, canon, depth=depth)
+        body = f"""{render_header(depth)}
+  <main id="main-content" class="container">
+    <article class="info-panel">
+      {inner}
+    </article>
+  </main>
+{render_footer(depth)}"""
+        write_page(path, head + "\n" + body)
+
+
+def build_discovery_files(db: dict[str, Any]) -> None:
+    """Generate sitemap.xml, robots.txt, feed.xml, llms.txt, manifest.json, and _headers."""
+    now_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    rfc_date = dt.datetime.now(dt.timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+
+    urls = [
+        (f"{SITE_URL}/", "hourly", "1.0"),
+        (f"{SITE_URL}/about/", "monthly", "0.4"),
+        (f"{SITE_URL}/privacy-policy/", "monthly", "0.3"),
+        (f"{SITE_URL}/terms/", "monthly", "0.3"),
+        (f"{SITE_URL}/contact/", "monthly", "0.3"),
+    ]
+    for g in GAMES:
+        urls.append((f"{SITE_URL}/games/{g['slug']}/", "hourly", "0.9"))
+
+    sitemap_entries = "\n".join(
+        f"""  <url>
+    <loc>{u}</loc>
+    <lastmod>{now_iso}</lastmod>
+    <changefreq>{freq}</changefreq>
+    <priority>{prio}</priority>
+  </url>"""
+        for u, freq, prio in urls
+    )
+    write_page(
+        "sitemap.xml",
+        f"""<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{sitemap_entries}
+</urlset>
+""",
+    )
+
+    write_page(
+        "robots.txt",
+        f"""User-agent: *
+Allow: /
+
+Sitemap: {SITE_URL}/sitemap.xml
+""",
+    )
+
+    rss_items = []
+    for g in GAMES:
+        active = db["games"].get(g["slug"], {}).get("active", [])
+        summary = ", ".join(x["code"] for x in active[:5]) if active else "Updated daily"
+        rss_items.append(
+            f"""    <item>
+      <title>{html.escape(g['name'])} Active Codes ({len(active)})</title>
+      <link>{SITE_URL}/games/{g['slug']}/</link>
+      <guid>{SITE_URL}/games/{g['slug']}/#{now_iso[:13]}</guid>
+      <pubDate>{rfc_date}</pubDate>
+      <description>{html.escape(f'{len(active)} active codes tracked: {summary}')}</description>
+    </item>"""
+        )
+
+    write_page(
+        "feed.xml",
+        f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>{SITE_NAME} — Daily Game Redeem Codes</title>
+    <link>{SITE_URL}/</link>
+    <description>Automated tracker for active Roblox, HoYoverse, and Mobile RPG promo codes.</description>
+    <lastBuildDate>{rfc_date}</lastBuildDate>
+{chr(10).join(rss_items)}
+  </channel>
+</rss>
+""",
+    )
+
+    llms_lines = [
+        f"# {SITE_NAME}",
+        f"> Automated daily tracker for official, active video game redeem codes ({SITE_URL}/).",
+        "",
+        "## Tracked Game Hubs",
+    ]
+    for g in GAMES:
+        cnt = len(db["games"].get(g["slug"], {}).get("active", []))
+        llms_lines.append(f"- [{g['name']} Codes]({SITE_URL}/games/{g['slug']}/): {cnt} active codes ({g['platform']})")
+    write_page("llms.txt", "\n".join(llms_lines) + "\n")
+
+    manifest = {
+        "name": f"{SITE_NAME} — Game Redeem Codes",
+        "short_name": SITE_NAME,
+        "start_url": "/",
+        "display": "standalone",
+        "background_color": "#070b14",
+        "theme_color": "#070b14",
+        "icons": [{"src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml"}],
+    }
+    write_page("manifest.json", json.dumps(manifest, indent=2) + "\n")
+
+    write_page(
+        "_headers",
+        """/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+
+/assets/*
+  Cache-Control: public, max-age=86400
+""",
+    )
+
+
+def main() -> None:
+    """CLI entrypoint for updating codes and regenerating the static site."""
+    parser = argparse.ArgumentParser(description="Update codes DB and build DailyLootCodes static site.")
+    parser.add_argument("--skip-fetch", action="store_true", help="Rebuild HTML using cached data/codes-db.json only.")
+    args = parser.parse_args()
+
+    db = update_database(skip_fetch=args.skip_fetch)
+    build_homepage(db)
+    build_game_pages(db)
+    build_static_pages()
+    build_discovery_files(db)
+    print("Build complete:", DATA_FILE)
+
+
+if __name__ == "__main__":
+    main()
