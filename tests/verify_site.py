@@ -38,6 +38,9 @@ def main() -> None:
         assert f'href="https://dailylootcodes.com/games/{slug}/"' in page_html, f"Bad canonical on {slug}"
         assert 'application/ld+json' in page_html, f"Missing JSON-LD on {slug}"
         assert 'id="claim-dialog"' in page_html, f"Missing claim dialog on {slug}"
+        assert (ROOT / "pins" / f"{slug}.png").exists(), f"Missing pin image for {slug}"
+
+    assert (ROOT / "assets" / "og-banner.png").exists(), "Missing assets/og-banner.png"
 
     for static_rel in ["about/index.html", "privacy-policy/index.html", "terms/index.html", "contact/index.html", "404.html"]:
         assert_file(static_rel)
@@ -46,6 +49,8 @@ def main() -> None:
     ET.fromstring(sitemap)
     feed = assert_file("feed.xml")
     ET.fromstring(feed)
+    pin_feed = assert_file("pinterest-feed.xml")
+    ET.fromstring(pin_feed)
     assert_file("robots.txt", min_len=30)
     assert_file("llms.txt", min_len=50)
     assert_file("manifest.json", min_len=50)

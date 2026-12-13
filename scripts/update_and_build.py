@@ -430,7 +430,14 @@ def update_database(skip_fetch: bool) -> dict[str, Any]:
     return db
 
 
-def render_head(title: str, description: str, canonical: str, depth: int = 0, json_ld: list[dict[str, Any]] | None = None) -> str:
+def render_head(
+    title: str,
+    description: str,
+    canonical: str,
+    depth: int = 0,
+    json_ld: list[dict[str, Any]] | None = None,
+    og_image: str = f"{SITE_URL}/assets/og-banner.png",
+) -> str:
     """Render standard SEO <head> markup."""
     prefix = "../" * depth
     asset_v = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H")
@@ -451,7 +458,9 @@ def render_head(title: str, description: str, canonical: str, depth: int = 0, js
   <meta property="og:title" content="{html.escape(title)}">
   <meta property="og:description" content="{html.escape(description)}">
   <meta property="og:url" content="{html.escape(canonical)}">
+  <meta property="og:image" content="{html.escape(og_image)}">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{html.escape(og_image)}">
   <meta name="theme-color" content="#070b14">
   <link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg">
   <link rel="manifest" href="{prefix}manifest.json">
@@ -770,6 +779,7 @@ def build_game_pages(db: dict[str, Any]) -> None:
             canonical=canonical,
             depth=2,
             json_ld=schema,
+            og_image=f"{SITE_URL}/pins/{slug}.png",
         )
 
         body = f"""{render_header(2)}
@@ -956,29 +966,63 @@ Sitemap: {SITE_URL}/sitemap.xml
     )
 
     rss_items = []
+    pin_items = []
+    month_year = dt.datetime.now(dt.timezone.utc).strftime("%B %Y")
     for g in GAMES:
         active = db["games"].get(g["slug"], {}).get("active", [])
         summary = ", ".join(x["code"] for x in active[:5]) if active else "Updated daily"
+        pin_url = f"{SITE_URL}/pins/{g['slug']}.png"
+        pin_file = ROOT / "pins" / f"{g['slug']}.png"
+        pin_len = pin_file.stat().st_size if pin_file.exists() else 0
+        link_url = f"{SITE_URL}/games/{g['slug']}/"
         rss_items.append(
             f"""    <item>
       <title>{html.escape(g['name'])} Active Codes ({len(active)})</title>
-      <link>{SITE_URL}/games/{g['slug']}/</link>
-      <guid>{SITE_URL}/games/{g['slug']}/#{now_iso[:13]}</guid>
+      <link>{link_url}</link>
+      <guid>{link_url}#{now_iso[:13]}</guid>
       <pubDate>{rfc_date}</pubDate>
       <description>{html.escape(f'{len(active)} active codes tracked: {summary}')}</description>
+      <enclosure url="{pin_url}" length="{pin_len}" type="image/png"/>
+      <media:content url="{pin_url}" type="image/png" medium="image" width="1000" height="1500"/>
+    </item>"""
+        )
+        pin_items.append(
+            f"""    <item>
+      <title>{html.escape(f"{g['name']} Codes ({month_year}) — {len(active)} Working Promo Codes")}</title>
+      <link>{link_url}</link>
+      <guid>{link_url}#pin-{now_iso[:10]}</guid>
+      <pubDate>{rfc_date}</pubDate>
+      <description>{html.escape(f"Claim {len(active)} verified {g['name']} redeem codes ({g['platform']}) updated today: {summary}. Copy & redeem free rewards on DailyLootCodes.com.")}</description>
+      <enclosure url="{pin_url}" length="{pin_len}" type="image/png"/>
+      <media:content url="{pin_url}" type="image/png" medium="image" width="1000" height="1500"/>
     </item>"""
         )
 
     write_page(
         "feed.xml",
         f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>{SITE_NAME} — Daily Game Redeem Codes</title>
     <link>{SITE_URL}/</link>
     <description>Automated tracker for active Roblox, HoYoverse, and Mobile RPG promo codes.</description>
     <lastBuildDate>{rfc_date}</lastBuildDate>
 {chr(10).join(rss_items)}
+  </channel>
+</rss>
+""",
+    )
+
+    write_page(
+        "pinterest-feed.xml",
+        f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>{SITE_NAME} — Pinterest Visual Codes Feed</title>
+    <link>{SITE_URL}/</link>
+    <description>Auto-updated vertical game redeem code pins for Pinterest RSS auto-publishing.</description>
+    <lastBuildDate>{rfc_date}</lastBuildDate>
+{chr(10).join(pin_items)}
   </channel>
 </rss>
 """,

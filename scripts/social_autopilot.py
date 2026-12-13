@@ -1,0 +1,310 @@
+#!/usr/bin/env python3
+"""Multi-channel traffic autopilot for DailyLootCodes.com (Pinterest, Bluesky, Dev.to, Hashnode, Discord)."""
+
+from __future__ import annotations
+
+import datetime as dt
+import hashlib
+import json
+import os
+from pathlib import Path
+from typing import Any
+
+import requests
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA_FILE = ROOT / "data" / "codes-db.json"
+STATE_FILE = ROOT / "data" / "social-state.json"
+PINS_DIR = ROOT / "pins"
+SITE_URL = "https://dailylootcodes.com"
+
+HASHTAGS = {
+    "roblox": ["Roblox", "RobloxCodes", "GamingRewards", "FreeRobuxItems"],
+    "gacha": ["GachaGames", "FreeRewards", "GamingCodes", "RPG"],
+    "mobile": ["MobileGaming", "CouponCodes", "FreeRewards", "GamerLife"],
+}
+
+
+def load_state() -> dict[str, Any]:
+    """Load persisted social posting hashes and timestamps."""
+    if STATE_FILE.exists():
+        try:
+            return json.loads(STATE_FILE.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    return {"posted_hashes": {}, "last_devto_ts": 0, "last_hashnode_ts": 0}
+
+
+def save_state(state: dict[str, Any]) -> None:
+    """Persist social state atomically."""
+    STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    STATE_FILE.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
+
+
+def game_signature(gdata: dict[str, Any]) -> str:
+    """Compute a stable hash of active codes for change detection."""
+    codes = sorted(x.get("code", "") for x in gdata.get("active", []))
+    return hashlib.sha256("|".join(codes).encode("utf-8")).hexdigest()[:16]
+
+
+def post_pinterest(slug: str, gdata: dict[str, Any], token: str, board_id: str) -> bool:
+    """Create a vertical Pin via official Pinterest API v5."""
+    count = len(gdata.get("active", []))
+    month_year = dt.datetime.now(dt.timezone.utc).strftime("%B %Y")
+    name = gdata["name"]
+    tags = " ".join(f"#{t}" for t in HASHTAGS.get(gdata.get("category", "roblox"), []))
+    payload = {
+        "board_id": board_id,
+        "title": f"{name} Codes ({month_year}) — {count} Working Promo Codes",
+        "description": (
+            f"Verified {name} redeem codes for {month_year} ({gdata['platform']}). "
+            f"Claim {count} active rewards & boosts step-by-step on DailyLootCodes.com. {tags}"
+        )[:500],
+        "link": f"{SITE_URL}/games/{slug}/",
+        "media_source": {
+            "source_type": "image_url",
+            "url": f"{SITE_URL}/pins/{slug}.png",
+        },
+        "alt_text": f"{name} active redeem codes for {month_year}",
+    }
+    resp = requests.post(
+        "https://api.pinterest.com/v5/pins",
+        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+        json=payload,
+        timeout=15,
+    )
+    if resp.status_code in (200, 201):
+        print(f"[Pinterest] Pinned {slug} -> {resp.json().get('id')}")
+        return True
+    print(f"[Pinterest] Failed {slug}: {resp.status_code} {resp.text[:200]}")
+    return False
+
+
+def post_bluesky(slug: str, gdata: dict[str, Any], handle: str, app_password: str) -> bool:
+    """Publish a fresh drop alert with link preview card via Bluesky ATProto."""
+    sess = requests.post(
+        "https://bsky.social/xrpc/com.atproto.server.createSession",
+        json={"identifier": handle, "password": app_password},
+        timeout=15,
+    )
+    if sess.status_code != 200:
+        print(f"[Bluesky] Auth failed: {sess.status_code} {sess.text[:160]}")
+        return False
+    auth = sess.json()
+    jwt = auth["accessJwt"]
+    did = auth["did"]
+
+    thumb_blob = None
+    pin_path = PINS_DIR / f"{slug}.png"
+    if pin_path.exists():
+        up = requests.post(
+            "https://bsky.social/xrpc/com.atproto.repo.uploadBlob",
+            headers={"Authorization": f"Bearer {jwt}", "Content-Type": "image/png"},
+            data=pin_path.read_bytes(),
+            timeout=20,
+        )
+        if up.status_code == 200:
+            thumb_blob = up.json().get("blob")
+
+    name = gdata["name"]
+    count = len(gdata.get("active", []))
+    month_year = dt.datetime.now(dt.timezone.utc).strftime("%B %Y")
+    tag_slug = "".join(ch for ch in name if ch.isalnum())
+    text = f"{name} Codes ({month_year}): {count} active promo codes verified today! Claim & copy >> #{tag_slug} #GamingCodes"
+    external: dict[str, Any] = {
+        "uri": f"{SITE_URL}/games/{slug}/",
+        "title": f"{name} Codes ({month_year}) — {count} Active Today",
+        "description": f"Verified {name} redeem codes & rewards on DailyLootCodes.com.",
+    }
+    if thumb_blob:
+        external["thumb"] = thumb_blob
+
+    record = {
+        "$type": "app.bsky.feed.post",
+        "text": text[:300],
+        "createdAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "embed": {"$type": "app.bsky.embed.external", "external": external},
+    }
+    res = requests.post(
+        "https://bsky.social/xrpc/com.atproto.repo.createRecord",
+        headers={"Authorization": f"Bearer {jwt}", "Content-Type": "application/json"},
+        json={"repo": did, "collection": "app.bsky.feed.post", "record": record},
+        timeout=15,
+    )
+    if res.status_code in (200, 201):
+        print(f"[Bluesky] Posted {slug}")
+        return True
+    print(f"[Bluesky] Post failed {slug}: {res.status_code} {res.text[:160]}")
+    return False
+
+
+def post_discord(slug: str, gdata: dict[str, Any], webhook_url: str) -> bool:
+    """Send an active code drop embed to a Discord webhook."""
+    count = len(gdata.get("active", []))
+    samples = "\n".join(f"• `{x['code']}` — {x['reward']}" for x in gdata.get("active", [])[:4])
+    payload = {
+        "embeds": [
+            {
+                "title": f"{gdata['name']} — {count} Active Codes Verified",
+                "url": f"{SITE_URL}/games/{slug}/",
+                "description": samples or "Check the vault for active rewards.",
+                "color": 62880,
+                "thumbnail": {"url": f"{SITE_URL}/pins/{slug}.png"},
+                "footer": {"text": "DailyLootCodes.com • Auto-Verified"},
+            }
+        ]
+    }
+    resp = requests.post(webhook_url, json=payload, timeout=12)
+    if resp.status_code in (200, 204):
+        print(f"[Discord] Sent {slug}")
+        return True
+    print(f"[Discord] Failed {slug}: {resp.status_code}")
+    return False
+
+
+def build_tech_digest_markdown(db: dict[str, Any]) -> tuple[str, str]:
+    """Build a policy-compliant developer/open-data digest article linking back to DailyLootCodes."""
+    now = dt.datetime.now(dt.timezone.utc)
+    date_str = now.strftime("%b %d, %Y")
+    games = db.get("games", {})
+    total_active = sum(len(g.get("active", [])) for g in games.values())
+    rows = []
+    for slug, g in games.items():
+        cnt = len(g.get("active", []))
+        rows.append(f"| [{g['name']}]({SITE_URL}/games/{slug}/) | {g['platform']} | {cnt} active | [{SITE_URL}/games/{slug}/]({SITE_URL}/games/{slug}/) |")
+
+    title = f"Automating Live Game Promo Code Tracking Across {len(games)} Ecosystems ({date_str})"
+    body = f"""Keeping track of live promotional codes across Roblox, HoYoverse, and mobile RPG titles requires parsing structured wiki tables, public JSON endpoints, and static edge caching without heavy server costs.
+
+On [DailyLootCodes.com]({SITE_URL}/), our open static pipeline refreshes every 3 hours via GitHub Actions and deploys to Cloudflare Pages, currently indexing **{total_active} verified active codes** across **{len(games)} tracked titles**.
+
+### Live Tracked Game Endpoints & Pages ({date_str})
+
+| Game | Platform | Status | Live Tracker |
+| :--- | :--- | :--- | :--- |
+{chr(10).join(rows)}
+
+### Machine-Readable Feeds & Discovery
+- **RSS / MRSS Feed:** [{SITE_URL}/feed.xml]({SITE_URL}/feed.xml)
+- **Pinterest Visual Feed:** [{SITE_URL}/pinterest-feed.xml]({SITE_URL}/pinterest-feed.xml)
+- **LLM Directory:** [{SITE_URL}/llms.txt]({SITE_URL}/llms.txt)
+- **Sitemap:** [{SITE_URL}/sitemap.xml]({SITE_URL}/sitemap.xml)
+
+Explore the full live vault at [{SITE_URL}/]({SITE_URL}/).
+"""
+    return title, body
+
+
+def maybe_post_devto(db: dict[str, Any], state: dict[str, Any], api_key: str) -> None:
+    """Publish a Dev.to automation/data digest at most once every 72 hours."""
+    now_ts = int(dt.datetime.now(dt.timezone.utc).timestamp())
+    if now_ts - int(state.get("last_devto_ts", 0)) < 72 * 3600:
+        return
+    title, body = build_tech_digest_markdown(db)
+    resp = requests.post(
+        "https://dev.to/api/articles",
+        headers={"api-key": api_key, "Content-Type": "application/json"},
+        json={
+            "article": {
+                "title": title,
+                "published": True,
+                "body_markdown": body,
+                "tags": ["automation", "python", "cloudflare", "gaming"],
+            }
+        },
+        timeout=15,
+    )
+    if resp.status_code in (200, 201):
+        state["last_devto_ts"] = now_ts
+        print(f"[Dev.to] Published -> {resp.json().get('url')}")
+    else:
+        print(f"[Dev.to] Failed: {resp.status_code} {resp.text[:200]}")
+
+
+def maybe_post_hashnode(db: dict[str, Any], state: dict[str, Any], token: str, pub_id: str) -> None:
+    """Publish a Hashnode digest at most once every 72 hours."""
+    now_ts = int(dt.datetime.now(dt.timezone.utc).timestamp())
+    if now_ts - int(state.get("last_hashnode_ts", 0)) < 72 * 3600:
+        return
+    title, body = build_tech_digest_markdown(db)
+    query = """
+    mutation PublishPost($input: PublishPostInput!) {
+      publishPost(input: $input) {
+        post { id url }
+      }
+    }
+    """
+    variables = {
+        "input": {
+            "title": title,
+            "publicationId": pub_id,
+            "contentMarkdown": body,
+            "tags": [{"slug": "automation", "name": "Automation"}, {"slug": "python", "name": "Python"}],
+        }
+    }
+    resp = requests.post(
+        "https://gql.hashnode.com/",
+        headers={"Authorization": token, "Content-Type": "application/json"},
+        json={"query": query, "variables": variables},
+        timeout=15,
+    )
+    if resp.status_code == 200 and not resp.json().get("errors"):
+        state["last_hashnode_ts"] = now_ts
+        print("[Hashnode] Published:", resp.json().get("data", {}).get("publishPost", {}).get("post", {}).get("url"))
+    else:
+        print(f"[Hashnode] Failed: {resp.status_code} {resp.text[:200]}")
+
+
+def main() -> None:
+    """Run configured traffic channels when credentials are available."""
+    if not DATA_FILE.exists():
+        print("codes-db.json missing; skipping social autopilot.")
+        return
+
+    db = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+    state = load_state()
+    posted = state.setdefault("posted_hashes", {})
+
+    pin_token = os.environ.get("PINTEREST_ACCESS_TOKEN", "").strip()
+    pin_board = os.environ.get("PINTEREST_BOARD_ID", "").strip()
+    bsky_handle = os.environ.get("BLUESKY_HANDLE", "").strip()
+    bsky_pass = os.environ.get("BLUESKY_APP_PASSWORD", "").strip()
+    discord_url = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
+    devto_key = os.environ.get("DEVTO_API_KEY", "").strip()
+    hashnode_token = os.environ.get("HASHNODE_TOKEN", "").strip()
+    hashnode_pub = os.environ.get("HASHNODE_PUB_ID", "").strip()
+
+    # Post up to 2 updated games per run to avoid bursty social spam
+    sent_per_run = 0
+    for slug, gdata in db.get("games", {}).items():
+        if not gdata.get("active"):
+            continue
+        sig = game_signature(gdata)
+        if posted.get(slug) == sig:
+            continue
+        if sent_per_run >= 2:
+            break
+
+        any_sent = False
+        if pin_token and pin_board:
+            any_sent = post_pinterest(slug, gdata, pin_token, pin_board) or any_sent
+        if bsky_handle and bsky_pass:
+            any_sent = post_bluesky(slug, gdata, bsky_handle, bsky_pass) or any_sent
+        if discord_url:
+            any_sent = post_discord(slug, gdata, discord_url) or any_sent
+
+        if any_sent:
+            posted[slug] = sig
+            sent_per_run += 1
+
+    if devto_key:
+        maybe_post_devto(db, state, devto_key)
+    if hashnode_token and hashnode_pub:
+        maybe_post_hashnode(db, state, hashnode_token, hashnode_pub)
+
+    save_state(state)
+    print("Social autopilot finished.")
+
+
+if __name__ == "__main__":
+    main()
