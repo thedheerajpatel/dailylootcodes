@@ -239,6 +239,159 @@ GAMES: list[dict[str, Any]] = [
             "Enter your DevPlay ID and paste the coupon code to receive Crystals and Rainbow Cubes."
         ],
     },
+    {
+        "slug": "shindo-life",
+        "name": "Shindo Life",
+        "short": "SL",
+        "category": "roblox",
+        "platform": "Roblox",
+        "source_type": "fandom",
+        "url": "https://shindo-life-rell.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/4616652839/Shindo-Life",
+        "steps": [
+            "Launch Shindo Life inside Roblox and choose Edit mode from the main menu.",
+            "Click the [YouTube Code] box in the top-right corner of the customization screen.",
+            "Paste the active code (including trailing '!' if present) to redeem RELL Coins and Spins automatically."
+        ],
+    },
+    {
+        "slug": "blade-ball",
+        "name": "Blade Ball",
+        "short": "BB",
+        "category": "roblox",
+        "platform": "Roblox",
+        "source_type": "fandom",
+        "url": "https://bladeball.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/13772394625/Blade-Ball",
+        "steps": [
+            "Open Blade Ball in Roblox and tap the Extra button in the top-left lobby corner.",
+            "Select Codes from the popup menu.",
+            "Enter the active code and hit the green checkmark to claim free Spins or Sword Skins."
+        ],
+    },
+    {
+        "slug": "sols-rng",
+        "name": "Sol's RNG",
+        "short": "SRN",
+        "category": "roblox",
+        "platform": "Roblox",
+        "source_type": "fandom",
+        "url": "https://sol-rng.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 2,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/15532962292/Sols-RNG",
+        "steps": [
+            "Join Sol's RNG in Roblox and click the Menu button on the left side.",
+            "Open Settings (gear icon) and select Miscellaneous > Redeem Code.",
+            "Paste the verified promo code and hit Redeem for Miracle Roses or Coins."
+        ],
+    },
+    {
+        "slug": "fruit-battlegrounds",
+        "name": "Fruit Battlegrounds",
+        "short": "FB",
+        "category": "roblox",
+        "platform": "Roblox",
+        "source_type": "fandom",
+        "url": "https://fruit-battlegrounds.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": None,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/9224601490/Fruit-Battlegrounds",
+        "steps": [
+            "Launch Fruit Battlegrounds in Roblox and select Spin Fruit from the main title screen.",
+            "Click the treasure chest on the left side to open the Codes input box in the bottom-left.",
+            "Paste the code and click Redeem for free Gems."
+        ],
+    },
+    {
+        "slug": "tower-defense-simulator",
+        "name": "Tower Defense Simulator",
+        "short": "TDS",
+        "category": "roblox",
+        "platform": "Roblox",
+        "source_type": "fandom",
+        "url": "https://tds.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": None,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "status_col_hints": ["status"],
+        "redeem_url": "https://www.roblox.com/games/3260590327/Tower-Defense-Simulator",
+        "steps": [
+            "Open Tower Defense Simulator in Roblox and click the Twitter/Codes icon on the bottom-left.",
+            "Type or paste the active code exactly as shown.",
+            "Press Redeem to unlock free Skins, Crates, or XP."
+        ],
+    },
+    {
+        "slug": "anime-adventures",
+        "name": "Anime Adventures",
+        "short": "AA",
+        "category": "roblox",
+        "platform": "Roblox",
+        "source_type": "fandom",
+        "url": "https://animeadventures.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/8304191830/Anime-Adventures",
+        "steps": [
+            "Spawn into the Anime Adventures lobby in Roblox and walk over to the glowing CODES circle.",
+            "Enter the active promo code into the popup prompt.",
+            "Click Redeem to receive free Gems and Summon Tickets."
+        ],
+    },
+    {
+        "slug": "all-star-tower-defense",
+        "name": "All Star Tower Defense",
+        "short": "ASTD",
+        "category": "roblox",
+        "platform": "Roblox",
+        "source_type": "fandom",
+        "url": "https://allstartd.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/4996049426/All-Star-Tower-Defense",
+        "steps": [
+            "Launch All Star Tower Defense on Roblox and click the Gear (Settings) icon in the bottom-right.",
+            "Scroll to the Enter Code box (check minimum minutes played if required).",
+            "Paste the code and hit Enter to claim Gems, Stardust, and Units."
+        ],
+    },
+    {
+        "slug": "honkai-impact-3rd",
+        "name": "Honkai Impact 3rd",
+        "short": "HI3",
+        "category": "gacha",
+        "platform": "PC / Mobile",
+        "source_type": "fandom",
+        "url": "https://honkaiimpact3.fandom.com/api.php?action=parse&page=Exchange_Rewards&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward", "occasion"],
+        "redeem_url": "https://honkaiimpact3.hoyoverse.com/",
+        "steps": [
+            "Open Honkai Impact 3rd and tap your Captain Profile bar in the top-left corner.",
+            "Go to the Account tab and select Exchange Rewards.",
+            "Paste the active code and hit Get to collect Crystals and Asterite."
+        ],
+    },
 ]
 
 
@@ -255,7 +408,8 @@ def clean_html_cell(raw: str) -> str:
     cleaned = re.sub(r'<img[^>]*alt="([^"]+)"[^>]*>', r" \1 ", cleaned)
     cleaned = re.sub(r"<[^>]+>", " ", cleaned)
     cleaned = html.unescape(cleaned)
-    cleaned = cleaned.replace("📋", "").replace("\u200b", "")
+    cleaned = html.unescape(cleaned)
+    cleaned = cleaned.replace("📋", "").replace("\u200b", "").replace("\xa0", " ")
     cleaned = re.sub(r"\bType:\s*Currency\s*Obtainment:.*?(?=$|\b[A-Z][a-z]+\s+\d)", " ", cleaned)
     cleaned = re.sub(r"\bDescription:\s*.*?(?=\s{2,}|$)", " ", cleaned)
     cleaned = re.sub(r"\s+", " ", cleaned).strip()
@@ -277,16 +431,27 @@ def sanitize_code_token(raw_code: str) -> str:
     return code
 
 
-def parse_fandom_table(table_html: str, code_hints: list[str], reward_hints: list[str]) -> list[dict[str, str]]:
-    """Parse a MediaWiki HTML table into code/reward dicts."""
+def parse_fandom_table(
+    table_html: str,
+    code_hints: list[str],
+    reward_hints: list[str],
+    status_hints: list[str] | None = None,
+) -> tuple[list[dict[str, str]], list[dict[str, str]]]:
+    """Parse a MediaWiki HTML table into active and expired code/reward lists."""
     rows = re.findall(r"<tr.*?</tr>", table_html, flags=re.S)
     if len(rows) < 2:
-        return []
+        return [], []
     headers = [clean_html_cell(c).lower() for c in re.findall(r"<t[hd].*?</t[hd]>", rows[0], flags=re.S)]
     code_idx = next((i for i, h in enumerate(headers) if any(k in h for k in code_hints)), 0)
     reward_idx = next((i for i, h in enumerate(headers) if any(k in h for k in reward_hints)), 1 if len(headers) > 1 else 0)
+    status_idx = (
+        next((i for i, h in enumerate(headers) if any(k in h for k in status_hints)), None)
+        if status_hints
+        else None
+    )
 
-    items: list[dict[str, str]] = []
+    active_items: list[dict[str, str]] = []
+    expired_items: list[dict[str, str]] = []
     for row in rows[1:]:
         cells = [clean_html_cell(c) for c in re.findall(r"<t[hd].*?</t[hd]>", row, flags=re.S)]
         if len(cells) <= code_idx:
@@ -295,8 +460,11 @@ def parse_fandom_table(table_html: str, code_hints: list[str], reward_hints: lis
         if not code:
             continue
         reward = cells[reward_idx] if len(cells) > reward_idx and cells[reward_idx] else "In-game rewards"
-        items.append({"code": code, "reward": reward})
-    return items
+        if status_idx is not None and len(cells) > status_idx and "expired" in cells[status_idx].lower():
+            expired_items.append({"code": code, "reward": reward})
+        else:
+            active_items.append({"code": code, "reward": reward})
+    return active_items, expired_items
 
 
 def fetch_fandom_game(game: dict[str, Any]) -> tuple[list[dict[str, str]], list[dict[str, str]]]:
@@ -309,13 +477,20 @@ def fetch_fandom_game(game: dict[str, Any]) -> tuple[list[dict[str, str]], list[
 
     t_idx = game.get("table_index", 0)
     if t_idx is not None and t_idx < len(tables):
-        active = parse_fandom_table(tables[t_idx], game["code_col_hints"], game["reward_col_hints"])
+        active, inline_expired = parse_fandom_table(
+            tables[t_idx],
+            game["code_col_hints"],
+            game["reward_col_hints"],
+            game.get("status_col_hints"),
+        )
+        expired.extend(inline_expired[:15])
 
     e_idx = game.get("expired_table_index")
     if e_idx is not None and e_idx < len(tables):
-        expired = parse_fandom_table(tables[e_idx], game["code_col_hints"], game["reward_col_hints"])[:15]
+        exp_a, exp_b = parse_fandom_table(tables[e_idx], game["code_col_hints"], game["reward_col_hints"])
+        expired.extend((exp_a + exp_b)[:15])
 
-    return active, expired
+    return active, expired[:15]
 
 
 def fetch_hoyo_game(game: dict[str, Any]) -> tuple[list[dict[str, str]], list[dict[str, str]]]:
@@ -730,7 +905,9 @@ def build_game_pages(db: dict[str, Any]) -> None:
         ) or "<li>No recently expired codes archived yet.</li>"
 
         steps_html = "".join(f"<li>{html.escape(s)}</li>" for s in game["steps"])
-        related = [g for g in GAMES if g["slug"] != slug][:4]
+        same_cat = [g for g in GAMES if g["slug"] != slug and g["category"] == game["category"]]
+        other_cat = [g for g in GAMES if g["slug"] != slug and g["category"] != game["category"]]
+        related = (same_cat[:4] + other_cat[:2])[:6]
         related_html = "".join(
             f"""        <article class="game-card">
           <div class="game-card-top">
@@ -1004,10 +1181,12 @@ Sitemap: {SITE_URL}/sitemap.xml
     write_page(
         "feed.xml",
         f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>{SITE_NAME} — Daily Game Redeem Codes</title>
     <link>{SITE_URL}/</link>
+    <atom:link rel="self" href="{SITE_URL}/feed.xml" type="application/rss+xml"/>
+    <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <description>Automated tracker for active Roblox, HoYoverse, and Mobile RPG promo codes.</description>
     <lastBuildDate>{rfc_date}</lastBuildDate>
 {chr(10).join(rss_items)}
@@ -1019,10 +1198,12 @@ Sitemap: {SITE_URL}/sitemap.xml
     write_page(
         "pinterest-feed.xml",
         f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>{SITE_NAME} — Pinterest Visual Codes Feed</title>
     <link>{SITE_URL}/</link>
+    <atom:link rel="self" href="{SITE_URL}/pinterest-feed.xml" type="application/rss+xml"/>
+    <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <description>Auto-updated vertical game redeem code pins for Pinterest RSS auto-publishing.</description>
     <lastBuildDate>{rfc_date}</lastBuildDate>
 {chr(10).join(pin_items)}

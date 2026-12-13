@@ -110,7 +110,23 @@ def post_bluesky(slug: str, gdata: dict[str, Any], handle: str, app_password: st
     count = len(gdata.get("active", []))
     month_year = dt.datetime.now(dt.timezone.utc).strftime("%B %Y")
     tag_slug = "".join(ch for ch in name if ch.isalnum())
-    text = f"{name} Codes ({month_year}): {count} active promo codes verified today! Claim & copy >> #{tag_slug} #GamingCodes"
+    cat_tag = "RobloxCodes" if gdata.get("category") == "roblox" else "GachaCodes"
+    raw_text = f"{name} Codes ({month_year}): {count} active promo codes verified today! Claim & copy >> #{tag_slug} #{cat_tag} #GamingCodes"
+    text = raw_text[:300]
+
+    # Build ATProto UTF-8 byte-offset facets so hashtags are clickable & indexed in Bluesky feeds
+    facets: list[dict[str, Any]] = []
+    text_bytes = text.encode("utf-8")
+    for tag in (tag_slug, cat_tag, "GamingCodes"):
+        needle = f"#{tag}".encode("utf-8")
+        idx = text_bytes.find(needle)
+        if idx != -1:
+            facets.append(
+                {
+                    "index": {"byteStart": idx, "byteEnd": idx + len(needle)},
+                    "features": [{"$type": "app.bsky.richtext.facet#tag", "tag": tag}],
+                }
+            )
     external: dict[str, Any] = {
         "uri": f"{SITE_URL}/games/{slug}/",
         "title": f"{name} Codes ({month_year}) — {count} Active Today",
@@ -121,10 +137,12 @@ def post_bluesky(slug: str, gdata: dict[str, Any], handle: str, app_password: st
 
     record = {
         "$type": "app.bsky.feed.post",
-        "text": text[:300],
+        "text": text,
         "createdAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "embed": {"$type": "app.bsky.embed.external", "external": external},
     }
+    if facets:
+        record["facets"] = facets
     res = requests.post(
         "https://bsky.social/xrpc/com.atproto.repo.createRecord",
         headers={"Authorization": f"Bearer {jwt}", "Content-Type": "application/json"},
@@ -274,7 +292,7 @@ def main() -> None:
     hashnode_token = os.environ.get("HASHNODE_TOKEN", "").strip()
     hashnode_pub = os.environ.get("HASHNODE_PUB_ID", "").strip()
 
-    # Post up to 2 updated games per run to avoid bursty social spam
+    # Post up to 3 updated games per run to propagate fresh drops without spamming
     sent_per_run = 0
     for slug, gdata in db.get("games", {}).items():
         if not gdata.get("active"):
@@ -282,7 +300,7 @@ def main() -> None:
         sig = game_signature(gdata)
         if posted.get(slug) == sig:
             continue
-        if sent_per_run >= 2:
+        if sent_per_run >= 3:
             break
 
         any_sent = False

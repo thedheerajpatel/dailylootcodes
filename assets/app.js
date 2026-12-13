@@ -3,6 +3,43 @@
 
   const adsCfg = window.DLC_ADS || {};
   const DIRECT_LINK_KEY = "dlc_last_dl_ts";
+  const CLAIMED_CODES_KEY = "dlc_claimed_codes_v1";
+
+  function getClaimedSet() {
+    try {
+      return new Set(JSON.parse(localStorage.getItem(CLAIMED_CODES_KEY) || "[]"));
+    } catch (_) {
+      return new Set();
+    }
+  }
+
+  function markCodeClaimed(code) {
+    if (!code) return;
+    try {
+      const s = getClaimedSet();
+      s.add(code);
+      localStorage.setItem(CLAIMED_CODES_KEY, JSON.stringify([...s].slice(-200)));
+      document.querySelectorAll("[data-claim-btn]").forEach((btn) => {
+        if (btn.dataset.code === code) {
+          btn.textContent = "Claimed ✓";
+          btn.classList.add("is-claimed");
+        }
+      });
+    } catch (_) {
+      // ignore storage errors
+    }
+  }
+
+  function hydrateClaimedButtons() {
+    const claimed = getClaimedSet();
+    if (!claimed.size) return;
+    document.querySelectorAll("[data-claim-btn]").forEach((btn) => {
+      if (claimed.has(btn.dataset.code || "")) {
+        btn.textContent = "Claimed ✓";
+        btn.classList.add("is-claimed");
+      }
+    });
+  }
 
   function loadExternalScript(src) {
     if (!src) return;
@@ -227,11 +264,13 @@
           }
           copyBtn.textContent = "Selected — Copy Now";
         }
+        markCodeClaimed(currentCode);
       });
     }
 
     if (redeemLink) {
       redeemLink.addEventListener("click", () => {
+        markCodeClaimed(currentCode);
         maybeTriggerDirectLink();
       });
     }
@@ -240,6 +279,7 @@
   document.addEventListener("DOMContentLoaded", () => {
     initCatalogFilters();
     initClaimDialog();
+    hydrateClaimedButtons();
     // Defer non-critical ad script injection slightly so LCP renders immediately
     setTimeout(initAds, 350);
   });

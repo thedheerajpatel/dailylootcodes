@@ -648,6 +648,12 @@ dialog.claim-dialog::backdrop {
   color: var(--text-muted);
 }
 
+.btn.is-claimed {
+  background: var(--bg-elev);
+  color: var(--accent);
+  border: 1px solid rgb(0 245 160 / 0.45);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
