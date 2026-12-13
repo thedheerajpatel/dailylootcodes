@@ -32,8 +32,7 @@ jobs:
           git add data/codes-db.json index.html games/ about/ privacy-policy/ terms/ contact/ 404.html sitemap.xml feed.xml llms.txt robots.txt manifest.json _headers
           git diff --cached --quiet || (git commit -m "chore(autopilot): refresh verified game codes & sitemap" && git push)
 
-      - name: Deploy to Cloudflare Pages (if token configured)
-        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+      - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
