@@ -462,6 +462,7 @@ def render_head(
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="{html.escape(og_image)}">
   <meta name="theme-color" content="#070b14">
+  <meta name="p:domain_verify" content="47d2bb283711bd7f6a272dc633d0b97b"/>
   <link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg">
   <link rel="manifest" href="{prefix}manifest.json">
   <link rel="alternate" type="application/rss+xml" title="{SITE_NAME} RSS Feed" href="{SITE_URL}/feed.xml">
