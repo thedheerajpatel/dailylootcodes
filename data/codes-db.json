@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T17:48:22+00:00",
+  "updated_at": "2026-12-13T17:48:46+00:00",
   "games": {
     "blox-fruits": {
       "slug": "blox-fruits",
@@ -167,7 +167,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "dress-to-impress": {
       "slug": "dress-to-impress",
@@ -243,7 +243,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "fisch": {
       "slug": "fisch",
@@ -363,7 +363,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "anime-vanguards": {
       "slug": "anime-vanguards",
@@ -414,7 +414,7 @@
       ],
       "expired": [],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "blue-lock-rivals": {
       "slug": "blue-lock-rivals",
@@ -498,7 +498,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "bee-swarm-simulator": {
       "slug": "bee-swarm-simulator",
@@ -622,7 +622,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "anime-defenders": {
       "slug": "anime-defenders",
@@ -802,7 +802,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "genshin-impact": {
       "slug": "genshin-impact",
@@ -922,7 +922,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "honkai-star-rail": {
       "slug": "honkai-star-rail",
@@ -963,18 +963,6 @@
           "reward": "Stellar Jade ×60"
         },
         {
-          "code": "HT4DV8SBYFTB",
-          "reward": "In-game rewards"
-        },
-        {
-          "code": "4A5DU8BBHXT3",
-          "reward": "In-game rewards"
-        },
-        {
-          "code": "7SLDDQTSZESF",
-          "reward": "In-game rewards"
-        },
-        {
           "code": "5S6ZHRWTDNJB",
           "reward": "60 stellar jade"
         },
@@ -992,6 +980,18 @@
         }
       ],
       "expired": [
+        {
+          "code": "HT4DV8SBYFTB",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "4A5DU8BBHXT3",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "7SLDDQTSZESF",
+          "reward": "In-game rewards"
+        },
         {
           "code": "0206GRANDOPEN",
           "reward": "Expired promo reward"
@@ -1042,7 +1042,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "zenless-zone-zero": {
       "slug": "zenless-zone-zero",
@@ -1130,7 +1130,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "wuthering-waves": {
       "slug": "wuthering-waves",
@@ -1218,7 +1218,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "cookie-run-kingdom": {
       "slug": "cookie-run-kingdom",
@@ -1265,7 +1265,7 @@
       ],
       "expired": [],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "shindo-life": {
       "slug": "shindo-life",
@@ -1393,7 +1393,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "blade-ball": {
       "slug": "blade-ball",
@@ -1517,7 +1517,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "sols-rng": {
       "slug": "sols-rng",
@@ -1597,7 +1597,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "fruit-battlegrounds": {
       "slug": "fruit-battlegrounds",
@@ -1612,7 +1612,7 @@
       ],
       "expired": [],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "tower-defense-simulator": {
       "slug": "tower-defense-simulator",
@@ -1692,7 +1692,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "anime-adventures": {
       "slug": "anime-adventures",
@@ -1776,7 +1776,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "all-star-tower-defense": {
       "slug": "all-star-tower-defense",
@@ -1884,7 +1884,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     },
     "honkai-impact-3rd": {
       "slug": "honkai-impact-3rd",
@@ -1988,7 +1988,7 @@
         }
       ],
       "verified_date": "Dec 13, 2026",
-      "last_checked": "2026-12-13T17:48:22+00:00"
+      "last_checked": "2026-12-13T17:48:46+00:00"
     }
   }
 }
