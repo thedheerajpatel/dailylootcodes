@@ -498,6 +498,76 @@ def maybe_post_hashnode(db: dict[str, Any], state: dict[str, Any], token: str, p
         print(f"[Hashnode] Failed ({resp.status_code}): {resp.text[:200]}")
 
 
+def maybe_post_bluesky_digest(db: dict[str, Any], state: dict[str, Any], handle: str, app_password: str) -> None:
+    """Publish a daily roundup to Bluesky every 24h when no individual game drops were posted."""
+    now_ts = int(dt.datetime.now(dt.timezone.utc).timestamp())
+    if now_ts - int(state.get("last_bluesky_digest_ts", 0)) < 24 * 3600:
+        return
+    games = db.get("games", {})
+    total_active = sum(len(g.get("active", [])) for g in games.values())
+    date_str = dt.datetime.now(dt.timezone.utc).strftime("%b %d")
+    raw_text = (
+        f"Daily Code Vault ({date_str}): {total_active} verified active redeem codes live across {len(games)} games! "
+        f"Browse today's top drops >> #RobloxCodes #GachaCodes #GamingCodes"
+    )[:300]
+    try:
+        sess = requests.post(
+            "https://bsky.social/xrpc/com.atproto.server.createSession",
+            json={"identifier": handle, "password": app_password},
+            timeout=15,
+        )
+        if sess.status_code != 200:
+            return
+        auth = sess.json()
+        jwt, did = auth["accessJwt"], auth["did"]
+        facets: list[dict[str, Any]] = []
+        text_bytes = raw_text.encode("utf-8")
+        for tag in ("RobloxCodes", "GachaCodes", "GamingCodes"):
+            needle = f"#{tag}".encode("utf-8")
+            idx = text_bytes.find(needle)
+            if idx != -1:
+                facets.append(
+                    {
+                        "index": {"byteStart": idx, "byteEnd": idx + len(needle)},
+                        "features": [{"$type": "app.bsky.richtext.facet#tag", "tag": tag}],
+                    }
+                )
+        external: dict[str, Any] = {
+            "uri": f"{SITE_URL}/new-codes/",
+            "title": f"New Game Redeem Codes Today ({date_str}) — {total_active} Active",
+            "description": f"Verified active promo codes for {len(games)} Roblox, HoYoverse & mobile games.",
+        }
+        og_path = ROOT / "assets" / "og-banner.png"
+        if og_path.exists():
+            up = requests.post(
+                "https://bsky.social/xrpc/com.atproto.repo.uploadBlob",
+                headers={"Authorization": f"Bearer {jwt}", "Content-Type": "image/png"},
+                data=og_path.read_bytes(),
+                timeout=20,
+            )
+            if up.status_code == 200 and up.json().get("blob"):
+                external["thumb"] = up.json()["blob"]
+        record: dict[str, Any] = {
+            "$type": "app.bsky.feed.post",
+            "text": raw_text,
+            "createdAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "embed": {"$type": "app.bsky.embed.external", "external": external},
+        }
+        if facets:
+            record["facets"] = facets
+        res = requests.post(
+            "https://bsky.social/xrpc/com.atproto.repo.createRecord",
+            headers={"Authorization": f"Bearer {jwt}", "Content-Type": "application/json"},
+            json={"repo": did, "collection": "app.bsky.feed.post", "record": record},
+            timeout=15,
+        )
+        if res.status_code in (200, 201):
+            state["last_bluesky_digest_ts"] = now_ts
+            print("[Bluesky] Daily roundup posted")
+    except Exception as exc:
+        print(f"[Bluesky] Roundup error: {exc}")
+
+
 def main() -> None:
     """Run configured traffic channels when credentials are available."""
     if not DATA_FILE.exists():
@@ -524,7 +594,7 @@ def main() -> None:
 
     telegraph_token = get_telegraph_token(telegraph_env_token)
 
-    # Post up to 3 updated games per run to propagate fresh drops without spamming
+    # Post up to 5 updated games per run to propagate fresh drops without spamming
     sent_per_run = 0
     telegraph_sent = 0
     mastodon_sent = 0
@@ -533,7 +603,7 @@ def main() -> None:
             continue
         sig = game_signature(gdata)
 
-        if posted.get(slug) != sig and sent_per_run < 3:
+        if posted.get(slug) != sig and sent_per_run < 5:
             any_sent = False
             if pin_token and pin_board:
                 any_sent = post_pinterest(slug, gdata, pin_token, pin_board) or any_sent
@@ -545,17 +615,19 @@ def main() -> None:
                 posted[slug] = sig
                 sent_per_run += 1
 
-        if telegraph_token and telegraph_hashes.get(slug) != sig and telegraph_sent < 2:
+        if telegraph_token and telegraph_hashes.get(slug) != sig and telegraph_sent < 3:
             t_url = post_telegraph(slug, gdata, telegraph_token)
             if t_url:
                 telegraph_hashes[slug] = sig
                 telegraph_sent += 1
 
-        if mastodon_token and mastodon_hashes.get(slug) != sig and mastodon_sent < 2:
+        if mastodon_token and mastodon_hashes.get(slug) != sig and mastodon_sent < 3:
             if post_mastodon(slug, gdata, mastodon_instance, mastodon_token):
                 mastodon_hashes[slug] = sig
                 mastodon_sent += 1
 
+    if bsky_handle and bsky_pass and sent_per_run == 0:
+        maybe_post_bluesky_digest(db, state, bsky_handle, bsky_pass)
     if telegraph_token:
         maybe_post_telegraph_digest(db, state, telegraph_token)
     if devto_key:

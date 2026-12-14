@@ -1,183 +1,377 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://dailylootcodes.com/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/assets/og-banner.png</image:loc>
+      <image:title>DailyLootCodes Verified Game Codes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dailylootcodes.com/new-codes/</loc>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/assets/og-banner.png</image:loc>
+      <image:title>New Game Redeem Codes Today</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dailylootcodes.com/roblox-codes/</loc>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/assets/og-banner.png</image:loc>
+      <image:title>Working Roblox Promo Codes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dailylootcodes.com/gacha-codes/</loc>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/assets/og-banner.png</image:loc>
+      <image:title>HoYoverse and Gacha Redeem Codes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dailylootcodes.com/mobile-codes/</loc>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/assets/og-banner.png</image:loc>
+      <image:title>Mobile RPG Redeem Codes</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/about/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://dailylootcodes.com/privacy-policy/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://dailylootcodes.com/terms/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://dailylootcodes.com/contact/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/blox-fruits/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/blox-fruits.png</image:loc>
+      <image:title>Blox Fruits Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/dress-to-impress/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/dress-to-impress.png</image:loc>
+      <image:title>Dress To Impress Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/fisch/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/fisch.png</image:loc>
+      <image:title>Fisch Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/anime-vanguards/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/anime-vanguards.png</image:loc>
+      <image:title>Anime Vanguards Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/blue-lock-rivals/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/blue-lock-rivals.png</image:loc>
+      <image:title>Blue Lock: Rivals Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/bee-swarm-simulator/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/bee-swarm-simulator.png</image:loc>
+      <image:title>Bee Swarm Simulator Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/anime-defenders/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/anime-defenders.png</image:loc>
+      <image:title>Anime Defenders Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/genshin-impact/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/genshin-impact.png</image:loc>
+      <image:title>Genshin Impact Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/honkai-star-rail/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/honkai-star-rail.png</image:loc>
+      <image:title>Honkai: Star Rail Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/zenless-zone-zero/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/zenless-zone-zero.png</image:loc>
+      <image:title>Zenless Zone Zero Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/wuthering-waves/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/wuthering-waves.png</image:loc>
+      <image:title>Wuthering Waves Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/cookie-run-kingdom/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/cookie-run-kingdom.png</image:loc>
+      <image:title>Cookie Run: Kingdom Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/shindo-life/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/shindo-life.png</image:loc>
+      <image:title>Shindo Life Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/blade-ball/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/blade-ball.png</image:loc>
+      <image:title>Blade Ball Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/sols-rng/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/sols-rng.png</image:loc>
+      <image:title>Sol&#x27;s RNG Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/fruit-battlegrounds/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/fruit-battlegrounds.png</image:loc>
+      <image:title>Fruit Battlegrounds Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/tower-defense-simulator/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/tower-defense-simulator.png</image:loc>
+      <image:title>Tower Defense Simulator Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/anime-adventures/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/anime-adventures.png</image:loc>
+      <image:title>Anime Adventures Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/all-star-tower-defense/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/all-star-tower-defense.png</image:loc>
+      <image:title>All Star Tower Defense Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/honkai-impact-3rd/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/honkai-impact-3rd.png</image:loc>
+      <image:title>Honkai Impact 3rd Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/dandys-world/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/dandys-world.png</image:loc>
+      <image:title>Dandy&#x27;s World Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/doors/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/doors.png</image:loc>
+      <image:title>DOORS Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/grand-piece-online/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/grand-piece-online.png</image:loc>
+      <image:title>Grand Piece Online Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/dragon-adventures/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/dragon-adventures.png</image:loc>
+      <image:title>Dragon Adventures Active Codes Infographic</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dailylootcodes.com/games/afk-arena/</loc>
-    <lastmod>2026-12-14T08:59:17Z</lastmod>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/afk-arena.png</image:loc>
+      <image:title>AFK Arena Active Codes Infographic</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dailylootcodes.com/games/anime-last-stand/</loc>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/anime-last-stand.png</image:loc>
+      <image:title>Anime Last Stand Active Codes Infographic</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dailylootcodes.com/games/ro-ghoul/</loc>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/ro-ghoul.png</image:loc>
+      <image:title>Ro-Ghoul Active Codes Infographic</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dailylootcodes.com/games/solo-leveling-arise/</loc>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/solo-leveling-arise.png</image:loc>
+      <image:title>Solo Leveling: ARISE Active Codes Infographic</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dailylootcodes.com/games/reverse-1999/</loc>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/reverse-1999.png</image:loc>
+      <image:title>Reverse: 1999 Active Codes Infographic</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dailylootcodes.com/games/warframe/</loc>
+    <lastmod>2026-12-14T09:08:28Z</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dailylootcodes.com/pins/warframe.png</image:loc>
+      <image:title>Warframe Active Codes Infographic</image:title>
+    </image:image>
   </url>
 </urlset>

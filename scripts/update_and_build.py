@@ -498,6 +498,111 @@ GAMES: list[dict[str, Any]] = [
             "Enter your UID, Verification Code, and the promo code to claim Diamonds and Scrolls."
         ],
     },
+    {
+        "slug": "anime-last-stand",
+        "name": "Anime Last Stand",
+        "short": "ALS",
+        "category": "roblox",
+        "platform": "Roblox",
+        "is_trending": True,
+        "subreddit": "AnimeLastStand",
+        "source_type": "fandom",
+        "url": "https://anime-last-stand.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/12886143095/Anime-Last-Stand",
+        "steps": [
+            "Launch Anime Last Stand in Roblox and tap the Codes button on the left side of the lobby.",
+            "Type or paste an active code into the input box.",
+            "Press Redeem to collect Rerolls, Jewels, and Shard Locks."
+        ],
+    },
+    {
+        "slug": "ro-ghoul",
+        "name": "Ro-Ghoul",
+        "short": "RG",
+        "category": "roblox",
+        "platform": "Roblox",
+        "is_trending": False,
+        "subreddit": "RoGhoul",
+        "source_type": "fandom",
+        "url": "https://ro-ghoul.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": None,
+        "code_col_hints": ["command", "code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/914010731/Ro-Ghoul",
+        "steps": [
+            "Join Ro-Ghoul in Roblox and open the in-game Chat box (press /).",
+            "Paste the exact command (for example !Code ArimaBoss) and press Enter.",
+            "Your RC Cells, Yen, and Color Credits are credited immediately."
+        ],
+    },
+    {
+        "slug": "solo-leveling-arise",
+        "name": "Solo Leveling: ARISE",
+        "short": "SLA",
+        "category": "gacha",
+        "platform": "PC / Android / iOS",
+        "is_trending": True,
+        "subreddit": "SoloLevelingArise",
+        "source_type": "fandom",
+        "url": "https://solo-leveling-arise.fandom.com/api.php?action=parse&page=Active_Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": None,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://coupon.netmarble.com/sololv",
+        "steps": [
+            "Copy your Member Code inside Solo Leveling: ARISE under Options > Account.",
+            "Open the official Netmarble Coupon Redemption portal.",
+            "Submit your Member Code and promo code to claim Essence Stones and Tickets via in-game mail."
+        ],
+    },
+    {
+        "slug": "reverse-1999",
+        "name": "Reverse: 1999",
+        "short": "R19",
+        "category": "gacha",
+        "platform": "PC / Android / iOS",
+        "is_trending": True,
+        "subreddit": "Reverse1999",
+        "source_type": "fandom",
+        "url": "https://reverse1999.fandom.com/api.php?action=parse&page=Promotional_Code&prop=text&format=json",
+        "active_table_indices": [0, 1],
+        "expired_table_index": 2,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://re1999.bluepoch.com/",
+        "steps": [
+            "Launch Reverse: 1999 and tap the Settings icon on the bottom-left of the main lobby.",
+            "Open the Account tab and select Exchange Code Reward.",
+            "Paste the active code and confirm to receive Clear Drops and Sharpodonty in your mailbox."
+        ],
+    },
+    {
+        "slug": "warframe",
+        "name": "Warframe",
+        "short": "WF",
+        "category": "mobile",
+        "platform": "PC / Console / iOS",
+        "is_trending": True,
+        "subreddit": "Warframe",
+        "source_type": "fandom",
+        "url": "https://warframe.fandom.com/api.php?action=parse&page=Promo_Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.warframe.com/promocode",
+        "steps": [
+            "Sign in on the official Warframe Promo Code redemption page (or open the in-game Market > Redeem Code).",
+            "Enter the active promo code into the code box and click Submit.",
+            "Relog or check your Arsenal/Inventory for your Glyphs and bonus items."
+        ],
+    },
 ]
 
 
@@ -509,8 +614,9 @@ def fetch_json(url: str, timeout: int = 12) -> Any:
 
 
 def clean_html_cell(raw: str) -> str:
-    """Convert an HTML table cell to clean single-line text without tooltip noise."""
-    cleaned = re.sub(r'<span[^>]*class="[^"]*tooltip-content[^"]*"[^>]*>.*?</span>', " ", raw, flags=re.S)
+    """Convert an HTML table cell to clean single-line text without tooltip or style noise."""
+    cleaned = re.sub(r"<style[^>]*>.*?</style>", " ", raw, flags=re.S | re.I)
+    cleaned = re.sub(r'<span[^>]*class="[^"]*tooltip-content[^"]*"[^>]*>.*?</span>', " ", cleaned, flags=re.S)
     cleaned = re.sub(r'<img[^>]*alt="([^"]+)"[^>]*>', r" \1 ", cleaned)
     cleaned = re.sub(r"<[^>]+>", " ", cleaned)
     cleaned = html.unescape(cleaned)
@@ -594,17 +700,28 @@ def fetch_fandom_game(game: dict[str, Any]) -> tuple[list[dict[str, str]], list[
     tables = re.findall(r"<table.*?</table>", html_body, flags=re.S)
     active: list[dict[str, str]] = []
     expired: list[dict[str, str]] = []
+    seen_active: set[str] = set()
 
-    t_idx = game.get("table_index", 0)
-    if t_idx is not None and t_idx < len(tables):
-        active, inline_expired = parse_fandom_table(
-            tables[t_idx],
-            game["code_col_hints"],
-            game["reward_col_hints"],
-            game.get("status_col_hints"),
-            game.get("expired_if_nonempty_col_hints"),
-        )
-        expired.extend(inline_expired[:15])
+    indices = game.get("active_table_indices")
+    if indices is None:
+        t_idx = game.get("table_index", 0)
+        indices = [t_idx] if t_idx is not None else []
+
+    for t_idx in indices:
+        if t_idx is not None and t_idx < len(tables):
+            t_act, inline_expired = parse_fandom_table(
+                tables[t_idx],
+                game["code_col_hints"],
+                game["reward_col_hints"],
+                game.get("status_col_hints"),
+                game.get("expired_if_nonempty_col_hints"),
+            )
+            for item in t_act:
+                key = item["code"].upper()
+                if key not in seen_active:
+                    seen_active.add(key)
+                    active.append(item)
+            expired.extend(inline_expired[:15])
 
     e_idx = game.get("expired_table_index")
     if e_idx is not None and e_idx < len(tables):
@@ -803,8 +920,9 @@ def render_header(depth: int = 0) -> str:
       <nav class="main-nav" aria-label="Primary navigation">
         <ul>
           <li><a href="{prefix}">All Games</a></li>
-          <li><a href="{prefix}games/blox-fruits/">Blox Fruits</a></li>
-          <li><a href="{prefix}games/genshin-impact/">Genshin</a></li>
+          <li><a href="{prefix}new-codes/">New Today</a></li>
+          <li><a href="{prefix}roblox-codes/">Roblox</a></li>
+          <li><a href="{prefix}gacha-codes/">Gacha</a></li>
           <li><a href="{prefix}about/">About</a></li>
         </ul>
       </nav>
@@ -849,6 +967,10 @@ def render_footer(depth: int = 0) -> str:
     <div class="container footer-inner">
       <p>&copy; {year} {SITE_NAME}.com — Independent Game Reward &amp; Redeem Code Tracker. Not affiliated with game publishers.</p>
       <ul class="footer-links">
+        <li><a href="{prefix}new-codes/">New Codes</a></li>
+        <li><a href="{prefix}roblox-codes/">Roblox Codes</a></li>
+        <li><a href="{prefix}gacha-codes/">Gacha Codes</a></li>
+        <li><a href="{prefix}mobile-codes/">Mobile Codes</a></li>
         <li><a href="{prefix}about/">About</a></li>
         <li><a href="{prefix}privacy-policy/">Privacy Policy</a></li>
         <li><a href="{prefix}terms/">Terms</a></li>
@@ -1114,6 +1236,16 @@ def build_game_pages(db: dict[str, Any]) -> None:
             },
             {
                 "@context": "https://schema.org",
+                "@type": "ItemList",
+                "name": f"Active {game['name']} Redeem Codes ({month_year})",
+                "numberOfItems": len(active),
+                "itemListElement": [
+                    {"@type": "ListItem", "position": idx + 1, "name": f"{item['code']} — {item['reward']}"}
+                    for idx, item in enumerate(active[:10])
+                ],
+            },
+            {
+                "@context": "https://schema.org",
                 "@type": "FAQPage",
                 "mainEntity": [
                     {
@@ -1135,6 +1267,13 @@ def build_game_pages(db: dict[str, Any]) -> None:
                 ],
             },
         ]
+
+        import urllib.parse
+        share_msg = urllib.parse.quote(f"{game['name']} Codes ({month_year}) — {len(active)} Active Today: {canonical}")
+        share_url_enc = urllib.parse.quote(canonical)
+        tg_text = urllib.parse.quote(f"{game['name']} ({len(active)} active codes today)")
+        wa_href = f"https://wa.me/?text={share_msg}"
+        tg_href = f"https://t.me/share/url?url={share_url_enc}&text={tg_text}"
 
         head = render_head(
             title=f"{game['name']} Codes ({month_year}) — {len(active)} Active Today | {SITE_NAME}",
@@ -1167,6 +1306,8 @@ def build_game_pages(db: dict[str, Any]) -> None:
         <span><a href="{html.escape(game['redeem_url'])}" target="_blank" rel="noopener noreferrer">Official Game / Redeem Portal ↗</a></span>
         <span><button type="button" class="btn btn-secondary" data-fav-btn="{slug}" data-fav-label="full" aria-pressed="false">☆ Pin Game</button></span>
         <span><button type="button" class="btn btn-secondary" data-share-btn data-share-title="{html.escape(game['name'])} Codes ({html.escape(month_year)})" data-share-url="{html.escape(canonical)}">Share Codes</button></span>
+        <span><a class="btn btn-secondary" href="{wa_href}" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></span>
+        <span><a class="btn btn-secondary" href="{tg_href}" target="_blank" rel="noopener noreferrer">Telegram ↗</a></span>
       </div>
     </section>
 
@@ -1226,6 +1367,195 @@ def build_game_pages(db: dict[str, Any]) -> None:
   </main>
 {render_footer(2)}"""
         write_page(f"games/{slug}/index.html", head + "\n" + body)
+
+
+def build_hub_pages(db: dict[str, Any]) -> None:
+    """Build dedicated high-volume category and fresh-drop SEO hub pages."""
+    month_year = dt.datetime.now(dt.timezone.utc).strftime("%B %Y")
+    today_label = dt.datetime.now(dt.timezone.utc).strftime("%B %d, %Y")
+
+    hubs = [
+        (
+            "new-codes",
+            f"New Game Redeem Codes Today ({month_year}) — Fresh Drops | {SITE_NAME}",
+            f"Freshly verified Roblox, HoYoverse, and mobile game codes dropped today ({today_label}). Updated every 3 hours automatically.",
+            "Today's Freshly Verified Game Codes",
+            "Games sorted by newest drops and highest active reward counts — refreshed automatically every 3 hours.",
+            sorted(
+                GAMES,
+                key=lambda g: (
+                    1 if db["games"].get(g["slug"], {}).get("new_codes") else 0,
+                    1 if g.get("is_trending") else 0,
+                    len(db["games"].get(g["slug"], {}).get("active", [])),
+                ),
+                reverse=True,
+            ),
+        ),
+        (
+            "roblox-codes",
+            f"Working Roblox Game Codes ({month_year}) — All Active Vaults | {SITE_NAME}",
+            f"Browse all active Roblox promo codes for Blox Fruits, Fisch, Dress To Impress, Anime Defenders, Anime Last Stand, DOORS & more ({month_year}).",
+            f"Working Roblox Game Codes ({month_year})",
+            "Every tracked Roblox experience with verified active codes, claim progress tracking, and instant copy.",
+            [g for g in GAMES if g["category"] == "roblox"],
+        ),
+        (
+            "gacha-codes",
+            f"Working HoYoverse & Gacha Codes ({month_year}) — Genshin, HSR, ZZZ, WuWa | {SITE_NAME}",
+            f"All working redeem codes for Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves, Solo Leveling: ARISE & Reverse: 1999 ({month_year}).",
+            f"HoYoverse &amp; Gacha Redeem Codes ({month_year})",
+            "Official livestream and patch promo codes checked every 3 hours across top PC & mobile gacha RPGs.",
+            [g for g in GAMES if g["category"] == "gacha"],
+        ),
+        (
+            "mobile-codes",
+            f"Working Mobile RPG & Cross-Platform Codes ({month_year}) | {SITE_NAME}",
+            f"Active promo and gift codes for Cookie Run: Kingdom, AFK Arena, Warframe & more ({month_year}). Verified daily.",
+            f"Mobile RPG &amp; Cross-Platform Codes ({month_year})",
+            "Verified mobile and cross-platform gift codes ready for one-tap claim and copy.",
+            [g for g in GAMES if g["category"] == "mobile"],
+        ),
+    ]
+
+    for hub_slug, title, desc, h1_text, lead_text, hub_games in hubs:
+        canonical = f"{SITE_URL}/{hub_slug}/"
+        total_codes = sum(len(db["games"].get(g["slug"], {}).get("active", [])) for g in hub_games)
+        cards = []
+        sample_drops = []
+        for g in hub_games:
+            gdata = db["games"].get(g["slug"], {})
+            active = gdata.get("active", [])
+            vdate = gdata.get("verified_date", today_label)
+            has_new = bool(gdata.get("new_codes"))
+            badge = f"🔥 {len(gdata.get('new_codes', []))} New • {len(active)} Active" if has_new else f"{len(active)} Active Codes"
+            cards.append(
+                f"""        <article class="game-card">
+          <div class="game-card-top">
+            <div class="game-icon" data-cat="{g['category']}" aria-hidden="true">{html.escape(g['short'])}</div>
+            <span class="pill live">{html.escape(badge)}</span>
+          </div>
+          <h3><a href="../games/{g['slug']}/">{html.escape(g['name'])} Codes</a></h3>
+          <p>{html.escape(g['platform'])} • Verified {html.escape(vdate)}</p>
+          <a class="btn btn-primary" href="../games/{g['slug']}/">View &amp; Claim Codes</a>
+        </article>"""
+            )
+            for item in active[:2]:
+                sample_drops.append((g, item))
+
+        drops_html = "\n".join(
+            f"""        <div class="code-row">
+          <div class="code-info">
+            <span class="code-mask">{html.escape(mask_code(item['code']))}</span>
+            <p class="code-reward"><strong>{html.escape(g['name'])}:</strong> {html.escape(item['reward'])}</p>
+            <p class="code-meta">Verified {html.escape(today_label)}</p>
+          </div>
+          <div class="code-actions">
+            <button type="button" class="btn btn-primary" data-claim-btn data-game="{html.escape(g['name'])}" data-code="{html.escape(item['code'])}" data-reward="{html.escape(item['reward'])}" data-redeem-url="{html.escape(g['redeem_url'])}">Reveal &amp; Claim</button>
+          </div>
+        </div>"""
+            for g, item in sample_drops[:14]
+        )
+
+        schema = [
+            {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_URL}/"},
+                    {"@type": "ListItem", "position": 2, "name": h1_text.replace("&amp;", "&"), "item": canonical},
+                ],
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "ItemList",
+                "name": h1_text.replace("&amp;", "&"),
+                "numberOfItems": len(hub_games),
+                "itemListElement": [
+                    {"@type": "ListItem", "position": idx + 1, "name": f"{g['name']} Codes", "url": f"{SITE_URL}/games/{g['slug']}/"}
+                    for idx, g in enumerate(hub_games[:15])
+                ],
+            },
+        ]
+
+        head = render_head(title=title, description=desc, canonical=canonical, depth=1, json_ld=schema)
+        body = f"""{render_header(1)}
+  <main id="main-content" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../">Home</a></li>
+        <li aria-current="page">{h1_text}</li>
+      </ol>
+    </nav>
+    <section class="hero">
+      <div class="hero-top-row">
+        <div class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Auto-Verified • {html.escape(today_label)}</div>
+        <span class="countdown-pill" data-next-scan>Next Update: ~3h</span>
+      </div>
+      <h1>{h1_text}</h1>
+      <p>{html.escape(lead_text)}</p>
+      <div class="hero-stats">
+        <span><strong>{len(hub_games)}</strong> Games</span>
+        <span><strong>{total_codes}</strong> Active Codes Live</span>
+        <span><a href="../">Browse All {len(GAMES)} Games →</a></span>
+      </div>
+    </section>
+
+    <div id="ad-top-banner" class="ad-slot" aria-label="Advertisement"></div>
+
+    <section aria-labelledby="hub-games-heading">
+      <div class="section-head">
+        <h2 id="hub-games-heading">Tracked Game Vaults ({len(hub_games)})</h2>
+        <span class="muted">Updated every 3 hours</span>
+      </div>
+      <div class="games-grid">
+{chr(10).join(cards)}
+      </div>
+    </section>
+
+    <div id="ad-native-slot" class="ad-slot" aria-label="Sponsored recommendations"></div>
+
+    <section aria-labelledby="hub-drops-heading">
+      <div class="section-head">
+        <h2 id="hub-drops-heading">Quick-Claim Active Codes</h2>
+        <span class="muted">{html.escape(today_label)}</span>
+      </div>
+      <div class="codes-list">
+{drops_html}
+      </div>
+    </section>
+
+    <div id="ad-infeed-banner" class="ad-slot" aria-label="Advertisement"></div>
+  </main>
+{render_footer(1)}"""
+        write_page(f"{hub_slug}/index.html", head + "\n" + body)
+
+
+def build_readme(db: dict[str, Any]) -> None:
+    """Keep public GitHub README.md updated with live game vault backlinks for search & referral traffic."""
+    today_label = dt.datetime.now(dt.timezone.utc).strftime("%B %d, %Y")
+    total_active = sum(len(db["games"].get(g["slug"], {}).get("active", [])) for g in GAMES)
+    lines = [
+        "# DailyLootCodes.com — Automated Game Redeem Code Vault",
+        "",
+        f"Live 24×7 automated tracker indexing **{total_active} verified active promo codes** across **{len(GAMES)} games** (updated every 3 hours on Cloudflare Pages).",
+        "",
+        f"- **Live Portal:** {SITE_URL}/",
+        f"- **New Drops Today:** {SITE_URL}/new-codes/",
+        f"- **Roblox Codes Hub:** {SITE_URL}/roblox-codes/",
+        f"- **Gacha & HoYoverse Hub:** {SITE_URL}/gacha-codes/",
+        f"- **Mobile & Cross-Platform Hub:** {SITE_URL}/mobile-codes/",
+        f"- **RSS / MRSS Feed:** {SITE_URL}/feed.xml",
+        "",
+        f"## Tracked Games ({today_label})",
+        "",
+        "| Game | Platform | Active Codes | Live Page |",
+        "| :--- | :--- | :--- | :--- |",
+    ]
+    for g in GAMES:
+        cnt = len(db["games"].get(g["slug"], {}).get("active", []))
+        lines.append(f"| {g['name']} | {g['platform']} | {cnt} active | [{SITE_URL}/games/{g['slug']}/]({SITE_URL}/games/{g['slug']}/) |")
+    lines.append("")
+    write_page("README.md", "\n".join(lines))
 
 
 def build_static_pages() -> None:
@@ -1308,28 +1638,49 @@ def build_discovery_files(db: dict[str, Any]) -> None:
     rfc_date = dt.datetime.now(dt.timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
 
     urls = [
-        (f"{SITE_URL}/", "hourly", "1.0"),
-        (f"{SITE_URL}/about/", "monthly", "0.4"),
-        (f"{SITE_URL}/privacy-policy/", "monthly", "0.3"),
-        (f"{SITE_URL}/terms/", "monthly", "0.3"),
-        (f"{SITE_URL}/contact/", "monthly", "0.3"),
+        (f"{SITE_URL}/", "hourly", "1.0", f"{SITE_URL}/assets/og-banner.png", f"{SITE_NAME} Verified Game Codes"),
+        (f"{SITE_URL}/new-codes/", "hourly", "0.95", f"{SITE_URL}/assets/og-banner.png", "New Game Redeem Codes Today"),
+        (f"{SITE_URL}/roblox-codes/", "hourly", "0.9", f"{SITE_URL}/assets/og-banner.png", "Working Roblox Promo Codes"),
+        (f"{SITE_URL}/gacha-codes/", "hourly", "0.9", f"{SITE_URL}/assets/og-banner.png", "HoYoverse and Gacha Redeem Codes"),
+        (f"{SITE_URL}/mobile-codes/", "hourly", "0.85", f"{SITE_URL}/assets/og-banner.png", "Mobile RPG Redeem Codes"),
+        (f"{SITE_URL}/about/", "monthly", "0.4", "", ""),
+        (f"{SITE_URL}/privacy-policy/", "monthly", "0.3", "", ""),
+        (f"{SITE_URL}/terms/", "monthly", "0.3", "", ""),
+        (f"{SITE_URL}/contact/", "monthly", "0.3", "", ""),
     ]
     for g in GAMES:
-        urls.append((f"{SITE_URL}/games/{g['slug']}/", "hourly", "0.9"))
+        urls.append(
+            (
+                f"{SITE_URL}/games/{g['slug']}/",
+                "hourly",
+                "0.9",
+                f"{SITE_URL}/pins/{g['slug']}.png",
+                f"{g['name']} Active Codes Infographic",
+            )
+        )
 
-    sitemap_entries = "\n".join(
-        f"""  <url>
+    sitemap_rows = []
+    for u, freq, prio, img_url, img_title in urls:
+        img_xml = ""
+        if img_url:
+            img_xml = f"""
+    <image:image>
+      <image:loc>{html.escape(img_url)}</image:loc>
+      <image:title>{html.escape(img_title)}</image:title>
+    </image:image>"""
+        sitemap_rows.append(
+            f"""  <url>
     <loc>{u}</loc>
     <lastmod>{now_iso}</lastmod>
     <changefreq>{freq}</changefreq>
-    <priority>{prio}</priority>
+    <priority>{prio}</priority>{img_xml}
   </url>"""
-        for u, freq, prio in urls
-    )
+        )
+    sitemap_entries = "\n".join(sitemap_rows)
     write_page(
         "sitemap.xml",
         f"""<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 {sitemap_entries}
 </urlset>
 """,
@@ -1414,6 +1765,12 @@ Sitemap: {SITE_URL}/sitemap.xml
     llms_lines = [
         f"# {SITE_NAME}",
         f"> Automated daily tracker for official, active video game redeem codes ({SITE_URL}/).",
+        "",
+        "## Category & Fresh-Drop Hubs",
+        f"- [New Codes Today]({SITE_URL}/new-codes/): Latest verified drops across all tracked games",
+        f"- [Roblox Codes Hub]({SITE_URL}/roblox-codes/): All active Roblox promo codes",
+        f"- [Gacha & HoYoverse Hub]({SITE_URL}/gacha-codes/): Genshin, HSR, ZZZ, WuWa, Solo Leveling & Reverse 1999",
+        f"- [Mobile & Cross-Platform Hub]({SITE_URL}/mobile-codes/): Cookie Run, AFK Arena & Warframe codes",
         "",
         "## Tracked Game Hubs",
     ]
@@ -1590,9 +1947,11 @@ def main() -> None:
     db = update_database(skip_fetch=args.skip_fetch)
     build_homepage(db)
     build_game_pages(db)
+    build_hub_pages(db)
     build_static_pages()
     build_share_pack(db)
     build_discovery_files(db)
+    build_readme(db)
     print("Build complete:", DATA_FILE)
 
 

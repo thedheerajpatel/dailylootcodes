@@ -1,6 +1,12 @@
 # DailyLootCodes
 > Automated daily tracker for official, active video game redeem codes (https://dailylootcodes.com/).
 
+## Category & Fresh-Drop Hubs
+- [New Codes Today](https://dailylootcodes.com/new-codes/): Latest verified drops across all tracked games
+- [Roblox Codes Hub](https://dailylootcodes.com/roblox-codes/): All active Roblox promo codes
+- [Gacha & HoYoverse Hub](https://dailylootcodes.com/gacha-codes/): Genshin, HSR, ZZZ, WuWa, Solo Leveling & Reverse 1999
+- [Mobile & Cross-Platform Hub](https://dailylootcodes.com/mobile-codes/): Cookie Run, AFK Arena & Warframe codes
+
 ## Tracked Game Hubs
 - [Blox Fruits Codes](https://dailylootcodes.com/games/blox-fruits/): 24 active codes (Roblox)
 - [Dress To Impress Codes](https://dailylootcodes.com/games/dress-to-impress/): 1 active codes (Roblox)
@@ -27,3 +33,8 @@
 - [Grand Piece Online Codes](https://dailylootcodes.com/games/grand-piece-online/): 3 active codes (Roblox)
 - [Dragon Adventures Codes](https://dailylootcodes.com/games/dragon-adventures/): 6 active codes (Roblox)
 - [AFK Arena Codes](https://dailylootcodes.com/games/afk-arena/): 12 active codes (Android / iOS)
+- [Anime Last Stand Codes](https://dailylootcodes.com/games/anime-last-stand/): 6 active codes (Roblox)
+- [Ro-Ghoul Codes](https://dailylootcodes.com/games/ro-ghoul/): 2 active codes (Roblox)
+- [Solo Leveling: ARISE Codes](https://dailylootcodes.com/games/solo-leveling-arise/): 3 active codes (PC / Android / iOS)
+- [Reverse: 1999 Codes](https://dailylootcodes.com/games/reverse-1999/): 11 active codes (PC / Android / iOS)
+- [Warframe Codes](https://dailylootcodes.com/games/warframe/): 5 active codes (PC / Console / iOS)

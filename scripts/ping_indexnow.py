@@ -40,7 +40,13 @@ def main() -> None:
         print("INDEXNOW_KEY not set; skipping IndexNow ping.")
         return
 
-    urls = [f"https://{SITE_HOST}/"]
+    urls = [
+        f"https://{SITE_HOST}/",
+        f"https://{SITE_HOST}/new-codes/",
+        f"https://{SITE_HOST}/roblox-codes/",
+        f"https://{SITE_HOST}/gacha-codes/",
+        f"https://{SITE_HOST}/mobile-codes/",
+    ]
     if DATA_FILE.exists():
         db = json.loads(DATA_FILE.read_text(encoding="utf-8"))
         for slug in db.get("games", {}):
