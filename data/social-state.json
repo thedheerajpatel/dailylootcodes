@@ -30,9 +30,14 @@
   "last_hashnode_ts": 0,
   "telegraph_hashes": {
     "blox-fruits": "962ab12a5954429f",
+    "dress-to-impress": "86813dd8714006d5",
+    "fisch": "39b445055a410e1c",
+    "anime-vanguards": "a9ba09accc315121"
+  },
+  "mastodon_hashes": {
+    "blox-fruits": "962ab12a5954429f",
     "dress-to-impress": "86813dd8714006d5"
   },
-  "mastodon_hashes": {},
   "last_telegraph_ts": 1797238321,
   "telegraph_digest_url": "https://telegra.ph/DailyLootCodes-Verified-Vault--240-Active-Codes-Dec-14-2026-12-14"
 }
