@@ -46,6 +46,7 @@ def main() -> None:
         f"https://{SITE_HOST}/roblox-codes/",
         f"https://{SITE_HOST}/gacha-codes/",
         f"https://{SITE_HOST}/mobile-codes/",
+        f"https://{SITE_HOST}/gaming-codes-statistics-2026/",
     ]
     if DATA_FILE.exists():
         db = json.loads(DATA_FILE.read_text(encoding="utf-8"))

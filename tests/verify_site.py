@@ -42,7 +42,7 @@ def main() -> None:
 
     assert (ROOT / "assets" / "og-banner.png").exists(), "Missing assets/og-banner.png"
 
-    for hub_slug in ["new-codes", "roblox-codes", "gacha-codes", "mobile-codes"]:
+    for hub_slug in ["new-codes", "roblox-codes", "gacha-codes", "mobile-codes", "gaming-codes-statistics-2026"]:
         hub_html = assert_file(f"{hub_slug}/index.html")
         assert f'href="https://dailylootcodes.com/{hub_slug}/"' in hub_html, f"Bad canonical on {hub_slug}"
         assert 'application/ld+json' in hub_html, f"Missing JSON-LD on {hub_slug}"

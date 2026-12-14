@@ -61,5 +61,5 @@ jobs:
         run: |
           git config user.name "DailyLootCodes Autopilot"
           git config user.email "bot@dailylootcodes.com"
-          git add data/ index.html games/ new-codes/ roblox-codes/ gacha-codes/ mobile-codes/ about/ privacy-policy/ terms/ contact/ share-pack/ 404.html pins/ assets/og-banner.png sitemap.xml feed.xml pinterest-feed.xml llms.txt robots.txt manifest.json _headers README.md
+          git add data/ index.html games/ new-codes/ roblox-codes/ gacha-codes/ mobile-codes/ gaming-codes-statistics-2026/ about/ privacy-policy/ terms/ contact/ share-pack/ 404.html pins/ assets/og-banner.png sitemap.xml feed.xml pinterest-feed.xml llms.txt robots.txt manifest.json _headers README.md
           git diff --cached --quiet || (git commit -m "chore(autopilot): refresh codes, pins & feeds" && git push)

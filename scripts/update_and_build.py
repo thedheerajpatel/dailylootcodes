@@ -971,6 +971,7 @@ def render_footer(depth: int = 0) -> str:
         <li><a href="{prefix}roblox-codes/">Roblox Codes</a></li>
         <li><a href="{prefix}gacha-codes/">Gacha Codes</a></li>
         <li><a href="{prefix}mobile-codes/">Mobile Codes</a></li>
+        <li><a href="{prefix}gaming-codes-statistics-2026/">2026 Statistics</a></li>
         <li><a href="{prefix}about/">About</a></li>
         <li><a href="{prefix}privacy-policy/">Privacy Policy</a></li>
         <li><a href="{prefix}terms/">Terms</a></li>
@@ -1530,6 +1531,199 @@ def build_hub_pages(db: dict[str, Any]) -> None:
         write_page(f"{hub_slug}/index.html", head + "\n" + body)
 
 
+def build_statistics_page(db: dict[str, Any]) -> None:
+    """Build Qwoted-ready linkable Statistics Page with live primary dataset & zero off-domain links."""
+    now = dt.datetime.now(dt.timezone.utc)
+    iso_date = now.strftime("%Y-%m-%d")
+    today_label = now.strftime("%B %d, %Y")
+    year = now.year
+    slug = f"gaming-codes-statistics-{year}"
+    canonical = f"{SITE_URL}/{slug}/"
+    games_map = db.get("games", {})
+
+    total_games = len(GAMES)
+    total_active = sum(len(games_map.get(g["slug"], {}).get("active", [])) for g in GAMES)
+    total_expired = sum(len(games_map.get(g["slug"], {}).get("expired", [])) for g in GAMES)
+    total_tracked = max(1, total_active + total_expired)
+    active_rate = round((total_active / total_tracked) * 100, 1)
+    avg_per_game = round(total_active / max(1, total_games), 1)
+    new_drop_games = sum(1 for g in GAMES if games_map.get(g["slug"], {}).get("new_codes"))
+    new_drop_codes = sum(len(games_map.get(g["slug"], {}).get("new_codes", [])) for g in GAMES)
+
+    cat_labels = [("roblox", "Roblox"), ("gacha", "HoYoverse & Gacha"), ("mobile", "Mobile & Cross-Platform")]
+    cat_rows = []
+    for cat_key, cat_name in cat_labels:
+        cat_games = [g for g in GAMES if g["category"] == cat_key]
+        c_act = sum(len(games_map.get(g["slug"], {}).get("active", [])) for g in cat_games)
+        c_exp = sum(len(games_map.get(g["slug"], {}).get("expired", [])) for g in cat_games)
+        c_tot = max(1, c_act + c_exp)
+        c_rate = round((c_act / c_tot) * 100, 1)
+        c_avg = round(c_act / max(1, len(cat_games)), 1)
+        cat_rows.append(
+            f"""          <tr>
+            <td><strong>{html.escape(cat_name)}</strong></td>
+            <td>{len(cat_games)}</td>
+            <td>{c_act}</td>
+            <td>{c_exp}</td>
+            <td>{c_avg}</td>
+            <td>{c_rate}%</td>
+          </tr>"""
+        )
+
+    top_10 = sorted(GAMES, key=lambda g: len(games_map.get(g["slug"], {}).get("active", [])), reverse=True)[:10]
+    top_rows = []
+    for idx, g in enumerate(top_10, start=1):
+        gd = games_map.get(g["slug"], {})
+        a_cnt = len(gd.get("active", []))
+        e_cnt = len(gd.get("expired", []))
+        ratio = round((a_cnt / max(1, a_cnt + e_cnt)) * 100, 1)
+        top_rows.append(
+            f"""          <tr>
+            <td>#{idx}</td>
+            <td><a href="../games/{g['slug']}/">{html.escape(g['name'])}</a></td>
+            <td>{html.escape(g['platform'])}</td>
+            <td><strong>{a_cnt}</strong></td>
+            <td>{e_cnt}</td>
+            <td>{ratio}%</td>
+          </tr>"""
+        )
+
+    title = f"Gaming Redeem Codes Statistics You Need to Know in {year} | {SITE_NAME}"
+    desc = f"Primary dataset tracking {total_active} live promotional codes across {total_games} Roblox, HoYoverse, and mobile games — survival rates, category averages, and 3-hour verification benchmarks."
+
+    schema = [
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_URL}/"},
+                {"@type": "ListItem", "position": 2, "name": f"Gaming Codes Statistics ({year})", "item": canonical},
+            ],
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": f"Gaming Redeem Codes Statistics You Need to Know in {year}",
+            "datePublished": iso_date,
+            "dateModified": iso_date,
+            "author": {"@type": "Organization", "name": SITE_NAME, "url": f"{SITE_URL}/"},
+            "publisher": {"@type": "Organization", "name": SITE_NAME, "url": f"{SITE_URL}/"},
+            "mainEntityOfPage": canonical,
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "Dataset",
+            "name": f"DailyLootCodes Live Promotional Code Dataset ({year})",
+            "description": desc,
+            "url": canonical,
+            "creator": {"@type": "Organization", "name": SITE_NAME, "url": f"{SITE_URL}/"},
+            "dateModified": iso_date,
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": f"How many live gaming promo codes are tracked in {year}?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": f"As of {today_label}, the DailyLootCodes dataset tracks {total_active} verified active promo codes and {total_expired} archived expired codes across {total_games} top titles ({avg_per_game} active codes per game).",
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "What percentage of published game promo codes remain active?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": f"Across all {total_tracked} tracked active and recently expired codes in our {year} index, {active_rate}% remain currently redeemable while {round(100 - active_rate, 1)}% have expired.",
+                    },
+                },
+            ],
+        },
+    ]
+
+    head = render_head(title=title, description=desc, canonical=canonical, depth=1, json_ld=schema)
+    body = f"""{render_header(1)}
+  <main id="main-content" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../">Home</a></li>
+        <li aria-current="page">Gaming Codes Statistics ({year})</li>
+      </ol>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-top-row">
+        <div class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Live Research Dataset • {html.escape(today_label)}</div>
+        <span class="countdown-pill" data-next-scan>Next Update: ~3h</span>
+      </div>
+      <h1>Gaming Redeem Codes Statistics You Need to Know in {year}</h1>
+      <p>Journalist-ready primary data from DailyLootCodes automated 3-hour monitoring across {total_games} Roblox, HoYoverse, and mobile RPG ecosystems. Source attribution: DailyLootCodes Live Index ({year}).</p>
+      <div class="hero-stats">
+        <span><strong>{total_games}</strong> Tracked Games</span>
+        <span><strong>{total_active}</strong> Active Codes</span>
+        <span><strong>{active_rate}%</strong> Active Survival Rate</span>
+        <span><strong>{avg_per_game}</strong> Avg Codes / Game</span>
+      </div>
+    </section>
+
+    <article class="info-panel">
+      <h2>Key Dataset Benchmarks ({html.escape(today_label)})</h2>
+      <ul>
+        <li><strong>Total Active Rewards Live:</strong> {total_active} verified redeemable promo codes across {total_games} monitored titles (Source: DailyLootCodes Live Index, {year}).</li>
+        <li><strong>Archived Expired Volume:</strong> {total_expired} recently retired codes tracked to prevent invalid player attempts ({active_rate}% active vs {round(100 - active_rate, 1)}% archived expired ratio).</li>
+        <li><strong>Average Code Density:</strong> {avg_per_game} live codes per tracked title across Roblox, HoYoverse, and cross-platform live-service games.</li>
+        <li><strong>24-Hour Fresh Drop Velocity:</strong> {new_drop_codes} new promo codes detected across {new_drop_games} titles in the latest 24-hour automated scan cycle (Source: DailyLootCodes 3-Hour Cloud Scanner, {year}).</li>
+      </ul>
+
+      <h2>Category Breakdown: Roblox vs. HoYoverse &amp; Gacha vs. Mobile RPG</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%;border-collapse:collapse;text-align:left;">
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Games</th>
+              <th>Active Codes</th>
+              <th>Archived Expired</th>
+              <th>Avg Active / Game</th>
+              <th>Active Ratio</th>
+            </tr>
+          </thead>
+          <tbody>
+{chr(10).join(cat_rows)}
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Top 10 Games by Active Promo Code Volume</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%;border-collapse:collapse;text-align:left;">
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Game Title</th>
+              <th>Platform</th>
+              <th>Active Codes</th>
+              <th>Expired Sample</th>
+              <th>Active Share</th>
+            </tr>
+          </thead>
+          <tbody>
+{chr(10).join(top_rows)}
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Methodology &amp; Verification Cadence</h2>
+      <p>DailyLootCodes executes automated checks every 3 hours (8 scans per day) against public community-maintained game wikis and official studio redemption feeds. Codes are normalized, deduplicated case-insensitively, and moved immediately out of active pools when marked expired. Journalists and researchers may cite this dataset freely as: <em>DailyLootCodes Live Gaming Rewards Index ({year})</em>.</p>
+      <p><a class="btn btn-primary" href="../">Explore All {total_games} Live Vaults</a> <a class="btn btn-secondary" href="../new-codes/">View Today's Fresh Drops</a></p>
+    </article>
+  </main>
+{render_footer(1)}"""
+    write_page(f"{slug}/index.html", head + "\n" + body)
+
+
 def build_readme(db: dict[str, Any]) -> None:
     """Keep public GitHub README.md updated with live game vault backlinks for search & referral traffic."""
     today_label = dt.datetime.now(dt.timezone.utc).strftime("%B %d, %Y")
@@ -1544,6 +1738,7 @@ def build_readme(db: dict[str, Any]) -> None:
         f"- **Roblox Codes Hub:** {SITE_URL}/roblox-codes/",
         f"- **Gacha & HoYoverse Hub:** {SITE_URL}/gacha-codes/",
         f"- **Mobile & Cross-Platform Hub:** {SITE_URL}/mobile-codes/",
+        f"- **2026 Gaming Codes Statistics (Dataset):** {SITE_URL}/gaming-codes-statistics-2026/",
         f"- **RSS / MRSS Feed:** {SITE_URL}/feed.xml",
         "",
         f"## Tracked Games ({today_label})",
@@ -1643,6 +1838,7 @@ def build_discovery_files(db: dict[str, Any]) -> None:
         (f"{SITE_URL}/roblox-codes/", "hourly", "0.9", f"{SITE_URL}/assets/og-banner.png", "Working Roblox Promo Codes"),
         (f"{SITE_URL}/gacha-codes/", "hourly", "0.9", f"{SITE_URL}/assets/og-banner.png", "HoYoverse and Gacha Redeem Codes"),
         (f"{SITE_URL}/mobile-codes/", "hourly", "0.85", f"{SITE_URL}/assets/og-banner.png", "Mobile RPG Redeem Codes"),
+        (f"{SITE_URL}/gaming-codes-statistics-2026/", "daily", "0.85", f"{SITE_URL}/assets/og-banner.png", "2026 Gaming Promo Codes Statistics"),
         (f"{SITE_URL}/about/", "monthly", "0.4", "", ""),
         (f"{SITE_URL}/privacy-policy/", "monthly", "0.3", "", ""),
         (f"{SITE_URL}/terms/", "monthly", "0.3", "", ""),
@@ -1948,6 +2144,7 @@ def main() -> None:
     build_homepage(db)
     build_game_pages(db)
     build_hub_pages(db)
+    build_statistics_page(db)
     build_static_pages()
     build_share_pack(db)
     build_discovery_files(db)

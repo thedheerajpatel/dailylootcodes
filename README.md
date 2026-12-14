@@ -7,6 +7,7 @@ Live 24×7 automated tracker indexing **267 verified active promo codes** across
 - **Roblox Codes Hub:** https://dailylootcodes.com/roblox-codes/
 - **Gacha & HoYoverse Hub:** https://dailylootcodes.com/gacha-codes/
 - **Mobile & Cross-Platform Hub:** https://dailylootcodes.com/mobile-codes/
+- **2026 Gaming Codes Statistics (Dataset):** https://dailylootcodes.com/gaming-codes-statistics-2026/
 - **RSS / MRSS Feed:** https://dailylootcodes.com/feed.xml
 
 ## Tracked Games (December 14, 2026)
