@@ -240,7 +240,7 @@ def maybe_post_devto(db: dict[str, Any], state: dict[str, Any], api_key: str) ->
 
 
 def maybe_post_hashnode(db: dict[str, Any], state: dict[str, Any], token: str, pub_id: str) -> None:
-    """Publish a Hashnode digest at most once every 72 hours."""
+    """Publish a Hashnode digest at most once every 72 hours via gql-beta.hashnode.com."""
     now_ts = int(dt.datetime.now(dt.timezone.utc).timestamp())
     if now_ts - int(state.get("last_hashnode_ts", 0)) < 72 * 3600:
         return
@@ -248,7 +248,7 @@ def maybe_post_hashnode(db: dict[str, Any], state: dict[str, Any], token: str, p
     query = """
     mutation PublishPost($input: PublishPostInput!) {
       publishPost(input: $input) {
-        post { id url }
+        post { id slug url }
       }
     }
     """
@@ -257,27 +257,51 @@ def maybe_post_hashnode(db: dict[str, Any], state: dict[str, Any], token: str, p
             "title": title,
             "publicationId": pub_id,
             "contentMarkdown": body,
-            "tags": [{"slug": "automation", "name": "Automation"}, {"slug": "python", "name": "Python"}],
+            "originalArticleURL": f"{SITE_URL}/",
+            "tags": [
+                {"slug": "automation", "name": "Automation"},
+                {"slug": "python", "name": "Python"},
+                {"slug": "gaming", "name": "Gaming"},
+            ],
         }
     }
-    resp = requests.post(
-        "https://gql.hashnode.com/",
-        headers={"Authorization": token, "Content-Type": "application/json"},
-        json={"query": query, "variables": variables},
-        allow_redirects=False,
-        timeout=15,
-    )
-    if resp.status_code == 200:
-        try:
-            payload = resp.json()
-        except ValueError:
-            print("[Hashnode] Non-JSON response; skipping.")
-            return
-        if not payload.get("errors"):
+    auth_header = token if token.lower().startswith("bearer ") else f"Bearer {token}"
+    try:
+        resp = requests.post(
+            "https://gql-beta.hashnode.com",
+            headers={
+                "Authorization": auth_header,
+                "Content-Type": "application/json",
+                "x-hashnode-client": "dailylootcodes-autopilot",
+            },
+            json={"query": query, "variables": variables},
+            timeout=15,
+        )
+    except requests.RequestException as exc:
+        print(f"[Hashnode] Request error: {exc}")
+        return
+
+    try:
+        payload = resp.json()
+    except ValueError:
+        print(f"[Hashnode] Non-JSON response ({resp.status_code}): {resp.text[:200]}")
+        return
+
+    errors = payload.get("errors") or []
+    if resp.status_code == 200 and not errors:
+        post = (payload.get("data") or {}).get("publishPost", {}).get("post") or {}
+        if post.get("url"):
             state["last_hashnode_ts"] = now_ts
-            print("[Hashnode] Published:", payload.get("data", {}).get("publishPost", {}).get("post", {}).get("url"))
+            print(f"[Hashnode] Published -> {post['url']}")
             return
-    print(f"[Hashnode] Skipped/Requires Pro: {resp.status_code}")
+
+    if errors:
+        err = errors[0]
+        code = (err.get("extensions") or {}).get("code", resp.status_code)
+        msg = err.get("message", "Unknown GraphQL error")
+        print(f"[Hashnode] Error ({code}): {msg}")
+    else:
+        print(f"[Hashnode] Failed ({resp.status_code}): {resp.text[:200]}")
 
 
 def main() -> None:
