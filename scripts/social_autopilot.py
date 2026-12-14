@@ -32,7 +32,7 @@ def load_state() -> dict[str, Any]:
             return json.loads(STATE_FILE.read_text(encoding="utf-8"))
         except Exception:
             pass
-    return {"posted_hashes": {}, "last_devto_ts": 0, "last_hashnode_ts": 0}
+    return {"posted_hashes": {}, "telegraph_hashes": {}, "mastodon_hashes": {}, "last_devto_ts": 0, "last_hashnode_ts": 0, "last_telegraph_ts": 0}
 
 
 def save_state(state: dict[str, Any]) -> None:
@@ -180,6 +180,200 @@ def post_discord(slug: str, gdata: dict[str, Any], webhook_url: str) -> bool:
     return False
 
 
+def get_telegraph_token(env_token: str) -> str:
+    """Return configured Telegraph token or auto-provision a free author token for this run."""
+    if env_token:
+        return env_token
+    try:
+        resp = requests.post(
+            "https://api.telegra.ph/createAccount",
+            json={
+                "short_name": "DailyLootCodes",
+                "author_name": "DailyLootCodes.com",
+                "author_url": f"{SITE_URL}/",
+            },
+            timeout=15,
+        )
+        data = resp.json() if resp.status_code == 200 else {}
+        if data.get("ok"):
+            return str((data.get("result") or {}).get("access_token", ""))
+        print(f"[Telegraph] Account init failed: {resp.status_code} {resp.text[:160]}")
+    except requests.RequestException as exc:
+        print(f"[Telegraph] Account init error: {exc}")
+    return ""
+
+
+def _telegraph_publish_page(token: str, title: str, content: list[dict[str, Any]]) -> str:
+    """Publish a Telegraph page and return its public URL (or empty string on failure)."""
+    try:
+        resp = requests.post(
+            "https://api.telegra.ph/createPage",
+            json={
+                "access_token": token,
+                "title": title[:256],
+                "author_name": "DailyLootCodes.com",
+                "author_url": f"{SITE_URL}/",
+                "content": content,
+                "return_content": False,
+            },
+            timeout=15,
+        )
+        data = resp.json() if resp.status_code == 200 else {}
+        if data.get("ok"):
+            return str((data.get("result") or {}).get("url", ""))
+        print(f"[Telegraph] Publish failed: {resp.status_code} {resp.text[:180]}")
+    except (requests.RequestException, ValueError) as exc:
+        print(f"[Telegraph] Publish error: {exc}")
+    return ""
+
+
+def post_telegraph(slug: str, gdata: dict[str, Any], token: str) -> str:
+    """Publish an instant-indexed Telegraph page for a single game's active codes."""
+    name = gdata["name"]
+    active = gdata.get("active", [])
+    month_year = dt.datetime.now(dt.timezone.utc).strftime("%B %Y")
+    game_url = f"{SITE_URL}/games/{slug}/"
+    nodes: list[dict[str, Any]] = [
+        {"tag": "figure", "children": [{"tag": "img", "attrs": {"src": f"{SITE_URL}/pins/{slug}.png"}}]},
+        {
+            "tag": "p",
+            "children": [
+                f"Verified active promo & redeem codes for {name} ({gdata.get('platform', 'Gaming')}) — updated automatically every 3 hours. ",
+                {"tag": "a", "attrs": {"href": game_url}, "children": [f"Copy all {len(active)} active codes on DailyLootCodes.com"]},
+                ".",
+            ],
+        },
+        {"tag": "h3", "children": [f"Active {name} Codes ({month_year})"]},
+        {
+            "tag": "ul",
+            "children": [
+                {
+                    "tag": "li",
+                    "children": [
+                        {"tag": "code", "children": [str(item.get("code", ""))]},
+                        f" — {item.get('reward', 'In-game reward')}",
+                    ],
+                }
+                for item in active[:15]
+                if item.get("code")
+            ],
+        },
+        {
+            "tag": "p",
+            "children": [
+                "See full redemption steps, expired list, and one-tap copy at ",
+                {"tag": "a", "attrs": {"href": game_url}, "children": [game_url]},
+                ".",
+            ],
+        },
+    ]
+    url = _telegraph_publish_page(token, f"{name} Codes ({month_year}) — {len(active)} Active", nodes)
+    if url:
+        print(f"[Telegraph] Published {slug} -> {url}")
+    return url
+
+
+def maybe_post_telegraph_digest(db: dict[str, Any], state: dict[str, Any], token: str) -> None:
+    """Publish a full tracked-games directory digest on Telegraph at most once every 24 hours."""
+    now_ts = int(dt.datetime.now(dt.timezone.utc).timestamp())
+    if now_ts - int(state.get("last_telegraph_ts", 0)) < 24 * 3600:
+        return
+    games = db.get("games", {})
+    total_active = sum(len(g.get("active", [])) for g in games.values())
+    date_str = dt.datetime.now(dt.timezone.utc).strftime("%b %d, %Y")
+    game_items = [
+        {
+            "tag": "li",
+            "children": [
+                {"tag": "a", "attrs": {"href": f"{SITE_URL}/games/{slug}/"}, "children": [g["name"]]},
+                f" ({g.get('platform', 'Game')}) — {len(g.get('active', []))} active codes",
+            ],
+        }
+        for slug, g in games.items()
+    ]
+    nodes: list[dict[str, Any]] = [
+        {"tag": "figure", "children": [{"tag": "img", "attrs": {"src": f"{SITE_URL}/assets/og-banner.png"}}]},
+        {
+            "tag": "p",
+            "children": [
+                f"Live verified vault indexing {total_active} active redeem codes across {len(games)} games as of {date_str}. Browse the full portal at ",
+                {"tag": "a", "attrs": {"href": f"{SITE_URL}/"}, "children": ["DailyLootCodes.com"]},
+                ".",
+            ],
+        },
+        {"tag": "h3", "children": [f"All {len(games)} Tracked Games"]},
+        {"tag": "ul", "children": game_items},
+        {
+            "tag": "p",
+            "children": [
+                "Feeds: ",
+                {"tag": "a", "attrs": {"href": f"{SITE_URL}/feed.xml"}, "children": ["RSS"]},
+                " | ",
+                {"tag": "a", "attrs": {"href": f"{SITE_URL}/sitemap.xml"}, "children": ["Sitemap"]},
+            ],
+        },
+    ]
+    url = _telegraph_publish_page(token, f"DailyLootCodes Verified Vault — {total_active} Active Codes ({date_str})", nodes)
+    if url:
+        state["last_telegraph_ts"] = now_ts
+        state["telegraph_digest_url"] = url
+        print(f"[Telegraph] Digest published -> {url}")
+
+
+def post_mastodon(slug: str, gdata: dict[str, Any], instance: str, token: str) -> bool:
+    """Publish a status update (with optional pin banner) to Mastodon REST API."""
+    base = instance.strip().rstrip("/") or "https://mastodon.social"
+    if not base.startswith(("http://", "https://")):
+        base = f"https://{base}"
+    headers = {"Authorization": f"Bearer {token}"}
+    name = gdata["name"]
+    count = len(gdata.get("active", []))
+    month_year = dt.datetime.now(dt.timezone.utc).strftime("%B %Y")
+
+    media_ids: list[str] = []
+    pin_path = PINS_DIR / f"{slug}.png"
+    if pin_path.exists():
+        try:
+            up = requests.post(
+                f"{base}/api/v2/media",
+                headers=headers,
+                files={"file": (f"{slug}.png", pin_path.read_bytes(), "image/png")},
+                data={"description": f"{name} active redeem codes for {month_year}"},
+                timeout=20,
+            )
+            if up.status_code in (200, 202):
+                mid = str((up.json() or {}).get("id", ""))
+                if mid:
+                    media_ids.append(mid)
+        except (requests.RequestException, ValueError):
+            pass
+
+    tag_slug = "".join(ch for ch in name if ch.isalnum())
+    cat_tag = "RobloxCodes" if gdata.get("category") == "roblox" else "GachaCodes"
+    status_text = (
+        f"{name} Codes ({month_year}): {count} active promo codes verified today!\n\n"
+        f"Claim & copy all codes:\n{SITE_URL}/games/{slug}/\n\n"
+        f"#{tag_slug} #{cat_tag} #GamingCodes #DailyLootCodes"
+    )[:500]
+    payload: dict[str, Any] = {"status": status_text, "visibility": "public"}
+    if media_ids:
+        payload["media_ids"] = media_ids
+
+    try:
+        res = requests.post(f"{base}/api/v1/statuses", headers=headers, json=payload, timeout=15)
+        if res.status_code == 422 and media_ids:
+            # Retry without media if server is still processing attachment
+            payload.pop("media_ids", None)
+            res = requests.post(f"{base}/api/v1/statuses", headers=headers, json=payload, timeout=15)
+        if res.status_code in (200, 201):
+            print(f"[Mastodon] Posted {slug} -> {res.json().get('url', 'ok')}")
+            return True
+        print(f"[Mastodon] Failed {slug}: {res.status_code} {res.text[:160]}")
+    except (requests.RequestException, ValueError) as exc:
+        print(f"[Mastodon] Error {slug}: {exc}")
+    return False
+
+
 def build_tech_digest_markdown(db: dict[str, Any]) -> tuple[str, str]:
     """Build a policy-compliant developer/open-data digest article linking back to DailyLootCodes."""
     now = dt.datetime.now(dt.timezone.utc)
@@ -313,6 +507,8 @@ def main() -> None:
     db = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     state = load_state()
     posted = state.setdefault("posted_hashes", {})
+    telegraph_hashes = state.setdefault("telegraph_hashes", {})
+    mastodon_hashes = state.setdefault("mastodon_hashes", {})
 
     pin_token = os.environ.get("PINTEREST_ACCESS_TOKEN", "").strip()
     pin_board = os.environ.get("PINTEREST_BOARD_ID", "").strip()
@@ -322,30 +518,46 @@ def main() -> None:
     devto_key = os.environ.get("DEVTO_API_KEY", "").strip()
     hashnode_token = os.environ.get("HASHNODE_TOKEN", "").strip()
     hashnode_pub = os.environ.get("HASHNODE_PUB_ID", "").strip()
+    telegraph_env_token = os.environ.get("TELEGRAPH_ACCESS_TOKEN", "").strip()
+    mastodon_instance = os.environ.get("MASTODON_INSTANCE", "").strip() or "https://mastodon.social"
+    mastodon_token = os.environ.get("MASTODON_ACCESS_TOKEN", "").strip()
+
+    telegraph_token = get_telegraph_token(telegraph_env_token)
 
     # Post up to 3 updated games per run to propagate fresh drops without spamming
     sent_per_run = 0
+    telegraph_sent = 0
+    mastodon_sent = 0
     for slug, gdata in db.get("games", {}).items():
         if not gdata.get("active"):
             continue
         sig = game_signature(gdata)
-        if posted.get(slug) == sig:
-            continue
-        if sent_per_run >= 3:
-            break
 
-        any_sent = False
-        if pin_token and pin_board:
-            any_sent = post_pinterest(slug, gdata, pin_token, pin_board) or any_sent
-        if bsky_handle and bsky_pass:
-            any_sent = post_bluesky(slug, gdata, bsky_handle, bsky_pass) or any_sent
-        if discord_url:
-            any_sent = post_discord(slug, gdata, discord_url) or any_sent
+        if posted.get(slug) != sig and sent_per_run < 3:
+            any_sent = False
+            if pin_token and pin_board:
+                any_sent = post_pinterest(slug, gdata, pin_token, pin_board) or any_sent
+            if bsky_handle and bsky_pass:
+                any_sent = post_bluesky(slug, gdata, bsky_handle, bsky_pass) or any_sent
+            if discord_url:
+                any_sent = post_discord(slug, gdata, discord_url) or any_sent
+            if any_sent:
+                posted[slug] = sig
+                sent_per_run += 1
 
-        if any_sent:
-            posted[slug] = sig
-            sent_per_run += 1
+        if telegraph_token and telegraph_hashes.get(slug) != sig and telegraph_sent < 2:
+            t_url = post_telegraph(slug, gdata, telegraph_token)
+            if t_url:
+                telegraph_hashes[slug] = sig
+                telegraph_sent += 1
 
+        if mastodon_token and mastodon_hashes.get(slug) != sig and mastodon_sent < 2:
+            if post_mastodon(slug, gdata, mastodon_instance, mastodon_token):
+                mastodon_hashes[slug] = sig
+                mastodon_sent += 1
+
+    if telegraph_token:
+        maybe_post_telegraph_digest(db, state, telegraph_token)
     if devto_key:
         maybe_post_devto(db, state, devto_key)
     if hashnode_token and hashnode_pub:
