@@ -111,11 +111,11 @@ Claim all 3 codes step-by-step here 👉 https://dailylootcodes.com/games/99-nig
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
-## Genshin Impact (16 Active) — https://dailylootcodes.com/games/genshin-impact/
+## Genshin Impact (13 Active) — https://dailylootcodes.com/games/genshin-impact/
 **Target:** r/gachagaming | #GenshinImpact | FB Gaming Groups
 ### X Post
 ```text
-🚨 Genshin Impact NEW Codes (December 2026)! 16 active rewards verified today (incl. PJ2KEBRAYSRM -> Primogem ×60, Adventurer's Experience ×5).
+🚨 Genshin Impact NEW Codes (December 2026)! 13 active rewards verified today (incl. PJ2KEBRAYSRM -> Primogem ×60, Adventurer's Experience ×5).
 
 Full verified list + 1-tap copy 👇
 https://dailylootcodes.com/games/genshin-impact/
@@ -123,9 +123,9 @@ https://dailylootcodes.com/games/genshin-impact/
 #GenshinImpact #GamingCodes
 ```
 ### Reddit Post
-**Title:** [December 2026] All 16 Working Genshin Impact Codes (Verified Today)
+**Title:** [December 2026] All 13 Working Genshin Impact Codes (Verified Today)
 ```markdown
-Compiled and verified all **16 currently active Genshin Impact promo codes** today:
+Compiled and verified all **13 currently active Genshin Impact promo codes** today:
 
 • PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
 • QYJWQVRI39BE — Primogem ×60, Adventurer's Experience ×5
@@ -136,7 +136,7 @@ Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.co
 ```
 ### Facebook Group / WhatsApp / Discord
 ```text
-🎁 GENSHIN IMPACT ACTIVE CODES (December 2026) — 16 WORKING TODAY!
+🎁 GENSHIN IMPACT ACTIVE CODES (December 2026) — 13 WORKING TODAY!
 
 Top verified drops right now:
 • PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
@@ -144,7 +144,7 @@ Top verified drops right now:
 • QYJW21ZVV5Z8 — Primogem ×60, Adventurer's Experience ×5
 • QYJW92K1DS3X — Primogem ×60, Adventurer's Experience ×5
 
-Claim all 16 codes step-by-step here 👉 https://dailylootcodes.com/games/genshin-impact/
+Claim all 13 codes step-by-step here 👉 https://dailylootcodes.com/games/genshin-impact/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
