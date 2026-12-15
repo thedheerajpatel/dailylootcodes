@@ -12,9 +12,15 @@
   <meta property="og:description" content="Report an expired code or suggest a new game for DailyLootCodes.com.">
   <meta property="og:url" content="https://dailylootcodes.com/contact/">
   <meta property="og:image" content="https://dailylootcodes.com/assets/og-banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact Us | DailyLootCodes">
+  <meta name="twitter:description" content="Report an expired code or suggest a new game for DailyLootCodes.com.">
   <meta name="twitter:image" content="https://dailylootcodes.com/assets/og-banner.png">
-  <meta name="theme-color" content="#070b14">
+  <meta name="theme-color" content="#05080f">
+  <meta name="application-name" content="DailyLootCodes">
+  <meta property="og:locale" content="en_IN">
   <meta name="p:domain_verify" content="47d2bb283711bd7f6a272dc633d0b97b"/>
   <meta name="google-site-verification" content="0CV_5LtSJPDU0dSRumw18aWrjXJ78gZP7YUnkCwT1Kk" />
   <meta name="msvalidate.01" content="9AE475ED3F299791ED55CA043743EA41" />
@@ -22,8 +28,10 @@
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link rel="manifest" href="../manifest.json">
+  <link rel="preload" href="../assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/space-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="alternate" type="application/rss+xml" title="DailyLootCodes RSS Feed" href="https://dailylootcodes.com/feed.xml">
-  <link rel="stylesheet" href="../assets/style.css?v=202612151916">
+  <link rel="stylesheet" href="../assets/style.css?v=202612151936">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -35,8 +43,8 @@
       </a>
       <nav class="main-nav" aria-label="Primary navigation">
         <ul>
-          <li><a href="../">All Games</a></li>
-          <li><a href="../new-codes/">New Today</a></li>
+          <li><a href="../" aria-label="All Games">All<span class="nav-more"> Games</span></a></li>
+          <li><a href="../new-codes/" aria-label="New Today">New<span class="nav-more"> Today</span></a></li>
           <li><a href="../roblox-codes/">Roblox</a></li>
           <li><a href="../gacha-codes/">Gacha</a></li>
           <li><a href="../about/">About</a></li>
@@ -47,28 +55,50 @@
   <main id="main-content" class="container">
     <article class="info-panel">
       <h1>Contact DailyLootCodes</h1>
-      <p>Found an expired code, a missing newly released code, or want us to add a new game? Reach out to our editorial automation team:</p>
+      <p>Found an expired code, a missing newly released code, or want us to add a new game? Email us:</p>
       <ul>
-        <li><strong>Email:</strong> <code>support@dailylootcodes.com</code></li>
+        <li><strong>Email:</strong> <a href="mailto:support@dailylootcodes.com">support@dailylootcodes.com</a></li>
         <li><strong>Update Cadence:</strong> Automated checks run every 3 hours UTC.</li>
       </ul>
+      <h2>To Get a Faster Fix</h2>
+      <p>Include the game name, the exact code, the page URL, and a screenshot if possible. We do not offer account support: codes are redeemed on the game's own portal, and we never ask for your login.</p>
     </article>
   </main>
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; 2026 DailyLootCodes.com — Independent Game Reward &amp; Redeem Code Tracker. Not affiliated with game publishers.</p>
-      <ul class="footer-links">
-        <li><a href="../new-codes/">New Codes</a></li>
-        <li><a href="../roblox-codes/">Roblox Codes</a></li>
-        <li><a href="../gacha-codes/">Gacha Codes</a></li>
-        <li><a href="../mobile-codes/">Mobile Codes</a></li>
-        <li><a href="../gaming-codes-statistics-2026/">2026 Statistics</a></li>
-        <li><a href="../about/">About</a></li>
-        <li><a href="../privacy-policy/">Privacy Policy</a></li>
-        <li><a href="../terms/">Terms</a></li>
-        <li><a href="../contact/">Contact</a></li>
-        <li><a href="../sitemap.xml">Sitemap</a></li>
-      </ul>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html">
+          <img src="../assets/favicon.svg" alt="" width="26" height="26" loading="lazy">
+          <span>Daily<span class="brand-accent">LootCodes</span></span>
+        </a>
+        <p>Independent tracker of official game redeem codes. Every code is checked against developer sources every 3 hours.</p>
+        <p class="footer-note">Not affiliated with any game publisher. Codes and rewards belong to their respective developers.</p>
+      </div>
+      <nav class="footer-col" aria-label="Explore">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../new-codes/">New Codes</a></li>
+          <li><a href="../roblox-codes/">Roblox Codes</a></li>
+          <li><a href="../gacha-codes/">Gacha Codes</a></li>
+          <li><a href="../mobile-codes/">Mobile Codes</a></li>
+          <li><a href="../gaming-codes-statistics-2026/">2026 Statistics</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Trust and legal">
+        <h2>Trust &amp; Legal</h2>
+        <ul>
+          <li><a href="../about/">About</a></li>
+          <li><a href="../contact/">Contact</a></li>
+          <li><a href="../privacy-policy/">Privacy Policy</a></li>
+          <li><a href="../terms/">Terms</a></li>
+          <li><a href="../sitemap.xml">Sitemap</a></li>
+          <li><a href="https://dailylootcodes.com/feed.xml">RSS Feed</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 DailyLootCodes.com</p>
+      <p>Built for gamers &middot; Updated every 3 hours</p>
     </div>
   </footer>
   <div id="dlc-toast" class="dlc-toast" role="status" aria-live="polite"></div>
@@ -97,7 +127,7 @@
       </div>
     </div>
   </dialog>
-  <script src="../assets/ads-config.js?v=202612151916" defer></script>
-  <script src="../assets/app.js?v=202612151916" defer></script>
+  <script src="../assets/ads-config.js?v=202612151936" defer></script>
+  <script src="../assets/app.js?v=202612151936" defer></script>
 </body>
 </html>

@@ -12,9 +12,15 @@
   <meta property="og:description" content="Learn how DailyLootCodes tracks and verifies official game redeem codes.">
   <meta property="og:url" content="https://dailylootcodes.com/about/">
   <meta property="og:image" content="https://dailylootcodes.com/assets/og-banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About DailyLootCodes">
+  <meta name="twitter:description" content="Learn how DailyLootCodes tracks and verifies official game redeem codes.">
   <meta name="twitter:image" content="https://dailylootcodes.com/assets/og-banner.png">
-  <meta name="theme-color" content="#070b14">
+  <meta name="theme-color" content="#05080f">
+  <meta name="application-name" content="DailyLootCodes">
+  <meta property="og:locale" content="en_IN">
   <meta name="p:domain_verify" content="47d2bb283711bd7f6a272dc633d0b97b"/>
   <meta name="google-site-verification" content="0CV_5LtSJPDU0dSRumw18aWrjXJ78gZP7YUnkCwT1Kk" />
   <meta name="msvalidate.01" content="9AE475ED3F299791ED55CA043743EA41" />
@@ -22,8 +28,10 @@
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link rel="manifest" href="../manifest.json">
+  <link rel="preload" href="../assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/space-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="alternate" type="application/rss+xml" title="DailyLootCodes RSS Feed" href="https://dailylootcodes.com/feed.xml">
-  <link rel="stylesheet" href="../assets/style.css?v=202612151916">
+  <link rel="stylesheet" href="../assets/style.css?v=202612151936">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -35,8 +43,8 @@
       </a>
       <nav class="main-nav" aria-label="Primary navigation">
         <ul>
-          <li><a href="../">All Games</a></li>
-          <li><a href="../new-codes/">New Today</a></li>
+          <li><a href="../" aria-label="All Games">All<span class="nav-more"> Games</span></a></li>
+          <li><a href="../new-codes/" aria-label="New Today">New<span class="nav-more"> Today</span></a></li>
           <li><a href="../roblox-codes/">Roblox</a></li>
           <li><a href="../gacha-codes/">Gacha</a></li>
           <li><a href="../about/">About</a></li>
@@ -47,27 +55,58 @@
   <main id="main-content" class="container">
     <article class="info-panel">
       <h1>About DailyLootCodes</h1>
-      <p><strong>DailyLootCodes.com</strong> is an automated gaming rewards tracker built to help players find active, developer-released redeem codes without wasting time on expired lists or fake generators.</p>
+      <p><strong>DailyLootCodes.com</strong> is an independent tracker of official game redeem codes. We collect promo codes that game developers publish, keep them in one place, and mark them expired when they stop working, so players do not have to open ten different sites for one code.</p>
+      <p class="byline">Maintained by <strong>Dheeraj Patel</strong>, founder of DailyLootCodes.</p>
+      <h2>What We Publish</h2>
+      <ul>
+        <li><strong>Active codes</strong> for Roblox, HoYoverse, gacha and mobile RPG titles, with the reward each code gives.</li>
+        <li><strong>An expired archive</strong> on every game page, so old lists do not pretend to be live.</li>
+        <li><strong>Direct links</strong> to the game's own redeem portal, never to a third-party generator.</li>
+      </ul>
       <h2>How Our Verification Works</h2>
-      <p>Our automated cloud updater checks official community wikis and public developer code feeds every 3 hours, removes expired promos, and highlights newly dropped codes.</p>
+      <p>Our automated cloud updater checks official community wikis and public developer code feeds every 3 hours (8 scans a day). Codes are normalized, de-duplicated case-insensitively, and removed from the active list as soon as a source marks them expired. Each game page shows when it was last verified.</p>
       <p>We are an independent informational resource and are not affiliated with Roblox Corporation, HoYoverse, Kuro Games, or Devsisters.</p>
+      <h2>What We Never Publish</h2>
+      <p>No code generators, no hacks, no modified APKs, and no pages that ask for your game login. If a code does not work, it is usually expired, region-locked, or already redeemed on your account.</p>
+      <h2>Corrections</h2>
+      <p>Spotted a wrong or expired code, or a game we should track? Email <a href="mailto:support@dailylootcodes.com">support@dailylootcodes.com</a> with the game name, the code and the page URL. We review reports and update the list on the next scan.</p>
     </article>
   </main>
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; 2026 DailyLootCodes.com — Independent Game Reward &amp; Redeem Code Tracker. Not affiliated with game publishers.</p>
-      <ul class="footer-links">
-        <li><a href="../new-codes/">New Codes</a></li>
-        <li><a href="../roblox-codes/">Roblox Codes</a></li>
-        <li><a href="../gacha-codes/">Gacha Codes</a></li>
-        <li><a href="../mobile-codes/">Mobile Codes</a></li>
-        <li><a href="../gaming-codes-statistics-2026/">2026 Statistics</a></li>
-        <li><a href="../about/">About</a></li>
-        <li><a href="../privacy-policy/">Privacy Policy</a></li>
-        <li><a href="../terms/">Terms</a></li>
-        <li><a href="../contact/">Contact</a></li>
-        <li><a href="../sitemap.xml">Sitemap</a></li>
-      </ul>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html">
+          <img src="../assets/favicon.svg" alt="" width="26" height="26" loading="lazy">
+          <span>Daily<span class="brand-accent">LootCodes</span></span>
+        </a>
+        <p>Independent tracker of official game redeem codes. Every code is checked against developer sources every 3 hours.</p>
+        <p class="footer-note">Not affiliated with any game publisher. Codes and rewards belong to their respective developers.</p>
+      </div>
+      <nav class="footer-col" aria-label="Explore">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../new-codes/">New Codes</a></li>
+          <li><a href="../roblox-codes/">Roblox Codes</a></li>
+          <li><a href="../gacha-codes/">Gacha Codes</a></li>
+          <li><a href="../mobile-codes/">Mobile Codes</a></li>
+          <li><a href="../gaming-codes-statistics-2026/">2026 Statistics</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Trust and legal">
+        <h2>Trust &amp; Legal</h2>
+        <ul>
+          <li><a href="../about/">About</a></li>
+          <li><a href="../contact/">Contact</a></li>
+          <li><a href="../privacy-policy/">Privacy Policy</a></li>
+          <li><a href="../terms/">Terms</a></li>
+          <li><a href="../sitemap.xml">Sitemap</a></li>
+          <li><a href="https://dailylootcodes.com/feed.xml">RSS Feed</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 DailyLootCodes.com</p>
+      <p>Built for gamers &middot; Updated every 3 hours</p>
     </div>
   </footer>
   <div id="dlc-toast" class="dlc-toast" role="status" aria-live="polite"></div>
@@ -96,7 +135,7 @@
       </div>
     </div>
   </dialog>
-  <script src="../assets/ads-config.js?v=202612151916" defer></script>
-  <script src="../assets/app.js?v=202612151916" defer></script>
+  <script src="../assets/ads-config.js?v=202612151936" defer></script>
+  <script src="../assets/app.js?v=202612151936" defer></script>
 </body>
 </html>
