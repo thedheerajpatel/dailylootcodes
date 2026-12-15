@@ -999,6 +999,13 @@ def render_header(depth: int = 0) -> str:
   </header>"""
 
 
+def tile_hue(game: dict[str, Any]) -> int:
+    """Deterministic per-game hue, kept inside its category's colour family."""
+    base = {"roblox": 162, "gacha": 205, "mobile": 32}.get(str(game.get("category")), 168)
+    seed = sum((i + 1) * ord(c) for i, c in enumerate(str(game.get("slug", ""))))
+    return (base + seed % 25 - 12) % 360
+
+
 def render_claim_dialog() -> str:
     """Render shared native <dialog> for 2-step code reveal & copy."""
     return """  <dialog id="claim-dialog" class="claim-dialog" closedby="any" aria-labelledby="claim-dialog-title">
@@ -1090,6 +1097,7 @@ def build_homepage(db: dict[str, Any]) -> None:
     """Build index.html with live search, accessible category tabs, and recent drops."""
     today_label = dt.datetime.now(dt.timezone.utc).strftime("%B %d, %Y")
     month_year = dt.datetime.now(dt.timezone.utc).strftime("%B %Y")
+    month_short = dt.datetime.now(dt.timezone.utc).strftime("%b %Y")
     total_active = sum(len(db["games"].get(g["slug"], {}).get("active", [])) for g in GAMES)
 
     cards_html = []
@@ -1110,7 +1118,7 @@ def build_homepage(db: dict[str, Any]) -> None:
         cards_html.append(
             f"""        <article class="game-card" data-game-card data-slug="{game['slug']}" data-category="{game['category']}" data-search="{html.escape(search_terms)}">
           <div class="game-card-top">
-            <div class="game-icon" data-cat="{game['category']}" aria-hidden="true">{html.escape(game['short'])}</div>
+            <div class="game-icon" data-cat="{game['category']}" style="--tile-h: {tile_hue(game)}" aria-hidden="true">{html.escape(game['short'])}</div>
             <div class="card-meta-actions">
               <span class="{badge_cls}">{html.escape(badge_txt)}</span>
               <button type="button" class="fav-btn" data-fav-btn="{game['slug']}" aria-pressed="false" aria-label="Pin {html.escape(game['name'])} to My Games">☆</button>
@@ -1148,10 +1156,20 @@ def build_homepage(db: dict[str, Any]) -> None:
             "name": SITE_NAME,
             "url": f"{SITE_URL}/",
             "description": f"Daily verified gaming redeem codes and promo rewards updated automatically for {month_year}.",
+            "inLanguage": "en",
+            "publisher": {
+                "@type": "Organization",
+                "name": SITE_NAME,
+                "url": f"{SITE_URL}/",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": f"{SITE_URL}/apple-touch-icon.png",
+                },
+            },
         }
     ]
     head = render_head(
-        title=f"DailyLootCodes — Working Game Redeem Codes Today ({month_year})",
+        title=f"Working Game Redeem Codes ({month_short}) | {SITE_NAME}",
         description=f"Claim {total_active}+ active, verified redeem codes for Blox Fruits, Genshin Impact, Dress To Impress, Fisch, Honkai Star Rail, Wuthering Waves & more.",
         canonical=f"{SITE_URL}/",
         depth=0,
@@ -1272,6 +1290,7 @@ def build_homepage(db: dict[str, Any]) -> None:
 def build_game_pages(db: dict[str, Any]) -> None:
     """Build dedicated SEO pages for every game under games/<slug>/index.html."""
     month_year = dt.datetime.now(dt.timezone.utc).strftime("%B %Y")
+    month_short = dt.datetime.now(dt.timezone.utc).strftime("%b %Y")
     today_label = dt.datetime.now(dt.timezone.utc).strftime("%B %d, %Y")
 
     for game in GAMES:
@@ -1314,7 +1333,7 @@ def build_game_pages(db: dict[str, Any]) -> None:
         related_html = "".join(
             f"""        <article class="game-card">
           <div class="game-card-top">
-            <div class="game-icon" data-cat="{r['category']}" aria-hidden="true">{html.escape(r['short'])}</div>
+            <div class="game-icon" data-cat="{r['category']}" style="--tile-h: {tile_hue(r)}" aria-hidden="true">{html.escape(r['short'])}</div>
             <span class="pill live">{len(db['games'].get(r['slug'], {}).get('active', []))} Active</span>
           </div>
           <h3><a href="../../games/{r['slug']}/">{html.escape(r['name'])} Codes</a></h3>
@@ -1374,7 +1393,7 @@ def build_game_pages(db: dict[str, Any]) -> None:
         tg_href = f"https://t.me/share/url?url={share_url_enc}&text={tg_text}"
 
         head = render_head(
-            title=f"{game['name']} Codes ({month_year}) — {len(active)} Active Today | {SITE_NAME}",
+            title=f"{game['name']} Codes ({month_short}) - {len(active)} Active | {SITE_NAME}",
             description=f"All active {game['name']} redeem codes for {month_year}. Verified {vdate} — claim free rewards, coins, gems & boosts step by step.",
             canonical=canonical,
             depth=2,
@@ -1396,7 +1415,13 @@ def build_game_pages(db: dict[str, Any]) -> None:
         <div class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Verified {html.escape(vdate)} • {html.escape(game['platform'])}</div>
         <span class="countdown-pill" data-next-scan>Next Update: ~3h</span>
       </div>
-      <h1>{html.escape(game['name'])} Codes ({html.escape(month_year)})</h1>
+      <div class="game-head">
+        <div class="game-icon game-icon-lg" data-cat="{game['category']}" style="--tile-h: {tile_hue(game)}" aria-hidden="true">{html.escape(game['short'])}</div>
+        <div class="game-head-copy">
+          <h1>{html.escape(game['name'])} Codes ({html.escape(month_year)})</h1>
+          <p class="game-sub">{html.escape(game['platform'])} &middot; {len(active)} active codes &middot; Last verified {html.escape(vdate)}</p>
+        </div>
+      </div>
       <p>Claim all active <strong>{html.escape(game['name'])}</strong> promo codes below. Click <strong>Reveal &amp; Claim</strong> to verify status, copy the exact code, and track your claimed progress automatically.</p>
       <div class="hero-stats">
         <span><strong>{len(active)}</strong> Active Codes</span>
@@ -1486,12 +1511,13 @@ def build_game_pages(db: dict[str, Any]) -> None:
 def build_hub_pages(db: dict[str, Any]) -> None:
     """Build dedicated high-volume category and fresh-drop SEO hub pages."""
     month_year = dt.datetime.now(dt.timezone.utc).strftime("%B %Y")
+    month_short = dt.datetime.now(dt.timezone.utc).strftime("%b %Y")
     today_label = dt.datetime.now(dt.timezone.utc).strftime("%B %d, %Y")
 
     hubs = [
         (
             "new-codes",
-            f"New Game Redeem Codes Today ({month_year}) — Fresh Drops | {SITE_NAME}",
+            f"New Game Redeem Codes Today ({month_short}) | {SITE_NAME}",
             f"Freshly verified Roblox, HoYoverse, and mobile game codes dropped today ({today_label}). Updated every 3 hours automatically.",
             "Today's Freshly Verified Game Codes",
             "Games sorted by newest drops and highest active reward counts — refreshed automatically every 3 hours.",
@@ -1507,7 +1533,7 @@ def build_hub_pages(db: dict[str, Any]) -> None:
         ),
         (
             "roblox-codes",
-            f"Working Roblox Game Codes ({month_year}) — All Active Vaults | {SITE_NAME}",
+            f"Working Roblox Game Codes ({month_short}) | {SITE_NAME}",
             f"Browse all active Roblox promo codes for Blox Fruits, Fisch, Dress To Impress, Anime Defenders, Anime Last Stand, DOORS & more ({month_year}).",
             f"Working Roblox Game Codes ({month_year})",
             "Every tracked Roblox experience with verified active codes, claim progress tracking, and instant copy.",
@@ -1515,7 +1541,7 @@ def build_hub_pages(db: dict[str, Any]) -> None:
         ),
         (
             "gacha-codes",
-            f"Working HoYoverse & Gacha Codes ({month_year}) — Genshin, HSR, ZZZ, WuWa | {SITE_NAME}",
+            f"Gacha & HoYoverse Codes ({month_short}) | {SITE_NAME}",
             f"All working redeem codes for Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves, Solo Leveling: ARISE & Reverse: 1999 ({month_year}).",
             f"HoYoverse &amp; Gacha Redeem Codes ({month_year})",
             "Official livestream and patch promo codes checked every 3 hours across top PC & mobile gacha RPGs.",
@@ -1523,7 +1549,7 @@ def build_hub_pages(db: dict[str, Any]) -> None:
         ),
         (
             "mobile-codes",
-            f"Working Mobile RPG & Cross-Platform Codes ({month_year}) | {SITE_NAME}",
+            f"Mobile RPG & Cross-Platform Codes ({month_short}) | {SITE_NAME}",
             f"Active promo and gift codes for Cookie Run: Kingdom, AFK Arena, Warframe & more ({month_year}). Verified daily.",
             f"Mobile RPG &amp; Cross-Platform Codes ({month_year})",
             "Verified mobile and cross-platform gift codes ready for one-tap claim and copy.",
@@ -1545,7 +1571,7 @@ def build_hub_pages(db: dict[str, Any]) -> None:
             cards.append(
                 f"""        <article class="game-card">
           <div class="game-card-top">
-            <div class="game-icon" data-cat="{g['category']}" aria-hidden="true">{html.escape(g['short'])}</div>
+            <div class="game-icon" data-cat="{g['category']}" style="--tile-h: {tile_hue(g)}" aria-hidden="true">{html.escape(g['short'])}</div>
             <span class="pill live">{html.escape(badge)}</span>
           </div>
           <h3><a href="../games/{g['slug']}/">{html.escape(g['name'])} Codes</a></h3>
@@ -1876,10 +1902,21 @@ def build_static_pages() -> None:
             "Learn how DailyLootCodes tracks and verifies official game redeem codes.",
             f"{SITE_URL}/about/",
             """<h1>About DailyLootCodes</h1>
-      <p><strong>DailyLootCodes.com</strong> is an automated gaming rewards tracker built to help players find active, developer-released redeem codes without wasting time on expired lists or fake generators.</p>
+      <p><strong>DailyLootCodes.com</strong> is an independent tracker of official game redeem codes. We collect promo codes that game developers publish, keep them in one place, and mark them expired when they stop working, so players do not have to open ten different sites for one code.</p>
+      <p class="byline">Maintained by <strong>Dheeraj Patel</strong>, founder of DailyLootCodes.</p>
+      <h2>What We Publish</h2>
+      <ul>
+        <li><strong>Active codes</strong> for Roblox, HoYoverse, gacha and mobile RPG titles, with the reward each code gives.</li>
+        <li><strong>An expired archive</strong> on every game page, so old lists do not pretend to be live.</li>
+        <li><strong>Direct links</strong> to the game's own redeem portal, never to a third-party generator.</li>
+      </ul>
       <h2>How Our Verification Works</h2>
-      <p>Our automated cloud updater checks official community wikis and public developer code feeds every 3 hours, removes expired promos, and highlights newly dropped codes.</p>
-      <p>We are an independent informational resource and are not affiliated with Roblox Corporation, HoYoverse, Kuro Games, or Devsisters.</p>""",
+      <p>Our automated cloud updater checks official community wikis and public developer code feeds every 3 hours (8 scans a day). Codes are normalized, de-duplicated case-insensitively, and removed from the active list as soon as a source marks them expired. Each game page shows when it was last verified.</p>
+      <p>We are an independent informational resource and are not affiliated with Roblox Corporation, HoYoverse, Kuro Games, or Devsisters.</p>
+      <h2>What We Never Publish</h2>
+      <p>No code generators, no hacks, no modified APKs, and no pages that ask for your game login. If a code does not work, it is usually expired, region-locked, or already redeemed on your account.</p>
+      <h2>Corrections</h2>
+      <p>Spotted a wrong or expired code, or a game we should track? Email <a href="mailto:support@dailylootcodes.com">support@dailylootcodes.com</a> with the game name, the code and the page URL. We review reports and update the list on the next scan.</p>""",
         ),
         (
             "privacy-policy/index.html",
@@ -1888,11 +1925,19 @@ def build_static_pages() -> None:
             "Privacy Policy for DailyLootCodes.com including cookies and third-party advertising disclosures.",
             f"{SITE_URL}/privacy-policy/",
             """<h1>Privacy Policy</h1>
-      <p>At DailyLootCodes.com, we respect your privacy. We do not require account registration or collect personal information to browse or copy redeem codes.</p>
+      <p>DailyLootCodes.com does not require an account, registration, or personal details to browse or copy redeem codes. This page explains what is stored and which third parties are involved.</p>
       <h2>Third-Party Advertising &amp; Cookies</h2>
-      <p>We partner with third-party advertising networks (including Adsterra) to keep this service free. These partners may use cookies, web beacons, or anonymous browser identifiers to serve relevant ads and cap ad frequency.</p>
+      <p>We work with third-party advertising networks (including Adsterra) to keep this service free. These partners may use cookies, web beacons, or anonymous browser identifiers to serve ads, limit how often you see the same ad, and measure performance. You can block or clear cookies in your browser settings; the site still works without them.</p>
       <h2>Browser Storage</h2>
-      <p>We use local <code>sessionStorage</code> strictly to pace verification prompts and enhance your browsing experience.</p>""",
+      <p>We use <code>localStorage</code> to remember your pinned games, claimed codes and claim progress on this device, and <code>sessionStorage</code> to pace verification prompts. This data stays in your browser, is never sent to us, and can be cleared from your browser settings at any time.</p>
+      <h2>Server Logs</h2>
+      <p>Like any website, our hosting and content delivery provider processes standard technical data (such as IP address, browser type and requested page) to deliver the site and protect it from abuse. We do not build user profiles from it.</p>
+      <h2>Affiliate Links</h2>
+      <p>Some links to shops (for example Amazon) are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. The retailer's own privacy policy applies once you leave this site.</p>
+      <h2>Children</h2>
+      <p>This site is a general-audience informational service and does not knowingly collect personal information from anyone, including children.</p>
+      <h2>Changes &amp; Contact</h2>
+      <p>We may update this policy as the site changes. Questions: <a href="mailto:support@dailylootcodes.com">support@dailylootcodes.com</a>.</p>""",
         ),
         (
             "terms/index.html",
@@ -1901,8 +1946,19 @@ def build_static_pages() -> None:
             "Terms of Use and disclaimer for DailyLootCodes.com.",
             f"{SITE_URL}/terms/",
             """<h1>Terms of Use</h1>
-      <p>All redeem codes published on DailyLootCodes.com are official promotional codes publicly released by their respective game studios. Codes may expire at any time without notice from the publisher.</p>
-      <p>By using this website, you agree that DailyLootCodes.com is provided "as is" without warranties regarding code availability on specific regional servers.</p>""",
+      <p>By using DailyLootCodes.com you agree to these terms. If you do not agree, please do not use the site.</p>
+      <h2>Informational Service</h2>
+      <p>All redeem codes published here are official promotional codes publicly released by their respective game studios. We are an independent tracker and are not affiliated with, endorsed by, or sponsored by any game publisher. Codes and rewards belong to their developers.</p>
+      <h2>Accuracy</h2>
+      <p>Codes are checked every 3 hours, but a publisher can expire a code at any time without notice, and codes may be region-, server-, or level-limited. The site is provided <strong>"as is"</strong> without warranties regarding code availability or the rewards a code gives. Always confirm details in-game or on the official portal.</p>
+      <h2>Acceptable Use</h2>
+      <p>You may use the site for personal, lawful purposes. Do not attempt to disrupt it, scrape it at abusive rates, or republish the code database as your own.</p>
+      <h2>Advertising &amp; Affiliate Links</h2>
+      <p>The site is supported by advertising (including Adsterra) and may contain affiliate links, such as Amazon links. We may earn a commission when you buy through them, at no extra cost to you.</p>
+      <h2>Limitation of Liability</h2>
+      <p>To the maximum extent permitted by law, DailyLootCodes.com is not liable for any loss arising from use of the site, including missing a reward because a code expired.</p>
+      <h2>Changes</h2>
+      <p>We may update these terms as the site evolves. Continued use means you accept the latest version.</p>""",
         ),
         (
             "contact/index.html",
@@ -1911,11 +1967,13 @@ def build_static_pages() -> None:
             "Report an expired code or suggest a new game for DailyLootCodes.com.",
             f"{SITE_URL}/contact/",
             """<h1>Contact DailyLootCodes</h1>
-      <p>Found an expired code, a missing newly released code, or want us to add a new game? Reach out to our editorial automation team:</p>
+      <p>Found an expired code, a missing newly released code, or want us to add a new game? Email us:</p>
       <ul>
-        <li><strong>Email:</strong> <code>support@dailylootcodes.com</code></li>
+        <li><strong>Email:</strong> <a href="mailto:support@dailylootcodes.com">support@dailylootcodes.com</a></li>
         <li><strong>Update Cadence:</strong> Automated checks run every 3 hours UTC.</li>
-      </ul>""",
+      </ul>
+      <h2>To Get a Faster Fix</h2>
+      <p>Include the game name, the exact code, the page URL, and a screenshot if possible. We do not offer account support: codes are redeemed on the game's own portal, and we never ask for your login.</p>""",
         ),
         (
             "404.html",
@@ -2188,7 +2246,7 @@ def build_share_pack(db: dict[str, Any]) -> None:
             f"""      <article class="info-panel">
         <div class="game-card-top">
           <div class="card-meta-actions">
-            <div class="game-icon" data-cat="{g['category']}" aria-hidden="true">{html.escape(g['short'])}</div>
+            <div class="game-icon" data-cat="{g['category']}" style="--tile-h: {tile_hue(g)}" aria-hidden="true">{html.escape(g['short'])}</div>
             <div>
               <h2 style="margin:0;font-size:1.15rem;">{html.escape(g['name'])} ({len(active)} Active)</h2>
               <span class="muted">Target: r/{html.escape(sub)} • X #{html.escape(tag)} • FB Gaming Groups</span>
