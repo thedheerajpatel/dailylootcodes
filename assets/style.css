@@ -251,8 +251,13 @@ main {
 
 .hero-grid {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.4rem;
   align-items: center;
+}
+
+.hero-grid > * {
+  min-width: 0;
 }
 
 @media (min-width: 900px) {
@@ -388,6 +393,7 @@ main {
 
 .spotlight-list {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 0.4rem;
   counter-reset: vault;
 }
@@ -397,6 +403,7 @@ main {
   align-items: center;
   justify-content: space-between;
   gap: 0.6rem;
+  min-width: 0;
   padding: 0.55rem 0.65rem;
   border-radius: var(--radius-xs);
   background: transparent;
@@ -405,6 +412,10 @@ main {
   font-size: 0.88rem;
   font-weight: 600;
   transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+}
+
+.spotlight-item .pill {
+  flex: none;
 }
 
 .spotlight-item::before {
@@ -645,8 +656,8 @@ main {
 .fav-btn {
   display: inline-grid;
   place-items: center;
-  min-width: 38px;
-  min-height: 38px;
+  min-width: 44px;
+  min-height: 44px;
   padding: 0 0.5rem;
   border-radius: var(--radius-xs);
   border: 1px solid var(--border);
@@ -674,6 +685,9 @@ main {
 }
 
 .game-card h3 a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--text);
 }
 
@@ -1293,11 +1307,25 @@ dialog.claim-dialog::backdrop {
 
 /* Mobile */
 @media (max-width: 640px) {
+  .site-header {
+    position: static;
+  }
+  .nav-more {
+    display: none;
+  }
   .header-inner {
-    gap: 0.6rem;
-    min-height: 58px;
+    flex-wrap: wrap;
+    row-gap: 0.15rem;
+    gap: 0.35rem;
+    min-height: 0;
+    padding-block: 0.5rem;
+  }
+  .brand {
+    width: 100%;
+    min-height: 44px;
   }
   .main-nav {
+    width: 100%;
     overflow-x: auto;
     scrollbar-width: none;
   }
@@ -1305,21 +1333,75 @@ dialog.claim-dialog::backdrop {
     display: none;
   }
   .main-nav ul {
+    width: 100%;
     gap: 0.1rem;
+    justify-content: space-between;
   }
   .main-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     white-space: nowrap;
-    font-size: 0.82rem;
-    padding: 0.4rem 0.5rem;
+    font-size: 0.8rem;
+    padding: 0.35rem 0.4rem;
   }
   .hero {
-    padding: 1.2rem 1rem;
+    padding: 1.1rem 1rem;
+    margin-bottom: 1rem;
+  }
+  .hero-grid {
+    gap: 1rem;
+  }
+  .hero-top-row {
+    margin-bottom: 0.7rem;
+  }
+  .hero h1 {
+    font-size: clamp(1.45rem, 7vw, 1.8rem);
+    margin-bottom: 0.45rem;
+  }
+  .hero p {
+    font-size: 0.92rem;
+    margin-bottom: 0.9rem;
   }
   .hero-stats {
-    gap: 0.45rem 0.9rem;
+    gap: 0.35rem 0.8rem;
+    font-size: 0.8rem;
   }
   .hero-stats > span + span {
-    padding-left: 0.9rem;
+    padding-left: 0.8rem;
+  }
+  .search-box {
+    margin-top: 0.95rem;
+  }
+  .hero-spotlight {
+    padding: 0.65rem;
+  }
+  .hero-spotlight-title {
+    margin-bottom: 0.45rem;
+  }
+  .spotlight-list {
+    display: flex;
+    gap: 0.4rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .spotlight-list::-webkit-scrollbar {
+    display: none;
+  }
+  .spotlight-item {
+    flex: none;
+    gap: 0.45rem;
+    padding: 0.45rem 0.55rem;
+    font-size: 0.84rem;
+  }
+  .spotlight-item > span:first-of-type {
+    max-width: 9.5rem;
+  }
+  .spotlight-item::before {
+    min-width: 1.1rem;
+  }
+  .tab-btn {
+    min-height: 44px;
   }
   .btn {
     min-height: 44px;

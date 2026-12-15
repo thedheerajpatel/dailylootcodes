@@ -988,8 +988,8 @@ def render_header(depth: int = 0) -> str:
       </a>
       <nav class="main-nav" aria-label="Primary navigation">
         <ul>
-          <li><a href="{prefix}">All Games</a></li>
-          <li><a href="{prefix}new-codes/">New Today</a></li>
+          <li><a href="{prefix}" aria-label="All Games">All<span class="nav-more"> Games</span></a></li>
+          <li><a href="{prefix}new-codes/" aria-label="New Today">New<span class="nav-more"> Today</span></a></li>
           <li><a href="{prefix}roblox-codes/">Roblox</a></li>
           <li><a href="{prefix}gacha-codes/">Gacha</a></li>
           <li><a href="{prefix}about/">About</a></li>
