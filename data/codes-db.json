@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:46:26+00:00",
+  "updated_at": "2026-12-15T10:40:19+00:00",
   "games": {
     "blox-fruits": {
       "slug": "blox-fruits",
@@ -170,7 +170,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "dress-to-impress": {
       "slug": "dress-to-impress",
@@ -249,7 +249,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "fisch": {
       "slug": "fisch",
@@ -372,7 +372,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "anime-vanguards": {
       "slug": "anime-vanguards",
@@ -426,7 +426,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "blue-lock-rivals": {
       "slug": "blue-lock-rivals",
@@ -513,7 +513,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "bee-swarm-simulator": {
       "slug": "bee-swarm-simulator",
@@ -640,7 +640,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "anime-defenders": {
       "slug": "anime-defenders",
@@ -823,7 +823,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "genshin-impact": {
       "slug": "genshin-impact",
@@ -895,6 +895,10 @@
         {
           "code": "GS73XANALH",
           "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5"
+        },
+        {
+          "code": "AZHG3SKV31LU",
+          "reward": "Mora ×10000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Jueyun Chili Chicken ×5, Stir-Fried Fish Noodles ×5"
         }
       ],
       "expired": [
@@ -947,10 +951,12 @@
           "reward": "Expired promo reward"
         }
       ],
-      "new_codes": [],
-      "new_drop_at": "2026-12-14T04:47:36+00:00",
+      "new_codes": [
+        "AZHG3SKV31LU"
+      ],
+      "new_drop_at": "2026-12-15T10:40:02+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "honkai-star-rail": {
       "slug": "honkai-star-rail",
@@ -1073,7 +1079,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "zenless-zone-zero": {
       "slug": "zenless-zone-zero",
@@ -1164,7 +1170,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "wuthering-waves": {
       "slug": "wuthering-waves",
@@ -1255,7 +1261,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "cookie-run-kingdom": {
       "slug": "cookie-run-kingdom",
@@ -1305,7 +1311,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "shindo-life": {
       "slug": "shindo-life",
@@ -1436,7 +1442,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "blade-ball": {
       "slug": "blade-ball",
@@ -1563,7 +1569,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "sols-rng": {
       "slug": "sols-rng",
@@ -1646,7 +1652,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "fruit-battlegrounds": {
       "slug": "fruit-battlegrounds",
@@ -1664,7 +1670,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "tower-defense-simulator": {
       "slug": "tower-defense-simulator",
@@ -1747,7 +1753,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "anime-adventures": {
       "slug": "anime-adventures",
@@ -1834,7 +1840,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "all-star-tower-defense": {
       "slug": "all-star-tower-defense",
@@ -1945,7 +1951,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "honkai-impact-3rd": {
       "slug": "honkai-impact-3rd",
@@ -2052,7 +2058,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "dandys-world": {
       "slug": "dandys-world",
@@ -2135,7 +2141,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "doors": {
       "slug": "doors",
@@ -2290,7 +2296,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "grand-piece-online": {
       "slug": "grand-piece-online",
@@ -2377,7 +2383,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "dragon-adventures": {
       "slug": "dragon-adventures",
@@ -2476,7 +2482,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "afk-arena": {
       "slug": "afk-arena",
@@ -2599,7 +2605,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "anime-last-stand": {
       "slug": "anime-last-stand",
@@ -2695,17 +2701,10 @@
           "reward": "EXPIRED"
         }
       ],
-      "new_codes": [
-        "VALENTINEBUGS",
-        "HAPPYVALENTINESDAY",
-        "Update84!",
-        "THETIMEISNEAR",
-        "SUPERDELAY",
-        "returnofbobak"
-      ],
+      "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "ro-ghoul": {
       "slug": "ro-ghoul",
@@ -2724,13 +2723,10 @@
         }
       ],
       "expired": [],
-      "new_codes": [
-        "YoungEtoBoss",
-        "ArimaBoss"
-      ],
+      "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "solo-leveling-arise": {
       "slug": "solo-leveling-arise",
@@ -2753,14 +2749,10 @@
         }
       ],
       "expired": [],
-      "new_codes": [
-        "BEYONDTHEGATE",
-        "AGNESASCENDS",
-        "NIGHTISCOMING0702"
-      ],
+      "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "reverse-1999": {
       "slug": "reverse-1999",
@@ -2872,21 +2864,10 @@
           "reward": "Clear Drop 30 Jar of Picrasma Candy 1 Sharpodonty 20000 Dust 20000"
         }
       ],
-      "new_codes": [
-        "5YRBRF9",
-        "1999GIFT",
-        "GachaGaming1999",
-        "MysteryBoxCamelot",
-        "GunsNDrake",
-        "LilyainHotPursuit",
-        "LittleNymph",
-        "ZeroProof",
-        "Typhonomachy",
-        "AquaticGames"
-      ],
+      "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     },
     "warframe": {
       "slug": "warframe",
@@ -2978,16 +2959,10 @@
           "reward": "3-day Affinity Booster, Galatine, Tempo Royale, Uru Sugatra"
         }
       ],
-      "new_codes": [
-        "Golden",
-        "1999-VOICEPLAY",
-        "1999-QUINCY",
-        "WF-Ironmouse",
-        "OLDPEACE-QQKXJ"
-      ],
+      "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T07:46:26+00:00"
+      "last_checked": "2026-12-15T10:40:19+00:00"
     }
   }
 }
