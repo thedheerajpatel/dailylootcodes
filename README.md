@@ -1,6 +1,6 @@
 # DailyLootCodes.com — Automated Game Redeem Code Vault
 
-Live 24×7 automated tracker indexing **268 verified active promo codes** across **30 games** (updated every 3 hours on Cloudflare Pages).
+Live 24×7 automated tracker indexing **316 verified active promo codes** across **33 games** (updated every 3 hours on Cloudflare Pages).
 
 - **Live Portal:** https://dailylootcodes.com/
 - **New Drops Today:** https://dailylootcodes.com/new-codes/
@@ -24,7 +24,7 @@ Live 24×7 automated tracker indexing **268 verified active promo codes** across
 | Genshin Impact | PC / Mobile / Console | 17 active | [https://dailylootcodes.com/games/genshin-impact/](https://dailylootcodes.com/games/genshin-impact/) |
 | Honkai: Star Rail | PC / Mobile / PS5 | 12 active | [https://dailylootcodes.com/games/honkai-star-rail/](https://dailylootcodes.com/games/honkai-star-rail/) |
 | Zenless Zone Zero | PC / Mobile / PS5 | 7 active | [https://dailylootcodes.com/games/zenless-zone-zero/](https://dailylootcodes.com/games/zenless-zone-zero/) |
-| Wuthering Waves | PC / Mobile / PS5 | 4 active | [https://dailylootcodes.com/games/wuthering-waves/](https://dailylootcodes.com/games/wuthering-waves/) |
+| Wuthering Waves | PC / Mobile / PS5 | 1 active | [https://dailylootcodes.com/games/wuthering-waves/](https://dailylootcodes.com/games/wuthering-waves/) |
 | Cookie Run: Kingdom | Android / iOS / PC | 9 active | [https://dailylootcodes.com/games/cookie-run-kingdom/](https://dailylootcodes.com/games/cookie-run-kingdom/) |
 | Shindo Life | Roblox | 14 active | [https://dailylootcodes.com/games/shindo-life/](https://dailylootcodes.com/games/shindo-life/) |
 | Blade Ball | Roblox | 14 active | [https://dailylootcodes.com/games/blade-ball/](https://dailylootcodes.com/games/blade-ball/) |
@@ -44,3 +44,6 @@ Live 24×7 automated tracker indexing **268 verified active promo codes** across
 | Solo Leveling: ARISE | PC / Android / iOS | 3 active | [https://dailylootcodes.com/games/solo-leveling-arise/](https://dailylootcodes.com/games/solo-leveling-arise/) |
 | Reverse: 1999 | PC / Android / iOS | 11 active | [https://dailylootcodes.com/games/reverse-1999/](https://dailylootcodes.com/games/reverse-1999/) |
 | Warframe | PC / Console / iOS | 5 active | [https://dailylootcodes.com/games/warframe/](https://dailylootcodes.com/games/warframe/) |
+| King Legacy | Roblox | 15 active | [https://dailylootcodes.com/games/king-legacy/](https://dailylootcodes.com/games/king-legacy/) |
+| Anime Reborn | Roblox | 33 active | [https://dailylootcodes.com/games/anime-reborn/](https://dailylootcodes.com/games/anime-reborn/) |
+| 99 Nights in the Forest | Roblox | 3 active | [https://dailylootcodes.com/games/99-nights-in-the-forest/](https://dailylootcodes.com/games/99-nights-in-the-forest/) |

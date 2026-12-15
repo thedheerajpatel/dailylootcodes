@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T10:40:19+00:00",
+  "updated_at": "2026-12-15T13:23:48+00:00",
   "games": {
     "blox-fruits": {
       "slug": "blox-fruits",
@@ -170,7 +170,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "dress-to-impress": {
       "slug": "dress-to-impress",
@@ -249,7 +249,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "fisch": {
       "slug": "fisch",
@@ -372,7 +372,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "anime-vanguards": {
       "slug": "anime-vanguards",
@@ -426,7 +426,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "blue-lock-rivals": {
       "slug": "blue-lock-rivals",
@@ -513,7 +513,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "bee-swarm-simulator": {
       "slug": "bee-swarm-simulator",
@@ -640,7 +640,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "anime-defenders": {
       "slug": "anime-defenders",
@@ -823,7 +823,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "genshin-impact": {
       "slug": "genshin-impact",
@@ -956,7 +956,7 @@
       ],
       "new_drop_at": "2026-12-15T10:40:02+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "honkai-star-rail": {
       "slug": "honkai-star-rail",
@@ -1079,7 +1079,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "zenless-zone-zero": {
       "slug": "zenless-zone-zero",
@@ -1170,7 +1170,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "wuthering-waves": {
       "slug": "wuthering-waves",
@@ -1179,6 +1179,12 @@
       "category": "gacha",
       "is_trending": false,
       "active": [
+        {
+          "code": "WUTHERINGGIFT",
+          "reward": "Astrite 50 Premium Resonance Potion 2 Medium Revival Inhaler 2 Medium Energy Bag 2 Shell Credit 10,000"
+        }
+      ],
+      "expired": [
         {
           "code": "NEWFEDERATION",
           "reward": "Astrite 100 Premium Resonance Potion 3 Advanced Revival Inhaler 2"
@@ -1191,12 +1197,6 @@
           "code": "MECHREADY",
           "reward": "Astrite 100 Premium Tuner 20 Advanced Sealed Tube 5"
         },
-        {
-          "code": "WUTHERINGGIFT",
-          "reward": "Astrite 50 Premium Resonance Potion 2 Medium Revival Inhaler 2 Medium Energy Bag 2 Shell Credit 10,000"
-        }
-      ],
-      "expired": [
         {
           "code": "FALLINGSANCTUM",
           "reward": "Astrite 100 Premium Resonance Potion 3 Advanced Revival Inhaler 2"
@@ -1244,24 +1244,12 @@
         {
           "code": "SAYCHEESE",
           "reward": "Astrite 100 Advanced Enclosure Tank 3 Shell Credit 20,000"
-        },
-        {
-          "code": "FACEALEPH1",
-          "reward": "Astrite 100 Premium Resonance Potion 4 Advanced Energy Core 5"
-        },
-        {
-          "code": "2NDANNIVERSARY",
-          "reward": "Astrite 100 Forgery Premium Supply 2 Shell Credit 40,000"
-        },
-        {
-          "code": "EVERSHINE",
-          "reward": "Astrite 100 Premium Tuner 20 Advanced Sealed Tube 5"
         }
       ],
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "cookie-run-kingdom": {
       "slug": "cookie-run-kingdom",
@@ -1311,7 +1299,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "shindo-life": {
       "slug": "shindo-life",
@@ -1442,7 +1430,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "blade-ball": {
       "slug": "blade-ball",
@@ -1569,7 +1557,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "sols-rng": {
       "slug": "sols-rng",
@@ -1652,7 +1640,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "fruit-battlegrounds": {
       "slug": "fruit-battlegrounds",
@@ -1670,7 +1658,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "tower-defense-simulator": {
       "slug": "tower-defense-simulator",
@@ -1753,7 +1741,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "anime-adventures": {
       "slug": "anime-adventures",
@@ -1840,7 +1828,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "all-star-tower-defense": {
       "slug": "all-star-tower-defense",
@@ -1951,7 +1939,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "honkai-impact-3rd": {
       "slug": "honkai-impact-3rd",
@@ -2058,7 +2046,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "dandys-world": {
       "slug": "dandys-world",
@@ -2141,7 +2129,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "doors": {
       "slug": "doors",
@@ -2296,7 +2284,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "grand-piece-online": {
       "slug": "grand-piece-online",
@@ -2383,7 +2371,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "dragon-adventures": {
       "slug": "dragon-adventures",
@@ -2482,7 +2470,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "afk-arena": {
       "slug": "afk-arena",
@@ -2605,7 +2593,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "anime-last-stand": {
       "slug": "anime-last-stand",
@@ -2704,7 +2692,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "ro-ghoul": {
       "slug": "ro-ghoul",
@@ -2726,7 +2714,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "solo-leveling-arise": {
       "slug": "solo-leveling-arise",
@@ -2752,7 +2740,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "reverse-1999": {
       "slug": "reverse-1999",
@@ -2867,7 +2855,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
     },
     "warframe": {
       "slug": "warframe",
@@ -2962,7 +2950,345 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 15, 2026",
-      "last_checked": "2026-12-15T10:40:19+00:00"
+      "last_checked": "2026-12-15T13:23:48+00:00"
+    },
+    "king-legacy": {
+      "slug": "king-legacy",
+      "name": "King Legacy",
+      "platform": "Roblox",
+      "category": "roblox",
+      "is_trending": true,
+      "active": [
+        {
+          "code": "DinoxLive",
+          "reward": "Money 100,000"
+        },
+        {
+          "code": "Peodiz",
+          "reward": "Money 100,000"
+        },
+        {
+          "code": "TRADE8SLOTS",
+          "reward": "Money 100,000"
+        },
+        {
+          "code": "4BVISITS",
+          "reward": "Gems1 40"
+        },
+        {
+          "code": "DragonColorRefund",
+          "reward": "Gems1 50"
+        },
+        {
+          "code": "RainbowDragon",
+          "reward": "Gems1 100"
+        },
+        {
+          "code": "WELCOMETOKINGLEGACY",
+          "reward": "Free 2x EXP for 30 minutes"
+        },
+        {
+          "code": "SKGames",
+          "reward": "Free 2x EXP for 30 minutes"
+        },
+        {
+          "code": "LEGACYISLAND",
+          "reward": "Free 2x EXP for 20 minutes"
+        },
+        {
+          "code": "FREESTATSRESET",
+          "reward": "Free Stats Refund"
+        },
+        {
+          "code": "2MFAV",
+          "reward": "Free Stats Refund"
+        },
+        {
+          "code": "HALLOWEENRESET",
+          "reward": "Free Stats Refund"
+        },
+        {
+          "code": "UPDATE11PART1",
+          "reward": "Free Stats Refund"
+        },
+        {
+          "code": "PITYSYSTEM",
+          "reward": "5x Copper Key"
+        },
+        {
+          "code": "MYTHICALDRAGON",
+          "reward": "2x Iron Key"
+        }
+      ],
+      "expired": [],
+      "new_codes": [
+        "DinoxLive",
+        "Peodiz",
+        "TRADE8SLOTS",
+        "4BVISITS",
+        "DragonColorRefund",
+        "RainbowDragon",
+        "WELCOMETOKINGLEGACY",
+        "SKGames",
+        "LEGACYISLAND",
+        "FREESTATSRESET"
+      ],
+      "new_drop_at": "2026-12-15T13:22:19+00:00",
+      "verified_date": "Dec 15, 2026",
+      "last_checked": "2026-12-15T13:23:48+00:00"
+    },
+    "anime-reborn": {
+      "slug": "anime-reborn",
+      "name": "Anime Reborn",
+      "platform": "Roblox",
+      "category": "roblox",
+      "is_trending": true,
+      "active": [
+        {
+          "code": "!SorryForUnitBug",
+          "reward": "Redeem for Gems 3,000 Gems"
+        },
+        {
+          "code": "!Skins",
+          "reward": "Redeem for Gems 3,000 Gems"
+        },
+        {
+          "code": "1konX",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "SorryForLeaderboardBug!",
+          "reward": "Redeem for Trait Crystal 5 Reroll Crystals + Gems 1,000 Gems"
+        },
+        {
+          "code": "TraitBuffs!",
+          "reward": "Redeem for Trait Crystal 10 Reroll Crystals"
+        },
+        {
+          "code": "GhostTunnel!",
+          "reward": "Redeem for Trait Crystal 10 Reroll Crystals + Gems 2,000 Gems"
+        },
+        {
+          "code": "Update5!",
+          "reward": "Redeem for Trait Crystal 5 Reroll Crystals + Potential Key 10 Potential Keys + Frost Key 10 Frost Keys"
+        },
+        {
+          "code": "!WorldCollision",
+          "reward": "Redeem for 10,000 New Year Coins"
+        },
+        {
+          "code": "!15kReacts",
+          "reward": "Redeem for Candy Cane 20,000 Candy Cane , Trait Crystal 25 Reroll Crystals and 5,000 New Year Coins"
+        },
+        {
+          "code": "WeAreSorryForDelay",
+          "reward": "Redeem for Candy Cane 20,000 Candy Cane , Trait Crystal 25 Reroll Crystals and Potential Key 10 Potential Keys"
+        },
+        {
+          "code": "100MVISITS",
+          "reward": "Redeem for Candy Cane 20,000 Candy Cane and Trait Crystal 10 Reroll Crystals ."
+        },
+        {
+          "code": "Happy2025",
+          "reward": "Redeem for Gems 2,500 Gems , Trait Crystal 5 Reroll Crystals , Candy Cane 10,000 Candy Cane and 2 Event Presents"
+        },
+        {
+          "code": "Merrychristmas",
+          "reward": "Redeem for Candy Cane 10,000 Candy Cane"
+        },
+        {
+          "code": "Delayborn2",
+          "reward": "Redeem for Gems 5,000 Gems , Trait Crystal 30 Reroll Crystals , Candy Cane 10,000 Candy Cane , 3 Enchanted Keys."
+        },
+        {
+          "code": "Sorrywrongcode",
+          "reward": "Redeem for Gems 1,000 Gems and Trait Crystal 5 Reroll Crystals ."
+        },
+        {
+          "code": "Updatecomingsoon!",
+          "reward": "Redeem for Gems 1,500 Gems , Trait Crystal 5 Reroll Crystals , Legend's Potion 2 Legend's Potions , 1 EXP Potion"
+        },
+        {
+          "code": "!LuckyClover",
+          "reward": "Redeem for 2 Clovers Evo Items Gems 1,000 Gems and Trait Crystal 5 Reroll Crystals ."
+        },
+        {
+          "code": "!LegendaryLuck",
+          "reward": "Redeem for Legend's Potion 2 Legend's Potions and Trait Crystal 10 Reroll Crystals ."
+        },
+        {
+          "code": "!UpdateSoon",
+          "reward": "Redeem for Gems 1,000 Gems and Trait Crystal 5 Reroll Crystals ."
+        },
+        {
+          "code": "!SorryForBug",
+          "reward": "Redeem for Gems 2,500 Gems , Trait Crystal 5 Reroll Crystals and 25 Mage Stones ."
+        },
+        {
+          "code": "!Dungeon",
+          "reward": "Redeem for Gems 500 Gems and Trait Crystal 5 Reroll Crystals ."
+        },
+        {
+          "code": "!SorryForDelay",
+          "reward": "Redeem for Trait Crystal 5 Reroll Crystals ."
+        },
+        {
+          "code": "UpdateSoon!",
+          "reward": "Redeem for Gems 1,000 Gems , Trait Crystal 10 Reroll Crystals , and Frost Key 5 Frost Keys ."
+        },
+        {
+          "code": "20Mvisits",
+          "reward": "Redeem for Gems 1,000 Gems , Trait Crystal 5 Reroll Crystals , Frost Key 3 Frost Keys , Potential Key 3 Potential Keys , and Basic Luck Potion 1 Basic Luck Potions ."
+        },
+        {
+          "code": "10MVisits",
+          "reward": "Redeem for Gems 1,000 Gems , Trait Crystal 2 Reroll Crystals , and Potential Key 5 Potential Keys ."
+        },
+        {
+          "code": "MegaZillas",
+          "reward": "Redeem for Gems 750 Gems and Trait Crystal 2 Reroll Crystals ."
+        },
+        {
+          "code": "MegaMozKing",
+          "reward": "Redeem for Gems 750 Gems and Trait Crystal 2 Reroll Crystals ."
+        },
+        {
+          "code": "MegaRlxSage",
+          "reward": "Redeem for Gems 750 Gems and Trait Crystal 2 Reroll Crystals ."
+        },
+        {
+          "code": "100kLikes",
+          "reward": "Redeem for Gems 1,000 Gems and Trait Crystal 10 Reroll Crystals ."
+        },
+        {
+          "code": "50KLikes",
+          "reward": "Redeem for Gems 1,000 Gems }."
+        },
+        {
+          "code": "SubtoRlxsage",
+          "reward": "Redeem for Gems 250 Gems and Trait Crystal 1 Reroll Crystals ."
+        },
+        {
+          "code": "SubtoZillas",
+          "reward": "Redeem for Gems 250 Gems and Trait Crystal 1 Reroll Crystals ."
+        },
+        {
+          "code": "MozKing",
+          "reward": "Redeem for Gems 250 Gems and Trait Crystal 1 Reroll Crystals ."
+        }
+      ],
+      "expired": [
+        {
+          "code": "!updatetoday",
+          "reward": "Redeem for Red Ticket 50,000 Red Tickets and Trait Crystal 10 Reroll Crystals ."
+        },
+        {
+          "code": "LastChance",
+          "reward": "Redeem for Red Ticket 50,000 Red Tickets and 30 Dragon Capsules."
+        },
+        {
+          "code": "!BlackFriday",
+          "reward": "Redeem for Red Ticket 5,000 Red Tickets , Gems 500 Gems and Trait Crystal 5 Reroll Crystals ."
+        },
+        {
+          "code": "Happythanksgiving",
+          "reward": "[Lvl. 10 Required] Redeem for Red Ticket 10,000 Red Tickets , Gems 1,000 Gems , and Trait Crystal 10 Reroll Crystals ."
+        },
+        {
+          "code": "Happybirthdaysage",
+          "reward": "Redeem for Red Ticket 500 Red Tickets and Trait Crystal 5 Reroll Crystals ."
+        },
+        {
+          "code": "!Update",
+          "reward": "[Lvl. 5 Required] Redeem for Red Ticket 1,250 Red Tickets , Trait Crystal 5 Reroll Crystals , and Frost Key 5 Frost Keys ."
+        },
+        {
+          "code": "1MMembers",
+          "reward": "[Lvl. 10 Required] Redeem for Red Ticket 10,000 Red Tickets , Trait Crystal 15 Reroll Crystals , Frost Key 10 Frost Keys , and Potential Key 10 Potential Keys ."
+        },
+        {
+          "code": "Iboughtbundles!!",
+          "reward": "(available only for players who purchased bundles before restarts) Redeem for Red Ticket 50,000 Red Tickets ."
+        },
+        {
+          "code": "Freetickets",
+          "reward": "Redeem for Red Ticket 5,000 Red Tickets ."
+        },
+        {
+          "code": "!Gohun",
+          "reward": "Redeem for Red Ticket 1,250 Red Tickets and Frost Key 5 Frost Keys ."
+        },
+        {
+          "code": "!SorryForRestart",
+          "reward": "Redeem for Gems 2,500 Gems and Basic Luck Potion 3 Basic Luck Potions ."
+        },
+        {
+          "code": "XMEGACODE",
+          "reward": "Redeem for Gems 2,000 Gems , Trait Crystal 15 Reroll Crystals , Frost Key 10 Frost Keys , Potential Key 10 Potential Keys , and Legend's Potion 1 Legend's Potions ."
+        },
+        {
+          "code": "SorryForFoodBug!",
+          "reward": "[Lvl. 25 Required] Redeem for Meat ."
+        },
+        {
+          "code": "5mVisits",
+          "reward": "Redeem for Gems 500 Gems , Trait Crystal 5 Reroll Crystals , Frost Key 5 Frost Keys , and Potential Key 5 Potential Keys ."
+        },
+        {
+          "code": "sorry4shutdown",
+          "reward": "Redeem for Gems 250 Gems and Trait Crystal 1 Reroll Crystals ."
+        }
+      ],
+      "new_codes": [
+        "!SorryForUnitBug",
+        "!Skins",
+        "1konX",
+        "SorryForLeaderboardBug!",
+        "TraitBuffs!",
+        "GhostTunnel!",
+        "Update5!",
+        "!WorldCollision",
+        "!15kReacts",
+        "WeAreSorryForDelay"
+      ],
+      "new_drop_at": "2026-12-15T13:22:19+00:00",
+      "verified_date": "Dec 15, 2026",
+      "last_checked": "2026-12-15T13:23:48+00:00"
+    },
+    "99-nights-in-the-forest": {
+      "slug": "99-nights-in-the-forest",
+      "name": "99 Nights in the Forest",
+      "platform": "Roblox",
+      "category": "roblox",
+      "is_trending": true,
+      "active": [
+        {
+          "code": "awardwinner_yay",
+          "reward": "15 Diamond Icon 3 Random Flames"
+        },
+        {
+          "code": "afterparty",
+          "reward": "15 Diamond Icon"
+        },
+        {
+          "code": "forestwakesup26",
+          "reward": "15 Diamond Icon 3 Random Flames"
+        }
+      ],
+      "expired": [
+        {
+          "code": "happyhalloween",
+          "reward": "10 CandyCurrency (Only During the Halloween event)"
+        }
+      ],
+      "new_codes": [
+        "awardwinner_yay",
+        "afterparty",
+        "forestwakesup26"
+      ],
+      "new_drop_at": "2026-12-15T13:22:19+00:00",
+      "verified_date": "Dec 15, 2026",
+      "last_checked": "2026-12-15T13:23:48+00:00"
     }
   }
 }

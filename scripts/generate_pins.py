@@ -178,8 +178,24 @@ def generate_og_banner(total_games: int, total_codes: int, date_label: str) -> N
     img.save(OG_FILE, format="PNG", optimize=True)
 
 
+def generate_favicons() -> None:
+    """Generate root favicon.ico and 180x180 apple-touch-icon.png to eliminate browser 404s."""
+    size = 180
+    img = Image.new("RGBA", (size, size), (11, 17, 32, 255))
+    draw = ImageDraw.Draw(img)
+    draw.rounded_rectangle([8, 8, size - 8, size - 8], radius=38, fill=(11, 17, 32, 255), outline=(0, 245, 160, 255), width=6)
+    diamond = [(62, 58), (118, 58), (136, 86), (90, 134), (44, 86)]
+    draw.polygon(diamond, outline=(0, 217, 245, 255), fill=(14, 34, 46, 255), width=6)
+    draw.line([(44, 86), (136, 86)], fill=(0, 245, 160, 255), width=5)
+    draw.line([(74, 58), (90, 134)], fill=(0, 245, 160, 255), width=4)
+    draw.line([(106, 58), (90, 134)], fill=(0, 245, 160, 255), width=4)
+
+    img.save(ROOT / "apple-touch-icon.png", format="PNG", optimize=True)
+    img.save(ROOT / "favicon.ico", format="ICO", sizes=[(16, 16), (32, 32), (48, 48)])
+
+
 def main() -> None:
-    """Generate Pinterest pins and OG banner from data/codes-db.json."""
+    """Generate Pinterest pins, OG banner, and favicons from data/codes-db.json."""
     if not DATA_FILE.exists():
         raise SystemExit(f"Missing {DATA_FILE}")
     db = json.loads(DATA_FILE.read_text(encoding="utf-8"))
@@ -194,7 +210,8 @@ def main() -> None:
         generate_game_pin(gdata, PINS_DIR / f"{slug}.png", date_label, month_year)
 
     generate_og_banner(len(games), total_codes, date_label)
-    print(f"Generated {len(games)} Pinterest pins in {PINS_DIR} + {OG_FILE}")
+    generate_favicons()
+    print(f"Generated {len(games)} Pinterest pins + favicons in {PINS_DIR} & {ROOT}")
 
 
 if __name__ == "__main__":

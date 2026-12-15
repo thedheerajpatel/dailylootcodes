@@ -49,6 +49,8 @@ jobs:
           BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
           BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
           HASHNODE_TOKEN: ${{ secrets.HASHNODE_TOKEN }}
           HASHNODE_PUB_ID: ${{ secrets.HASHNODE_PUB_ID }}
@@ -61,5 +63,5 @@ jobs:
         run: |
           git config user.name "DailyLootCodes Autopilot"
           git config user.email "bot@dailylootcodes.com"
-          git add data/ index.html games/ new-codes/ roblox-codes/ gacha-codes/ mobile-codes/ gaming-codes-statistics-2026/ about/ privacy-policy/ terms/ contact/ share-pack/ 404.html pins/ assets/og-banner.png sitemap.xml feed.xml pinterest-feed.xml llms.txt robots.txt manifest.json _headers README.md
+          git add data/ index.html games/ new-codes/ roblox-codes/ gacha-codes/ mobile-codes/ gaming-codes-statistics-2026/ about/ privacy-policy/ terms/ contact/ share-pack/ 404.html pins/ assets/og-banner.png favicon.ico apple-touch-icon.png sitemap.xml feed.xml pinterest-feed.xml llms.txt robots.txt manifest.json _headers README.md
           git diff --cached --quiet || (git commit -m "chore(autopilot): refresh codes, pins & feeds" && git push)

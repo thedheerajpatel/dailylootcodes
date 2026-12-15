@@ -603,6 +603,69 @@ GAMES: list[dict[str, Any]] = [
             "Relog or check your Arsenal/Inventory for your Glyphs and bonus items."
         ],
     },
+    {
+        "slug": "king-legacy",
+        "name": "King Legacy",
+        "short": "KL",
+        "category": "roblox",
+        "platform": "Roblox",
+        "is_trending": True,
+        "subreddit": "KingLegacy",
+        "source_type": "fandom",
+        "url": "https://king-piece.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": None,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/4520749081/King-Legacy",
+        "steps": [
+            "Launch King Legacy inside Roblox and open the Menu at the top-left of the screen.",
+            "Click the Gear / Settings icon to open the Settings panel.",
+            "Paste the verified code into the Enter Code box and press Redeem for Cash, Gems, or EXP boosts."
+        ],
+    },
+    {
+        "slug": "anime-reborn",
+        "name": "Anime Reborn",
+        "short": "AR",
+        "category": "roblox",
+        "platform": "Roblox",
+        "is_trending": True,
+        "subreddit": "AnimeReborn",
+        "source_type": "fandom",
+        "url": "https://animereborn.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/17046374415/Anime-Reborn",
+        "steps": [
+            "Open Anime Reborn in Roblox and walk over to the Luffy NPC near the center lobby.",
+            "Interact to open the Codes redemption menu.",
+            "Enter the active code and press Redeem to receive Gems, Trait Rerolls, and Dragon Capsules."
+        ],
+    },
+    {
+        "slug": "99-nights-in-the-forest",
+        "name": "99 Nights in the Forest",
+        "short": "99",
+        "category": "roblox",
+        "platform": "Roblox",
+        "is_trending": True,
+        "subreddit": "roblox",
+        "source_type": "fandom",
+        "url": "https://99-nights-in-the-forest.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 1,
+        "expired_table_index": 2,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://www.roblox.com/games/79546208627805/99-Nights-in-the-Forest",
+        "steps": [
+            "Join 99 Nights in the Forest on Roblox.",
+            "Tap the Diamond / Gems button in the bottom-left corner of your screen.",
+            "Click Codes, type or paste an active code, and hit Submit for free Diamonds and flames."
+        ],
+    },
 ]
 
 
@@ -632,8 +695,8 @@ def clean_html_cell(raw: str) -> str:
 
 def sanitize_code_token(raw_code: str) -> str:
     """Extract clean code token and reject non-code informational rows."""
-    code = raw_code.strip()
-    code = re.sub(r"\s*\([^)]*\)\s*$", "", code).strip()
+    code = raw_code.strip().strip("'\"")
+    code = re.sub(r"\s*\([^)]*\)\s*$", "", code).strip().strip("'\"")
     if not code or " " in code or len(code) < 2 or len(code) > 40:
         return ""
     if len(code) == 2 and not any(ch.isdigit() for ch in code):
@@ -899,6 +962,8 @@ def render_head(
   <meta name="google-site-verification" content="0CV_5LtSJPDU0dSRumw18aWrjXJ78gZP7YUnkCwT1Kk" />
   <meta name="msvalidate.01" content="9AE475ED3F299791ED55CA043743EA41" />
   <link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg">
+  <link rel="icon" href="{prefix}favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="{prefix}apple-touch-icon.png">
   <link rel="manifest" href="{prefix}manifest.json">
   <link rel="alternate" type="application/rss+xml" title="{SITE_NAME} RSS Feed" href="{SITE_URL}/feed.xml">
   <link rel="stylesheet" href="{prefix}assets/style.css?v={asset_v}">{ld_html}
@@ -2053,6 +2118,11 @@ def build_share_pack(db: dict[str, Any]) -> None:
             f"Claim all {len(active)} codes step-by-step here 👉 {url}\n"
             f"(Bookmark it — updates every 3 hours automatically!)"
         )
+        tg_post = (
+            f"🔥 **{g['name']} Active Codes ({month_year}) — {len(active)} Verified!**\n\n"
+            f"{sample_lines}\n\n"
+            f"👉 Reveal & copy all: {url}"
+        )
 
         x_intent = "https://twitter.com/intent/tweet?text=" + urllib.parse.quote(x_post)
         reddit_intent = (
@@ -2085,6 +2155,7 @@ def build_share_pack(db: dict[str, Any]) -> None:
           <a class="btn btn-secondary" href="{reddit_intent}" target="_blank" rel="noopener noreferrer">Open r/{html.escape(sub)} ↗</a>
           <button type="button" class="btn btn-primary" data-copy-text="{html.escape(fb_post)}">Copy FB / Group Post</button>
           <a class="btn btn-secondary" href="{fb_intent}" target="_blank" rel="noopener noreferrer">Share on FB ↗</a>
+          <button type="button" class="btn btn-primary" data-copy-text="{html.escape(tg_post)}">Copy Discord / TG</button>
         </div>
       </article>"""
         )

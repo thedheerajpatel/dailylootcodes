@@ -2,6 +2,115 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
+## Anime Reborn (33 Active) — https://dailylootcodes.com/games/anime-reborn/
+**Target:** r/AnimeReborn | #AnimeReborn | FB Gaming Groups
+### X Post
+```text
+🚨 Anime Reborn NEW Codes (December 2026)! 33 active rewards verified today (incl. !SorryForUnitBug -> Redeem for Gems 3,000 Gems).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/anime-reborn/
+
+#AnimeReborn #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 33 Working Anime Reborn Codes (Verified Today)
+```markdown
+Compiled and verified all **33 currently active Anime Reborn promo codes** today:
+
+• !SorryForUnitBug — Redeem for Gems 3,000 Gems
+• !Skins — Redeem for Gems 3,000 Gems
+• 1konX — In-game rewards
+• SorryForLeaderboardBug! — Redeem for Trait Crystal 5 Reroll Crystals + Gems 1,000 Gems
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/anime-reborn/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 ANIME REBORN ACTIVE CODES (December 2026) — 33 WORKING TODAY!
+
+Top verified drops right now:
+• !SorryForUnitBug — Redeem for Gems 3,000 Gems
+• !Skins — Redeem for Gems 3,000 Gems
+• 1konX — In-game rewards
+• SorryForLeaderboardBug! — Redeem for Trait Crystal 5 Reroll Crystals + Gems 1,000 Gems
+
+Claim all 33 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-reborn/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## King Legacy (15 Active) — https://dailylootcodes.com/games/king-legacy/
+**Target:** r/KingLegacy | #KingLegacy | FB Gaming Groups
+### X Post
+```text
+🚨 King Legacy NEW Codes (December 2026)! 15 active rewards verified today (incl. DinoxLive -> Money 100,000).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/king-legacy/
+
+#KingLegacy #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 15 Working King Legacy Codes (Verified Today)
+```markdown
+Compiled and verified all **15 currently active King Legacy promo codes** today:
+
+• DinoxLive — Money 100,000
+• Peodiz — Money 100,000
+• TRADE8SLOTS — Money 100,000
+• 4BVISITS — Gems1 40
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/king-legacy/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 KING LEGACY ACTIVE CODES (December 2026) — 15 WORKING TODAY!
+
+Top verified drops right now:
+• DinoxLive — Money 100,000
+• Peodiz — Money 100,000
+• TRADE8SLOTS — Money 100,000
+• 4BVISITS — Gems1 40
+
+Claim all 15 codes step-by-step here 👉 https://dailylootcodes.com/games/king-legacy/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## 99 Nights in the Forest (3 Active) — https://dailylootcodes.com/games/99-nights-in-the-forest/
+**Target:** r/roblox | #99NightsintheForest | FB Gaming Groups
+### X Post
+```text
+🚨 99 Nights in the Forest NEW Codes (December 2026)! 3 active rewards verified today (incl. awardwinner_yay -> 15 Diamond Icon 3 Random Flames).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/99-nights-in-the-forest/
+
+#99NightsintheForest #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 3 Working 99 Nights in the Forest Codes (Verified Today)
+```markdown
+Compiled and verified all **3 currently active 99 Nights in the Forest promo codes** today:
+
+• awardwinner_yay — 15 Diamond Icon 3 Random Flames
+• afterparty — 15 Diamond Icon
+• forestwakesup26 — 15 Diamond Icon 3 Random Flames
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/99-nights-in-the-forest/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 99 NIGHTS IN THE FOREST ACTIVE CODES (December 2026) — 3 WORKING TODAY!
+
+Top verified drops right now:
+• awardwinner_yay — 15 Diamond Icon 3 Random Flames
+• afterparty — 15 Diamond Icon
+• forestwakesup26 — 15 Diamond Icon 3 Random Flames
+
+Claim all 3 codes step-by-step here 👉 https://dailylootcodes.com/games/99-nights-in-the-forest/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
 ## Genshin Impact (17 Active) — https://dailylootcodes.com/games/genshin-impact/
 **Target:** r/gachagaming | #GenshinImpact | FB Gaming Groups
 ### X Post
@@ -184,114 +293,5 @@ Top verified drops right now:
 • Justyblox — 1 Justyblox Preset Potion
 
 Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/dragon-adventures/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Anime Last Stand (6 Active) — https://dailylootcodes.com/games/anime-last-stand/
-**Target:** r/AnimeLastStand | #AnimeLastStand | FB Gaming Groups
-### X Post
-```text
-🚨 Anime Last Stand NEW Codes (December 2026)! 6 active rewards verified today (incl. VALENTINEBUGS -> ShardLock 100x Shard Locks).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/anime-last-stand/
-
-#AnimeLastStand #RobloxCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 6 Working Anime Last Stand Codes (Verified Today)
-```markdown
-Compiled and verified all **6 currently active Anime Last Stand promo codes** today:
-
-• VALENTINEBUGS — ShardLock 100x Shard Locks
-• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
-• Update84! — PremiumShard 25x Premium Shards
-• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/anime-last-stand/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 ANIME LAST STAND ACTIVE CODES (December 2026) — 6 WORKING TODAY!
-
-Top verified drops right now:
-• VALENTINEBUGS — ShardLock 100x Shard Locks
-• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
-• Update84! — PremiumShard 25x Premium Shards
-• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
-
-Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-last-stand/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Warframe (5 Active) — https://dailylootcodes.com/games/warframe/
-**Target:** r/Warframe | #Warframe | FB Gaming Groups
-### X Post
-```text
-🚨 Warframe NEW Codes (December 2026)! 5 active rewards verified today (incl. Golden -> Adds Golden Parvos Glyph).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/warframe/
-
-#Warframe #GamingCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 5 Working Warframe Codes (Verified Today)
-```markdown
-Compiled and verified all **5 currently active Warframe promo codes** today:
-
-• Golden — Adds Golden Parvos Glyph
-• 1999-VOICEPLAY — Adds Big Bytes Pizza Glyph
-• 1999-QUINCY — Adds Party CD Glyph
-• WF-Ironmouse — Adds Awlspan Syandanna, Ghost Kuaka Floof, Daybreak Palette
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/warframe/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 WARFRAME ACTIVE CODES (December 2026) — 5 WORKING TODAY!
-
-Top verified drops right now:
-• Golden — Adds Golden Parvos Glyph
-• 1999-VOICEPLAY — Adds Big Bytes Pizza Glyph
-• 1999-QUINCY — Adds Party CD Glyph
-• WF-Ironmouse — Adds Awlspan Syandanna, Ghost Kuaka Floof, Daybreak Palette
-
-Claim all 5 codes step-by-step here 👉 https://dailylootcodes.com/games/warframe/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Grand Piece Online (3 Active) — https://dailylootcodes.com/games/grand-piece-online/
-**Target:** r/GrandPieceOnline | #GrandPieceOnline | FB Gaming Groups
-### X Post
-```text
-🚨 Grand Piece Online NEW Codes (December 2026)! 3 active rewards verified today (incl. ILOVEGPO_5 -> 3x Tailor Voucher).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/grand-piece-online/
-
-#GrandPieceOnline #RobloxCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 3 Working Grand Piece Online Codes (Verified Today)
-```markdown
-Compiled and verified all **3 currently active Grand Piece Online promo codes** today:
-
-• ILOVEGPO_5 — 3x Tailor Voucher
-• FREE_Drops10 — 1 day of 2x drop rate
-• FREE_EXP8 — 3 days of 2x EXP
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/grand-piece-online/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 GRAND PIECE ONLINE ACTIVE CODES (December 2026) — 3 WORKING TODAY!
-
-Top verified drops right now:
-• ILOVEGPO_5 — 3x Tailor Voucher
-• FREE_Drops10 — 1 day of 2x drop rate
-• FREE_EXP8 — 3 days of 2x EXP
-
-Claim all 3 codes step-by-step here 👉 https://dailylootcodes.com/games/grand-piece-online/
 (Bookmark it — updates every 3 hours automatically!)
 ```

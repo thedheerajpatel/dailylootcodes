@@ -156,6 +156,59 @@ def post_bluesky(slug: str, gdata: dict[str, Any], handle: str, app_password: st
     return False
 
 
+def post_telegram(slug: str, gdata: dict[str, Any], bot_token: str, chat_id: str) -> bool:
+    """Publish a visual code drop alert with inline CTA button to a Telegram Channel/Group."""
+    count = len(gdata.get("active", []))
+    month_year = dt.datetime.now(dt.timezone.utc).strftime("%B %Y")
+    game_url = f"{SITE_URL}/games/{slug}/"
+    samples = "\n".join(f"• <code>{x['code']}</code> — {x.get('reward', 'Reward')}" for x in gdata.get("active", [])[:4])
+    caption = (
+        f"🔥 <b>{gdata['name']} Codes ({month_year})</b>\n"
+        f"✅ <b>{count} Verified Active Codes</b>\n\n"
+        f"{samples}\n\n"
+        f"👇 Tap below for 1-click copy &amp; redemption steps:"
+    )[:1024]
+    reply_markup = {
+        "inline_keyboard": [
+            [{"text": f"🔑 Reveal All {count} Codes", "url": game_url}],
+        ]
+    }
+    pin_path = PINS_DIR / f"{slug}.png"
+    try:
+        if pin_path.exists():
+            with pin_path.open("rb") as fh:
+                resp = requests.post(
+                    f"https://api.telegram.org/bot{bot_token}/sendPhoto",
+                    data={
+                        "chat_id": chat_id,
+                        "caption": caption,
+                        "parse_mode": "HTML",
+                        "reply_markup": json.dumps(reply_markup),
+                    },
+                    files={"photo": (f"{slug}.png", fh, "image/png")},
+                    timeout=20,
+                )
+        else:
+            resp = requests.post(
+                f"https://api.telegram.org/bot{bot_token}/sendMessage",
+                json={
+                    "chat_id": chat_id,
+                    "text": caption,
+                    "parse_mode": "HTML",
+                    "reply_markup": reply_markup,
+                    "disable_web_page_preview": False,
+                },
+                timeout=15,
+            )
+        if resp.status_code == 200 and (resp.json() or {}).get("ok"):
+            print(f"[Telegram] Sent {slug} -> {chat_id}")
+            return True
+        print(f"[Telegram] Failed {slug}: {resp.status_code} {resp.text[:160]}")
+    except (requests.RequestException, ValueError) as exc:
+        print(f"[Telegram] Error {slug}: {exc}")
+    return False
+
+
 def post_discord(slug: str, gdata: dict[str, Any], webhook_url: str) -> bool:
     """Send an active code drop embed to a Discord webhook."""
     count = len(gdata.get("active", []))
@@ -320,8 +373,11 @@ def maybe_post_telegraph_digest(db: dict[str, Any], state: dict[str, Any], token
         print(f"[Telegraph] Digest published -> {url}")
 
 
-def post_mastodon(slug: str, gdata: dict[str, Any], instance: str, token: str) -> bool:
-    """Publish a status update (with optional pin banner) to Mastodon REST API."""
+def post_mastodon(slug: str, gdata: dict[str, Any], instance: str, token: str) -> str:
+    """Publish a status update (with optional pin banner) to Mastodon REST API.
+
+    Returns 'ok', 'disabled' (on 401/403 so caller stops retrying), or 'error'.
+    """
     base = instance.strip().rstrip("/") or "https://mastodon.social"
     if not base.startswith(("http://", "https://")):
         base = f"https://{base}"
@@ -341,6 +397,9 @@ def post_mastodon(slug: str, gdata: dict[str, Any], instance: str, token: str) -
                 data={"description": f"{name} active redeem codes for {month_year}"},
                 timeout=20,
             )
+            if up.status_code in (401, 403):
+                print(f"[Mastodon] Disabled/unauthorized ({up.status_code}); skipping Mastodon for this run.")
+                return "disabled"
             if up.status_code in (200, 202):
                 mid = str((up.json() or {}).get("id", ""))
                 if mid:
@@ -367,11 +426,14 @@ def post_mastodon(slug: str, gdata: dict[str, Any], instance: str, token: str) -
             res = requests.post(f"{base}/api/v1/statuses", headers=headers, json=payload, timeout=15)
         if res.status_code in (200, 201):
             print(f"[Mastodon] Posted {slug} -> {res.json().get('url', 'ok')}")
-            return True
+            return "ok"
+        if res.status_code in (401, 403):
+            print(f"[Mastodon] Disabled/unauthorized ({res.status_code}); skipping Mastodon for this run.")
+            return "disabled"
         print(f"[Mastodon] Failed {slug}: {res.status_code} {res.text[:160]}")
     except (requests.RequestException, ValueError) as exc:
         print(f"[Mastodon] Error {slug}: {exc}")
-    return False
+    return "error"
 
 
 def build_tech_digest_markdown(db: dict[str, Any]) -> tuple[str, str]:
@@ -585,6 +647,8 @@ def main() -> None:
     bsky_handle = os.environ.get("BLUESKY_HANDLE", "").strip()
     bsky_pass = os.environ.get("BLUESKY_APP_PASSWORD", "").strip()
     discord_url = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
+    tg_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    tg_chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     devto_key = os.environ.get("DEVTO_API_KEY", "").strip()
     hashnode_token = os.environ.get("HASHNODE_TOKEN", "").strip()
     hashnode_pub = os.environ.get("HASHNODE_PUB_ID", "").strip()
@@ -598,6 +662,7 @@ def main() -> None:
     sent_per_run = 0
     telegraph_sent = 0
     mastodon_sent = 0
+    mastodon_disabled = False
     for slug, gdata in db.get("games", {}).items():
         if not gdata.get("active"):
             continue
@@ -611,6 +676,8 @@ def main() -> None:
                 any_sent = post_bluesky(slug, gdata, bsky_handle, bsky_pass) or any_sent
             if discord_url:
                 any_sent = post_discord(slug, gdata, discord_url) or any_sent
+            if tg_token and tg_chat_id:
+                any_sent = post_telegram(slug, gdata, tg_token, tg_chat_id) or any_sent
             if any_sent:
                 posted[slug] = sig
                 sent_per_run += 1
@@ -621,10 +688,13 @@ def main() -> None:
                 telegraph_hashes[slug] = sig
                 telegraph_sent += 1
 
-        if mastodon_token and mastodon_hashes.get(slug) != sig and mastodon_sent < 3:
-            if post_mastodon(slug, gdata, mastodon_instance, mastodon_token):
+        if mastodon_token and not mastodon_disabled and mastodon_hashes.get(slug) != sig and mastodon_sent < 1:
+            m_status = post_mastodon(slug, gdata, mastodon_instance, mastodon_token)
+            if m_status == "ok":
                 mastodon_hashes[slug] = sig
                 mastodon_sent += 1
+            elif m_status == "disabled":
+                mastodon_disabled = True
 
     if bsky_handle and bsky_pass and sent_per_run == 0:
         maybe_post_bluesky_digest(db, state, bsky_handle, bsky_pass)
