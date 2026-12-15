@@ -955,7 +955,11 @@ def render_head(
   <meta property="og:description" content="{html.escape(description)}">
   <meta property="og:url" content="{html.escape(canonical)}">
   <meta property="og:image" content="{html.escape(og_image)}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{html.escape(title)}">
+  <meta name="twitter:description" content="{html.escape(description)}">
   <meta name="twitter:image" content="{html.escape(og_image)}">
   <meta name="theme-color" content="#05080f">
   <meta name="application-name" content="{SITE_NAME}">
@@ -1166,7 +1170,37 @@ def build_homepage(db: dict[str, Any]) -> None:
                     "url": f"{SITE_URL}/apple-touch-icon.png",
                 },
             },
-        }
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How often are codes checked on DailyLootCodes?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Our automated tracker checks official community wikis and public game-code APIs every 3 hours to add new active codes and move expired ones out of the active list.",
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "Are these redeem codes official and safe to use?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. Every code listed here is an official promotional code released by the game's developers. We never host hacks, generators, or modified APKs.",
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "Why did a code show as invalid or expired in-game?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Many promotional codes are time-limited or server-specific, and codes are case-sensitive. Always copy directly using the Claim button and double-check level requirements.",
+                    },
+                },
+            ],
+        },
     ]
     head = render_head(
         title=f"Working Game Redeem Codes ({month_short}) | {SITE_NAME}",
