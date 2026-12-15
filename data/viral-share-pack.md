@@ -148,43 +148,6 @@ Claim all 3 codes step-by-step here 👉 https://dailylootcodes.com/games/solo-l
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
-## Genshin Impact (16 Active) — https://dailylootcodes.com/games/genshin-impact/
-**Target:** r/gachagaming | #GenshinImpact | FB Gaming Groups
-### X Post
-```text
-🚨 Genshin Impact NEW Codes (December 2026)! 16 active rewards verified today (incl. PJ2KEBRAYSRM -> Primogem ×60, Adventurer's Experience ×5).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/genshin-impact/
-
-#GenshinImpact #GamingCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 16 Working Genshin Impact Codes (Verified Today)
-```markdown
-Compiled and verified all **16 currently active Genshin Impact promo codes** today:
-
-• PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
-• QYJWQVRI39BE — Primogem ×60, Adventurer's Experience ×5
-• CDOF4X83H7X2 — Mora ×10000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Stir-Fried Fish Noodles ×5, Jueyun Chili Chicken ×5
-• QYJW21ZVV5Z8 — Primogem ×60, Adventurer's Experience ×5
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/genshin-impact/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 GENSHIN IMPACT ACTIVE CODES (December 2026) — 16 WORKING TODAY!
-
-Top verified drops right now:
-• PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
-• QYJWQVRI39BE — Primogem ×60, Adventurer's Experience ×5
-• CDOF4X83H7X2 — Mora ×10000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Stir-Fried Fish Noodles ×5, Jueyun Chili Chicken ×5
-• QYJW21ZVV5Z8 — Primogem ×60, Adventurer's Experience ×5
-
-Claim all 16 codes step-by-step here 👉 https://dailylootcodes.com/games/genshin-impact/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
 ## Ro-Ghoul (2 Active) — https://dailylootcodes.com/games/ro-ghoul/
 **Target:** r/RoGhoul | #RoGhoul | FB Gaming Groups
 ### X Post
@@ -289,5 +252,42 @@ Top verified drops right now:
 • talene2022 — 300 Diamonds and 300K Gold
 
 Claim all 12 codes step-by-step here 👉 https://dailylootcodes.com/games/afk-arena/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## Dragon Adventures (6 Active) — https://dailylootcodes.com/games/dragon-adventures/
+**Target:** r/DragonAdventures | #DragonAdventures | FB Gaming Groups
+### X Post
+```text
+🚨 Dragon Adventures NEW Codes (December 2026)! 6 active rewards verified today (incl. AESubRealm -> 1 Subrealm Preset Potion).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/dragon-adventures/
+
+#DragonAdventures #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 6 Working Dragon Adventures Codes (Verified Today)
+```markdown
+Compiled and verified all **6 currently active Dragon Adventures promo codes** today:
+
+• AESubRealm — 1 Subrealm Preset Potion
+• Fluffy — 1 FluffyTSG Preset Potion
+• Galifran — 1 Galifran Preset Potion
+• Justyblox — 1 Justyblox Preset Potion
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/dragon-adventures/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 DRAGON ADVENTURES ACTIVE CODES (December 2026) — 6 WORKING TODAY!
+
+Top verified drops right now:
+• AESubRealm — 1 Subrealm Preset Potion
+• Fluffy — 1 FluffyTSG Preset Potion
+• Galifran — 1 Galifran Preset Potion
+• Justyblox — 1 Justyblox Preset Potion
+
+Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/dragon-adventures/
 (Bookmark it — updates every 3 hours automatically!)
 ```
