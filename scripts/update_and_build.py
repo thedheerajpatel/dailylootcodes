@@ -957,7 +957,9 @@ def render_head(
   <meta property="og:image" content="{html.escape(og_image)}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="{html.escape(og_image)}">
-  <meta name="theme-color" content="#070b14">
+  <meta name="theme-color" content="#05080f">
+  <meta name="application-name" content="{SITE_NAME}">
+  <meta property="og:locale" content="en_IN">
   <meta name="p:domain_verify" content="47d2bb283711bd7f6a272dc633d0b97b"/>
   <meta name="google-site-verification" content="0CV_5LtSJPDU0dSRumw18aWrjXJ78gZP7YUnkCwT1Kk" />
   <meta name="msvalidate.01" content="9AE475ED3F299791ED55CA043743EA41" />
@@ -965,6 +967,8 @@ def render_head(
   <link rel="icon" href="{prefix}favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="{prefix}apple-touch-icon.png">
   <link rel="manifest" href="{prefix}manifest.json">
+  <link rel="preload" href="{prefix}assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{prefix}assets/fonts/space-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="alternate" type="application/rss+xml" title="{SITE_NAME} RSS Feed" href="{SITE_URL}/feed.xml">
   <link rel="stylesheet" href="{prefix}assets/style.css?v={asset_v}">{ld_html}
 </head>"""
@@ -1026,23 +1030,44 @@ def render_claim_dialog() -> str:
 def render_footer(depth: int = 0) -> str:
     """Render site footer and deferred scripts."""
     prefix = "../" * depth
+    home_href = f"{prefix}index.html" if depth else "./"
     asset_v = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M")
     year = dt.datetime.now(dt.timezone.utc).year
     return f"""  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; {year} {SITE_NAME}.com — Independent Game Reward &amp; Redeem Code Tracker. Not affiliated with game publishers.</p>
-      <ul class="footer-links">
-        <li><a href="{prefix}new-codes/">New Codes</a></li>
-        <li><a href="{prefix}roblox-codes/">Roblox Codes</a></li>
-        <li><a href="{prefix}gacha-codes/">Gacha Codes</a></li>
-        <li><a href="{prefix}mobile-codes/">Mobile Codes</a></li>
-        <li><a href="{prefix}gaming-codes-statistics-2026/">2026 Statistics</a></li>
-        <li><a href="{prefix}about/">About</a></li>
-        <li><a href="{prefix}privacy-policy/">Privacy Policy</a></li>
-        <li><a href="{prefix}terms/">Terms</a></li>
-        <li><a href="{prefix}contact/">Contact</a></li>
-        <li><a href="{prefix}sitemap.xml">Sitemap</a></li>
-      </ul>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="{home_href}">
+          <img src="{prefix}assets/favicon.svg" alt="" width="26" height="26" loading="lazy">
+          <span>Daily<span class="brand-accent">LootCodes</span></span>
+        </a>
+        <p>Independent tracker of official game redeem codes. Every code is checked against developer sources every 3 hours.</p>
+        <p class="footer-note">Not affiliated with any game publisher. Codes and rewards belong to their respective developers.</p>
+      </div>
+      <nav class="footer-col" aria-label="Explore">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="{prefix}new-codes/">New Codes</a></li>
+          <li><a href="{prefix}roblox-codes/">Roblox Codes</a></li>
+          <li><a href="{prefix}gacha-codes/">Gacha Codes</a></li>
+          <li><a href="{prefix}mobile-codes/">Mobile Codes</a></li>
+          <li><a href="{prefix}gaming-codes-statistics-2026/">2026 Statistics</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Trust and legal">
+        <h2>Trust &amp; Legal</h2>
+        <ul>
+          <li><a href="{prefix}about/">About</a></li>
+          <li><a href="{prefix}contact/">Contact</a></li>
+          <li><a href="{prefix}privacy-policy/">Privacy Policy</a></li>
+          <li><a href="{prefix}terms/">Terms</a></li>
+          <li><a href="{prefix}sitemap.xml">Sitemap</a></li>
+          <li><a href="{SITE_URL}/feed.xml">RSS Feed</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; {year} {SITE_NAME}.com</p>
+      <p>Built for gamers &middot; Updated every 3 hours</p>
     </div>
   </footer>
   <div id="dlc-toast" class="dlc-toast" role="status" aria-live="polite"></div>
@@ -1159,7 +1184,7 @@ def build_homepage(db: dict[str, Any]) -> None:
             <div class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Auto-Verified • {html.escape(today_label)}</div>
             <span class="countdown-pill" data-next-scan>Next Update: ~3h</span>
           </div>
-          <h1>Working Game Redeem Codes &amp; Daily Rewards</h1>
+          <h1>Working Game Redeem Codes <span class="grad-text">&amp; Daily Rewards</span></h1>
           <p>Freshly checked promo codes for top Roblox, HoYoverse, and mobile RPG titles. Verified every 3 hours — pin your favorite games, track claimed codes, and copy in one tap.</p>
           <div class="hero-stats">
             <span><strong>{len(GAMES)}</strong> Tracked Games</span>
@@ -1181,6 +1206,13 @@ def build_homepage(db: dict[str, Any]) -> None:
         </aside>
       </div>
     </section>
+
+    <div class="trust-strip" aria-label="Why gamers trust DailyLootCodes">
+      <span><span class="tick">✓</span> Official developer codes only</span>
+      <span><span class="tick">✓</span> Re-checked every 3 hours</span>
+      <span><span class="tick">✓</span> No generators, hacks or mods</span>
+      <span><span class="tick">✓</span> Free forever</span>
+    </div>
 
     <div id="ad-top-banner" class="ad-slot" aria-label="Advertisement"></div>
 
@@ -1377,6 +1409,12 @@ def build_game_pages(db: dict[str, Any]) -> None:
       </div>
     </section>
 
+    <div class="trust-strip" aria-label="Code verification">
+      <span><span class="tick">✓</span> Last verified {html.escape(vdate)}</span>
+      <span><span class="tick">✓</span> Auto-checked every 3 hours</span>
+      <span><span class="tick">✓</span> Official redeem portal linked</span>
+    </div>
+
     <div id="ad-top-banner" class="ad-slot" aria-label="Advertisement"></div>
 
     <section aria-labelledby="active-codes-heading">
@@ -1407,6 +1445,16 @@ def build_game_pages(db: dict[str, Any]) -> None:
         {steps_html}
       </ol>
       <p class="muted">Bonus: Upgrading your setup or buying mobile/PC accessories? Check <a href="https://www.amazon.in/s?k=gaming+accessories+headset&amp;tag=dheeraj141105-21" target="_blank" rel="noopener noreferrer sponsored">trending gaming gear deals on Amazon ↗</a>.</p>
+    </section>
+
+    <section class="info-panel" aria-labelledby="verify-heading">
+      <h2 id="verify-heading">How We Verify {html.escape(game['name'])} Codes</h2>
+      <p class="muted">Every code on this page comes from official developer announcements or their community wikis. Our automated tracker re-checks those sources every 3 hours, removes codes reported invalid, and keeps expired ones in the archive below. We never list generators, hacks or modified APKs, and every redeem button points to the game's own portal.</p>
+      <ul>
+        <li><strong>Source:</strong> official game channels and community-maintained code wikis.</li>
+        <li><strong>Freshness:</strong> the page is rebuilt every 3 hours with the latest verified status.</li>
+        <li><strong>Safety:</strong> no downloads, no login requests, no third-party redeem pages.</li>
+      </ul>
     </section>
 
     <div id="ad-infeed-banner" class="ad-slot" aria-label="Advertisement"></div>
