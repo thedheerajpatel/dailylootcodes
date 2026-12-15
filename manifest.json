@@ -1,15 +1,50 @@
 {
+  "id": "/",
   "name": "DailyLootCodes \u2014 Game Redeem Codes",
   "short_name": "DailyLootCodes",
+  "description": "Verified game redeem codes, re-checked every 3 hours across Roblox, HoYoverse, gacha and mobile RPG titles.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#070b14",
-  "theme_color": "#070b14",
+  "orientation": "any",
+  "lang": "en",
+  "dir": "ltr",
+  "background_color": "#05080f",
+  "theme_color": "#05080f",
+  "categories": [
+    "games",
+    "entertainment",
+    "utilities"
+  ],
   "icons": [
     {
       "src": "/assets/favicon.svg",
       "sizes": "any",
-      "type": "image/svg+xml"
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "New Codes Today",
+      "short_name": "New",
+      "url": "/new-codes/"
+    },
+    {
+      "name": "Roblox Codes",
+      "short_name": "Roblox",
+      "url": "/roblox-codes/"
+    },
+    {
+      "name": "Gacha & HoYoverse",
+      "short_name": "Gacha",
+      "url": "/gacha-codes/"
     }
   ]
 }

@@ -1111,6 +1111,12 @@ dialog.claim-dialog::backdrop {
   flex: 1 1 220px;
 }
 
+.progress-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
 .progress-meta-head {
   display: flex;
   justify-content: space-between;

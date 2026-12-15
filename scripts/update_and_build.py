@@ -1118,7 +1118,8 @@ def build_homepage(db: dict[str, Any]) -> None:
         else:
             badge_txt = f"{count} Active Codes" if count > 0 else "Updated Today"
         trending_tag = " trending viral new" if game.get("is_trending") else ""
-        search_terms = f"{game['name']} {game['platform']} {game['category']}{trending_tag} codes"
+        reward_terms = " ".join(str(item.get("reward", "")) for item in active[:6])
+        search_terms = f"{game['name']} {game['platform']} {game['category']}{trending_tag} codes {reward_terms}"
         cards_html.append(
             f"""        <article class="game-card" data-game-card data-slug="{game['slug']}" data-category="{game['category']}" data-search="{html.escape(search_terms)}">
           <div class="game-card-top">
@@ -1489,7 +1490,10 @@ def build_game_pages(db: dict[str, Any]) -> None:
           </div>
           <div class="progress-track"><div id="claim-progress-bar" class="progress-fill"></div></div>
         </div>
-        <button type="button" class="btn btn-secondary" data-unclaimed-toggle aria-pressed="false">Unclaimed Only</button>
+        <div class="progress-actions">
+          <button type="button" class="btn btn-secondary" data-unclaimed-toggle aria-pressed="false">Unclaimed Only</button>
+          <button type="button" class="btn btn-secondary" data-copy-all-codes>Copy All Codes</button>
+        </div>
       </div>
       <div class="codes-list">
 {chr(10).join(active_html)}
@@ -2181,13 +2185,28 @@ Sitemap: {SITE_URL}/sitemap.xml
     write_page("llms.txt", "\n".join(llms_lines) + "\n")
 
     manifest = {
+        "id": "/",
         "name": f"{SITE_NAME} — Game Redeem Codes",
         "short_name": SITE_NAME,
+        "description": "Verified game redeem codes, re-checked every 3 hours across Roblox, HoYoverse, gacha and mobile RPG titles.",
         "start_url": "/",
+        "scope": "/",
         "display": "standalone",
-        "background_color": "#070b14",
-        "theme_color": "#070b14",
-        "icons": [{"src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml"}],
+        "orientation": "any",
+        "lang": "en",
+        "dir": "ltr",
+        "background_color": "#05080f",
+        "theme_color": "#05080f",
+        "categories": ["games", "entertainment", "utilities"],
+        "icons": [
+            {"src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"},
+            {"src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any"},
+        ],
+        "shortcuts": [
+            {"name": "New Codes Today", "short_name": "New", "url": "/new-codes/"},
+            {"name": "Roblox Codes", "short_name": "Roblox", "url": "/roblox-codes/"},
+            {"name": "Gacha & HoYoverse", "short_name": "Gacha", "url": "/gacha-codes/"},
+        ],
     }
     write_page("manifest.json", json.dumps(manifest, indent=2) + "\n")
 
@@ -2200,6 +2219,9 @@ Sitemap: {SITE_URL}/sitemap.xml
 
 /assets/*
   Cache-Control: public, max-age=300
+
+/sw.js
+  Cache-Control: no-cache
 """,
     )
 

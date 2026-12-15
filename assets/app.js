@@ -483,12 +483,60 @@
     });
   }
 
+  // PWA: installable + offline-ready. The manifest tells us the site root.
+  function initPWA() {
+    if (!("serviceWorker" in navigator) || !/^https?:$/.test(location.protocol)) return;
+    const manifest = document.querySelector('link[rel="manifest"]');
+    let swUrl = "sw.js";
+    try {
+      swUrl = manifest ? new URL("sw.js", manifest.href).pathname : "sw.js";
+    } catch (_) {}
+    navigator.serviceWorker.register(swUrl, { scope: "/" }).catch(() => {});
+  }
+
+  async function copyText(text) {
+    try {
+      await navigator.clipboard.writeText(text);
+      return true;
+    } catch (_) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand("copy"); } catch (_) {}
+      ta.remove();
+      return ok;
+    }
+  }
+
+  // One tap: every active code + reward on this page.
+  function initCopyAllCodes() {
+    document.addEventListener("click", async (e) => {
+      const btn = e.target.closest("[data-copy-all-codes]");
+      if (!btn) return;
+      const rows = Array.from(document.querySelectorAll("[data-code-row] [data-claim-btn]"));
+      if (!rows.length) {
+        showToast("No active codes to copy");
+        return;
+      }
+      const payload = rows.map((b) => `${b.dataset.code} - ${b.dataset.reward || "Reward"}`).join("\n");
+      const ok = await copyText(payload);
+      showToast(ok ? `Copied ${rows.length} active codes!` : "Copy failed - try one code at a time");
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initCatalogFilters();
     initFavorites();
     initClaimDialog();
     initShareButtons();
     initCountdownAndUX();
+    initCopyAllCodes();
+    initPWA();
     hydrateClaimedButtons();
     // Defer non-critical ad script injection slightly so LCP renders immediately
     setTimeout(initAds, 350);
