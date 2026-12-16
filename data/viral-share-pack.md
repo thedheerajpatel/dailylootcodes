@@ -2,80 +2,6 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
-## Anime Reborn (33 Active) — https://dailylootcodes.com/games/anime-reborn/
-**Target:** r/AnimeReborn | #AnimeReborn | FB Gaming Groups
-### X Post
-```text
-🚨 Anime Reborn NEW Codes (December 2026)! 33 active rewards verified today (incl. !SorryForUnitBug -> Redeem for Gems 3,000 Gems).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/anime-reborn/
-
-#AnimeReborn #RobloxCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 33 Working Anime Reborn Codes (Verified Today)
-```markdown
-Compiled and verified all **33 currently active Anime Reborn promo codes** today:
-
-• !SorryForUnitBug — Redeem for Gems 3,000 Gems
-• !Skins — Redeem for Gems 3,000 Gems
-• 1konX — In-game rewards
-• SorryForLeaderboardBug! — Redeem for Trait Crystal 5 Reroll Crystals + Gems 1,000 Gems
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/anime-reborn/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 ANIME REBORN ACTIVE CODES (December 2026) — 33 WORKING TODAY!
-
-Top verified drops right now:
-• !SorryForUnitBug — Redeem for Gems 3,000 Gems
-• !Skins — Redeem for Gems 3,000 Gems
-• 1konX — In-game rewards
-• SorryForLeaderboardBug! — Redeem for Trait Crystal 5 Reroll Crystals + Gems 1,000 Gems
-
-Claim all 33 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-reborn/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## King Legacy (15 Active) — https://dailylootcodes.com/games/king-legacy/
-**Target:** r/KingLegacy | #KingLegacy | FB Gaming Groups
-### X Post
-```text
-🚨 King Legacy NEW Codes (December 2026)! 15 active rewards verified today (incl. DinoxLive -> Money 100,000).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/king-legacy/
-
-#KingLegacy #RobloxCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 15 Working King Legacy Codes (Verified Today)
-```markdown
-Compiled and verified all **15 currently active King Legacy promo codes** today:
-
-• DinoxLive — Money 100,000
-• Peodiz — Money 100,000
-• TRADE8SLOTS — Money 100,000
-• 4BVISITS — Gems1 40
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/king-legacy/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 KING LEGACY ACTIVE CODES (December 2026) — 15 WORKING TODAY!
-
-Top verified drops right now:
-• DinoxLive — Money 100,000
-• Peodiz — Money 100,000
-• TRADE8SLOTS — Money 100,000
-• 4BVISITS — Gems1 40
-
-Claim all 15 codes step-by-step here 👉 https://dailylootcodes.com/games/king-legacy/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
 ## Reverse: 1999 (12 Active) — https://dailylootcodes.com/games/reverse-1999/
 **Target:** r/Reverse1999 | #Reverse1999 | FB Gaming Groups
 ### X Post
@@ -113,46 +39,11 @@ Claim all 12 codes step-by-step here 👉 https://dailylootcodes.com/games/rever
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
-## 99 Nights in the Forest (3 Active) — https://dailylootcodes.com/games/99-nights-in-the-forest/
-**Target:** r/roblox | #99NightsintheForest | FB Gaming Groups
-### X Post
-```text
-🚨 99 Nights in the Forest NEW Codes (December 2026)! 3 active rewards verified today (incl. awardwinner_yay -> 15 Diamond Icon 3 Random Flames).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/99-nights-in-the-forest/
-
-#99NightsintheForest #RobloxCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 3 Working 99 Nights in the Forest Codes (Verified Today)
-```markdown
-Compiled and verified all **3 currently active 99 Nights in the Forest promo codes** today:
-
-• awardwinner_yay — 15 Diamond Icon 3 Random Flames
-• afterparty — 15 Diamond Icon
-• forestwakesup26 — 15 Diamond Icon 3 Random Flames
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/99-nights-in-the-forest/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 99 NIGHTS IN THE FOREST ACTIVE CODES (December 2026) — 3 WORKING TODAY!
-
-Top verified drops right now:
-• awardwinner_yay — 15 Diamond Icon 3 Random Flames
-• afterparty — 15 Diamond Icon
-• forestwakesup26 — 15 Diamond Icon 3 Random Flames
-
-Claim all 3 codes step-by-step here 👉 https://dailylootcodes.com/games/99-nights-in-the-forest/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Genshin Impact (15 Active) — https://dailylootcodes.com/games/genshin-impact/
+## Genshin Impact (16 Active) — https://dailylootcodes.com/games/genshin-impact/
 **Target:** r/gachagaming | #GenshinImpact | FB Gaming Groups
 ### X Post
 ```text
-🚨 Genshin Impact NEW Codes (December 2026)! 15 active rewards verified today (incl. PJ2KEBRAYSRM -> Primogem ×60, Adventurer's Experience ×5).
+🚨 Genshin Impact NEW Codes (December 2026)! 16 active rewards verified today (incl. PJ2KEBRAYSRM -> Primogem ×60, Adventurer's Experience ×5).
 
 Full verified list + 1-tap copy 👇
 https://dailylootcodes.com/games/genshin-impact/
@@ -160,9 +51,9 @@ https://dailylootcodes.com/games/genshin-impact/
 #GenshinImpact #GamingCodes
 ```
 ### Reddit Post
-**Title:** [December 2026] All 15 Working Genshin Impact Codes (Verified Today)
+**Title:** [December 2026] All 16 Working Genshin Impact Codes (Verified Today)
 ```markdown
-Compiled and verified all **15 currently active Genshin Impact promo codes** today:
+Compiled and verified all **16 currently active Genshin Impact promo codes** today:
 
 • PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
 • QYJWQVRI39BE — Primogem ×60, Adventurer's Experience ×5
@@ -173,7 +64,7 @@ Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.co
 ```
 ### Facebook Group / WhatsApp / Discord
 ```text
-🎁 GENSHIN IMPACT ACTIVE CODES (December 2026) — 15 WORKING TODAY!
+🎁 GENSHIN IMPACT ACTIVE CODES (December 2026) — 16 WORKING TODAY!
 
 Top verified drops right now:
 • PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
@@ -181,7 +72,44 @@ Top verified drops right now:
 • QYJW21ZVV5Z8 — Primogem ×60, Adventurer's Experience ×5
 • QYJW92K1DS3X — Primogem ×60, Adventurer's Experience ×5
 
-Claim all 15 codes step-by-step here 👉 https://dailylootcodes.com/games/genshin-impact/
+Claim all 16 codes step-by-step here 👉 https://dailylootcodes.com/games/genshin-impact/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## Anime Reborn (33 Active) — https://dailylootcodes.com/games/anime-reborn/
+**Target:** r/AnimeReborn | #AnimeReborn | FB Gaming Groups
+### X Post
+```text
+🚨 Anime Reborn NEW Codes (December 2026)! 33 active rewards verified today (incl. !SorryForUnitBug -> Redeem for Gems 3,000 Gems).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/anime-reborn/
+
+#AnimeReborn #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 33 Working Anime Reborn Codes (Verified Today)
+```markdown
+Compiled and verified all **33 currently active Anime Reborn promo codes** today:
+
+• !SorryForUnitBug — Redeem for Gems 3,000 Gems
+• !Skins — Redeem for Gems 3,000 Gems
+• 1konX — In-game rewards
+• SorryForLeaderboardBug! — Redeem for Trait Crystal 5 Reroll Crystals + Gems 1,000 Gems
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/anime-reborn/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 ANIME REBORN ACTIVE CODES (December 2026) — 33 WORKING TODAY!
+
+Top verified drops right now:
+• !SorryForUnitBug — Redeem for Gems 3,000 Gems
+• !Skins — Redeem for Gems 3,000 Gems
+• 1konX — In-game rewards
+• SorryForLeaderboardBug! — Redeem for Trait Crystal 5 Reroll Crystals + Gems 1,000 Gems
+
+Claim all 33 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-reborn/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
@@ -219,6 +147,43 @@ Top verified drops right now:
 • REPRESSED — Stardust 10
 
 Claim all 20 codes step-by-step here 👉 https://dailylootcodes.com/games/doors/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## King Legacy (15 Active) — https://dailylootcodes.com/games/king-legacy/
+**Target:** r/KingLegacy | #KingLegacy | FB Gaming Groups
+### X Post
+```text
+🚨 King Legacy NEW Codes (December 2026)! 15 active rewards verified today (incl. DinoxLive -> Money 100,000).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/king-legacy/
+
+#KingLegacy #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 15 Working King Legacy Codes (Verified Today)
+```markdown
+Compiled and verified all **15 currently active King Legacy promo codes** today:
+
+• DinoxLive — Money 100,000
+• Peodiz — Money 100,000
+• TRADE8SLOTS — Money 100,000
+• 4BVISITS — Gems1 40
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/king-legacy/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 KING LEGACY ACTIVE CODES (December 2026) — 15 WORKING TODAY!
+
+Top verified drops right now:
+• DinoxLive — Money 100,000
+• Peodiz — Money 100,000
+• TRADE8SLOTS — Money 100,000
+• 4BVISITS — Gems1 40
+
+Claim all 15 codes step-by-step here 👉 https://dailylootcodes.com/games/king-legacy/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
@@ -293,5 +258,42 @@ Top verified drops right now:
 • Justyblox — 1 Justyblox Preset Potion
 
 Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/dragon-adventures/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## Anime Last Stand (6 Active) — https://dailylootcodes.com/games/anime-last-stand/
+**Target:** r/AnimeLastStand | #AnimeLastStand | FB Gaming Groups
+### X Post
+```text
+🚨 Anime Last Stand NEW Codes (December 2026)! 6 active rewards verified today (incl. VALENTINEBUGS -> ShardLock 100x Shard Locks).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/anime-last-stand/
+
+#AnimeLastStand #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 6 Working Anime Last Stand Codes (Verified Today)
+```markdown
+Compiled and verified all **6 currently active Anime Last Stand promo codes** today:
+
+• VALENTINEBUGS — ShardLock 100x Shard Locks
+• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
+• Update84! — PremiumShard 25x Premium Shards
+• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/anime-last-stand/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 ANIME LAST STAND ACTIVE CODES (December 2026) — 6 WORKING TODAY!
+
+Top verified drops right now:
+• VALENTINEBUGS — ShardLock 100x Shard Locks
+• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
+• Update84! — PremiumShard 25x Premium Shards
+• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
+
+Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-last-stand/
 (Bookmark it — updates every 3 hours automatically!)
 ```
