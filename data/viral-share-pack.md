@@ -76,6 +76,43 @@ Claim all 15 codes step-by-step here 👉 https://dailylootcodes.com/games/king-
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
+## Reverse: 1999 (12 Active) — https://dailylootcodes.com/games/reverse-1999/
+**Target:** r/Reverse1999 | #Reverse1999 | FB Gaming Groups
+### X Post
+```text
+🚨 Reverse: 1999 NEW Codes (December 2026)! 12 active rewards verified today (incl. 5YRBRF9 -> Dust 19,999 Sharpodonty 19,999 Simple In).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/reverse-1999/
+
+#Reverse1999 #GamingCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 12 Working Reverse: 1999 Codes (Verified Today)
+```markdown
+Compiled and verified all **12 currently active Reverse: 1999 promo codes** today:
+
+• 5YRBRF9 — Dust 19,999 Sharpodonty 19,999 Simple Insight Package 3
+• 1999GIFT — Clear Drop 50 Dust 19,999
+• GachaGaming1999 — Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3
+• Red38 — Clear Drop 30 Jar of Picrasma Candy 1 Dust 20000 Sharpodonty 20000
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/reverse-1999/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 REVERSE: 1999 ACTIVE CODES (December 2026) — 12 WORKING TODAY!
+
+Top verified drops right now:
+• 5YRBRF9 — Dust 19,999 Sharpodonty 19,999 Simple Insight Package 3
+• 1999GIFT — Clear Drop 50 Dust 19,999
+• GachaGaming1999 — Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3
+• Red38 — Clear Drop 30 Jar of Picrasma Candy 1 Dust 20000 Sharpodonty 20000
+
+Claim all 12 codes step-by-step here 👉 https://dailylootcodes.com/games/reverse-1999/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
 ## 99 Nights in the Forest (3 Active) — https://dailylootcodes.com/games/99-nights-in-the-forest/
 **Target:** r/roblox | #99NightsintheForest | FB Gaming Groups
 ### X Post
@@ -219,43 +256,6 @@ Top verified drops right now:
 • talene2022 — 300 Diamonds and 300K Gold
 
 Claim all 12 codes step-by-step here 👉 https://dailylootcodes.com/games/afk-arena/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Reverse: 1999 (11 Active) — https://dailylootcodes.com/games/reverse-1999/
-**Target:** r/Reverse1999 | #Reverse1999 | FB Gaming Groups
-### X Post
-```text
-🚨 Reverse: 1999 NEW Codes (December 2026)! 11 active rewards verified today (incl. 5YRBRF9 -> Dust 19,999 Sharpodonty 19,999 Simple In).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/reverse-1999/
-
-#Reverse1999 #GamingCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 11 Working Reverse: 1999 Codes (Verified Today)
-```markdown
-Compiled and verified all **11 currently active Reverse: 1999 promo codes** today:
-
-• 5YRBRF9 — Dust 19,999 Sharpodonty 19,999 Simple Insight Package 3
-• 1999GIFT — Clear Drop 50 Dust 19,999
-• GachaGaming1999 — Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3
-• MysteryBoxCamelot — Clear Drop 80 Jar of Picrasma Candy 1 Thoughts in Entirety 10 Silver Bullet 1 Wyrmling Skeleton 1 Wilderness Shell 200
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/reverse-1999/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 REVERSE: 1999 ACTIVE CODES (December 2026) — 11 WORKING TODAY!
-
-Top verified drops right now:
-• 5YRBRF9 — Dust 19,999 Sharpodonty 19,999 Simple Insight Package 3
-• 1999GIFT — Clear Drop 50 Dust 19,999
-• GachaGaming1999 — Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3
-• MysteryBoxCamelot — Clear Drop 80 Jar of Picrasma Candy 1 Thoughts in Entirety 10 Silver Bullet 1 Wyrmling Skeleton 1 Wilderness Shell 200
-
-Claim all 11 codes step-by-step here 👉 https://dailylootcodes.com/games/reverse-1999/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
