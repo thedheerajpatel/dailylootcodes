@@ -1377,6 +1377,32 @@ def build_game_pages(db: dict[str, Any]) -> None:
             for r in related
         )
 
+        faq_items = [
+            (
+                f"What are the working {game['name']} codes for {month_year}?",
+                f"There are currently {len(active)} active {game['name']} codes verified as of {vdate} on DailyLootCodes.com. The list is re-checked against developer sources every 3 hours.",
+            ),
+            (
+                f"How do I redeem {game['name']} codes?",
+                " ".join(game["steps"]),
+            ),
+            (
+                f"Are these {game['name']} codes free and safe?",
+                f"Yes. Every code is free and comes from official {game['platform']} announcements or community-maintained code wikis. We never ask for a download, a password or a login, and every redeem button points to the game's official portal.",
+            ),
+            (
+                f"Why is one of the {game['name']} codes not working?",
+                "Most codes expire quickly or have a limited redemption count. Expired codes are moved to the archive on this page, and the active list is rebuilt every 3 hours, so refresh before you redeem and try the newest codes first.",
+            ),
+        ]
+        faq_html = "\n".join(
+            f"""      <details>
+        <summary>{html.escape(q)}</summary>
+        <p>{html.escape(a)}</p>
+      </details>"""
+            for q, a in faq_items
+        )
+
         schema = [
             {
                 "@context": "https://schema.org",
@@ -1402,20 +1428,10 @@ def build_game_pages(db: dict[str, Any]) -> None:
                 "mainEntity": [
                     {
                         "@type": "Question",
-                        "name": f"What are the working {game['name']} codes for {month_year}?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": f"There are currently {len(active)} active {game['name']} codes verified as of {vdate} on DailyLootCodes.com.",
-                        },
-                    },
-                    {
-                        "@type": "Question",
-                        "name": f"How do I redeem {game['name']} codes?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": " ".join(game["steps"]),
-                        },
-                    },
+                        "name": q,
+                        "acceptedAnswer": {"@type": "Answer", "text": a},
+                    }
+                    for q, a in faq_items
                 ],
             },
         ]
@@ -1518,6 +1534,11 @@ def build_game_pages(db: dict[str, Any]) -> None:
         <li><strong>Freshness:</strong> the page is rebuilt every 3 hours with the latest verified status.</li>
         <li><strong>Safety:</strong> no downloads, no login requests, no third-party redeem pages.</li>
       </ul>
+    </section>
+
+    <section class="info-panel" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">{html.escape(game['name'])} Codes FAQ</h2>
+{faq_html}
     </section>
 
     <div id="ad-infeed-banner" class="ad-slot" aria-label="Advertisement"></div>
