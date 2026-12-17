@@ -2243,6 +2243,9 @@ Sitemap: {SITE_URL}/sitemap.xml
 
 /sw.js
   Cache-Control: no-cache
+
+/feed.xml
+  X-Robots-Tag: noindex
 """,
     )
 
