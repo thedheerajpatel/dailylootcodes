@@ -76,11 +76,11 @@ Claim all 17 codes step-by-step here 👉 https://dailylootcodes.com/games/gensh
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
-## Honkai: Star Rail (12 Active) — https://dailylootcodes.com/games/honkai-star-rail/
+## Honkai: Star Rail (10 Active) — https://dailylootcodes.com/games/honkai-star-rail/
 **Target:** r/gachagaming | #HonkaiStarRail | FB Gaming Groups
 ### X Post
 ```text
-🚨 Honkai: Star Rail NEW Codes (December 2026)! 12 active rewards verified today (incl. STARRAILGIFT -> Stellar Jade x100, Traveler's Guide x4, ).
+🚨 Honkai: Star Rail NEW Codes (December 2026)! 10 active rewards verified today (incl. STARRAILGIFT -> Stellar Jade x100, Traveler's Guide x4, ).
 
 Full verified list + 1-tap copy 👇
 https://dailylootcodes.com/games/honkai-star-rail/
@@ -88,9 +88,9 @@ https://dailylootcodes.com/games/honkai-star-rail/
 #HonkaiStarRail #GamingCodes
 ```
 ### Reddit Post
-**Title:** [December 2026] All 12 Working Honkai: Star Rail Codes (Verified Today)
+**Title:** [December 2026] All 10 Working Honkai: Star Rail Codes (Verified Today)
 ```markdown
-Compiled and verified all **12 currently active Honkai: Star Rail promo codes** today:
+Compiled and verified all **10 currently active Honkai: Star Rail promo codes** today:
 
 • STARRAILGIFT — Stellar Jade x100, Traveler's Guide x4, Bottled Soda x5, Credit x50,000
 • 4TKSX77Y58QK — Free items
@@ -101,7 +101,7 @@ Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.co
 ```
 ### Facebook Group / WhatsApp / Discord
 ```text
-🎁 HONKAI: STAR RAIL ACTIVE CODES (December 2026) — 12 WORKING TODAY!
+🎁 HONKAI: STAR RAIL ACTIVE CODES (December 2026) — 10 WORKING TODAY!
 
 Top verified drops right now:
 • STARRAILGIFT — Stellar Jade x100, Traveler's Guide x4, Bottled Soda x5, Credit x50,000
@@ -109,7 +109,7 @@ Top verified drops right now:
 • CREATIONNYMPH — Stellar Jade x60, Fuel x1, Heroic Variable x1
 • OMEGA — Stellar Jade x60, Fuel x1
 
-Claim all 12 codes step-by-step here 👉 https://dailylootcodes.com/games/honkai-star-rail/
+Claim all 10 codes step-by-step here 👉 https://dailylootcodes.com/games/honkai-star-rail/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
