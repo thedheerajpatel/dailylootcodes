@@ -1,6 +1,6 @@
 # DailyLootCodes.com — Automated Game Redeem Code Vault
 
-Live 24×7 automated tracker indexing **317 verified active promo codes** across **33 games** (updated every 3 hours on Cloudflare Pages).
+Live 24×7 automated tracker indexing **320 verified active promo codes** across **33 games** (updated every 3 hours on Cloudflare Pages).
 
 - **Live Portal:** https://dailylootcodes.com/
 - **New Drops Today:** https://dailylootcodes.com/new-codes/
@@ -10,7 +10,7 @@ Live 24×7 automated tracker indexing **317 verified active promo codes** across
 - **2026 Gaming Codes Statistics (Dataset):** https://dailylootcodes.com/gaming-codes-statistics-2026/
 - **RSS / MRSS Feed:** https://dailylootcodes.com/feed.xml
 
-## Tracked Games (December 16, 2026)
+## Tracked Games (December 17, 2026)
 
 | Game | Platform | Active Codes | Live Page |
 | :--- | :--- | :--- | :--- |
@@ -42,7 +42,7 @@ Live 24×7 automated tracker indexing **317 verified active promo codes** across
 | Anime Last Stand | Roblox | 6 active | [https://dailylootcodes.com/games/anime-last-stand/](https://dailylootcodes.com/games/anime-last-stand/) |
 | Ro-Ghoul | Roblox | 2 active | [https://dailylootcodes.com/games/ro-ghoul/](https://dailylootcodes.com/games/ro-ghoul/) |
 | Solo Leveling: ARISE | PC / Android / iOS | 3 active | [https://dailylootcodes.com/games/solo-leveling-arise/](https://dailylootcodes.com/games/solo-leveling-arise/) |
-| Reverse: 1999 | PC / Android / iOS | 12 active | [https://dailylootcodes.com/games/reverse-1999/](https://dailylootcodes.com/games/reverse-1999/) |
+| Reverse: 1999 | PC / Android / iOS | 15 active | [https://dailylootcodes.com/games/reverse-1999/](https://dailylootcodes.com/games/reverse-1999/) |
 | Warframe | PC / Console / iOS | 5 active | [https://dailylootcodes.com/games/warframe/](https://dailylootcodes.com/games/warframe/) |
 | King Legacy | Roblox | 15 active | [https://dailylootcodes.com/games/king-legacy/](https://dailylootcodes.com/games/king-legacy/) |
 | Anime Reborn | Roblox | 33 active | [https://dailylootcodes.com/games/anime-reborn/](https://dailylootcodes.com/games/anime-reborn/) |
