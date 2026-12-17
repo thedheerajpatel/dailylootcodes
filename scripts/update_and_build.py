@@ -981,7 +981,7 @@ def render_head(
 def render_header(depth: int = 0) -> str:
     """Render sticky site header."""
     prefix = "../" * depth
-    home_href = f"{prefix}index.html" if depth else "./"
+    home_href = prefix if depth else "./"
     return f"""<body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header">
@@ -1041,7 +1041,7 @@ def render_claim_dialog() -> str:
 def render_footer(depth: int = 0) -> str:
     """Render site footer and deferred scripts."""
     prefix = "../" * depth
-    home_href = f"{prefix}index.html" if depth else "./"
+    home_href = prefix if depth else "./"
     asset_v = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M")
     year = dt.datetime.now(dt.timezone.utc).year
     return f"""  <footer class="site-footer">
