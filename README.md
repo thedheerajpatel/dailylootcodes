@@ -1,6 +1,6 @@
 # DailyLootCodes.com — Automated Game Redeem Code Vault
 
-Live 24×7 automated tracker indexing **320 verified active promo codes** across **33 games** (updated every 3 hours on Cloudflare Pages).
+Live 24×7 automated tracker indexing **316 verified active promo codes** across **33 games** (updated every 3 hours on Cloudflare Pages).
 
 - **Live Portal:** https://dailylootcodes.com/
 - **New Drops Today:** https://dailylootcodes.com/new-codes/
@@ -22,7 +22,7 @@ Live 24×7 automated tracker indexing **320 verified active promo codes** across
 | Bee Swarm Simulator | Roblox | 13 active | [https://dailylootcodes.com/games/bee-swarm-simulator/](https://dailylootcodes.com/games/bee-swarm-simulator/) |
 | Anime Defenders | Roblox | 31 active | [https://dailylootcodes.com/games/anime-defenders/](https://dailylootcodes.com/games/anime-defenders/) |
 | Genshin Impact | PC / Mobile / Console | 17 active | [https://dailylootcodes.com/games/genshin-impact/](https://dailylootcodes.com/games/genshin-impact/) |
-| Honkai: Star Rail | PC / Mobile / PS5 | 12 active | [https://dailylootcodes.com/games/honkai-star-rail/](https://dailylootcodes.com/games/honkai-star-rail/) |
+| Honkai: Star Rail | PC / Mobile / PS5 | 8 active | [https://dailylootcodes.com/games/honkai-star-rail/](https://dailylootcodes.com/games/honkai-star-rail/) |
 | Zenless Zone Zero | PC / Mobile / PS5 | 7 active | [https://dailylootcodes.com/games/zenless-zone-zero/](https://dailylootcodes.com/games/zenless-zone-zero/) |
 | Wuthering Waves | PC / Mobile / PS5 | 1 active | [https://dailylootcodes.com/games/wuthering-waves/](https://dailylootcodes.com/games/wuthering-waves/) |
 | Cookie Run: Kingdom | Android / iOS / PC | 9 active | [https://dailylootcodes.com/games/cookie-run-kingdom/](https://dailylootcodes.com/games/cookie-run-kingdom/) |
