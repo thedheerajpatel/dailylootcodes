@@ -76,6 +76,43 @@ Claim all 17 codes step-by-step here 👉 https://dailylootcodes.com/games/gensh
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
+## Honkai: Star Rail (12 Active) — https://dailylootcodes.com/games/honkai-star-rail/
+**Target:** r/gachagaming | #HonkaiStarRail | FB Gaming Groups
+### X Post
+```text
+🚨 Honkai: Star Rail NEW Codes (December 2026)! 12 active rewards verified today (incl. STARRAILGIFT -> Stellar Jade x100, Traveler's Guide x4, ).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/honkai-star-rail/
+
+#HonkaiStarRail #GamingCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 12 Working Honkai: Star Rail Codes (Verified Today)
+```markdown
+Compiled and verified all **12 currently active Honkai: Star Rail promo codes** today:
+
+• STARRAILGIFT — Stellar Jade x100, Traveler's Guide x4, Bottled Soda x5, Credit x50,000
+• 4TKSX77Y58QK — Free items
+• CREATIONNYMPH — Stellar Jade x60, Fuel x1, Heroic Variable x1
+• OMEGA — Stellar Jade x60, Fuel x1
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/honkai-star-rail/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 HONKAI: STAR RAIL ACTIVE CODES (December 2026) — 12 WORKING TODAY!
+
+Top verified drops right now:
+• STARRAILGIFT — Stellar Jade x100, Traveler's Guide x4, Bottled Soda x5, Credit x50,000
+• 4TKSX77Y58QK — Free items
+• CREATIONNYMPH — Stellar Jade x60, Fuel x1, Heroic Variable x1
+• OMEGA — Stellar Jade x60, Fuel x1
+
+Claim all 12 codes step-by-step here 👉 https://dailylootcodes.com/games/honkai-star-rail/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
 ## Anime Reborn (33 Active) — https://dailylootcodes.com/games/anime-reborn/
 **Target:** r/AnimeReborn | #AnimeReborn | FB Gaming Groups
 ### X Post
@@ -258,42 +295,5 @@ Top verified drops right now:
 • Justyblox — 1 Justyblox Preset Potion
 
 Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/dragon-adventures/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Anime Last Stand (6 Active) — https://dailylootcodes.com/games/anime-last-stand/
-**Target:** r/AnimeLastStand | #AnimeLastStand | FB Gaming Groups
-### X Post
-```text
-🚨 Anime Last Stand NEW Codes (December 2026)! 6 active rewards verified today (incl. VALENTINEBUGS -> ShardLock 100x Shard Locks).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/anime-last-stand/
-
-#AnimeLastStand #RobloxCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 6 Working Anime Last Stand Codes (Verified Today)
-```markdown
-Compiled and verified all **6 currently active Anime Last Stand promo codes** today:
-
-• VALENTINEBUGS — ShardLock 100x Shard Locks
-• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
-• Update84! — PremiumShard 25x Premium Shards
-• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/anime-last-stand/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 ANIME LAST STAND ACTIVE CODES (December 2026) — 6 WORKING TODAY!
-
-Top verified drops right now:
-• VALENTINEBUGS — ShardLock 100x Shard Locks
-• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
-• Update84! — PremiumShard 25x Premium Shards
-• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
-
-Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-last-stand/
 (Bookmark it — updates every 3 hours automatically!)
 ```
