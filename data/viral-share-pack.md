@@ -39,43 +39,6 @@ Claim all 15 codes step-by-step here 👉 https://dailylootcodes.com/games/rever
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
-## Genshin Impact (17 Active) — https://dailylootcodes.com/games/genshin-impact/
-**Target:** r/gachagaming | #GenshinImpact | FB Gaming Groups
-### X Post
-```text
-🚨 Genshin Impact NEW Codes (December 2026)! 17 active rewards verified today (incl. PJ2KEBRAYSRM -> Primogem ×60, Adventurer's Experience ×5).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/genshin-impact/
-
-#GenshinImpact #GamingCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 17 Working Genshin Impact Codes (Verified Today)
-```markdown
-Compiled and verified all **17 currently active Genshin Impact promo codes** today:
-
-• PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
-• QYJWQVRI39BE — Primogem ×60, Adventurer's Experience ×5
-• QYJW21ZVV5Z8 — Primogem ×60, Adventurer's Experience ×5
-• QYJW92K1DS3X — Primogem ×60, Adventurer's Experience ×5
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/genshin-impact/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 GENSHIN IMPACT ACTIVE CODES (December 2026) — 17 WORKING TODAY!
-
-Top verified drops right now:
-• PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
-• QYJWQVRI39BE — Primogem ×60, Adventurer's Experience ×5
-• QYJW21ZVV5Z8 — Primogem ×60, Adventurer's Experience ×5
-• QYJW92K1DS3X — Primogem ×60, Adventurer's Experience ×5
-
-Claim all 17 codes step-by-step here 👉 https://dailylootcodes.com/games/genshin-impact/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
 ## Honkai: Star Rail (10 Active) — https://dailylootcodes.com/games/honkai-star-rail/
 **Target:** r/gachagaming | #HonkaiStarRail | FB Gaming Groups
 ### X Post
@@ -295,5 +258,42 @@ Top verified drops right now:
 • Justyblox — 1 Justyblox Preset Potion
 
 Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/dragon-adventures/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## Anime Last Stand (6 Active) — https://dailylootcodes.com/games/anime-last-stand/
+**Target:** r/AnimeLastStand | #AnimeLastStand | FB Gaming Groups
+### X Post
+```text
+🚨 Anime Last Stand NEW Codes (December 2026)! 6 active rewards verified today (incl. VALENTINEBUGS -> ShardLock 100x Shard Locks).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/anime-last-stand/
+
+#AnimeLastStand #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 6 Working Anime Last Stand Codes (Verified Today)
+```markdown
+Compiled and verified all **6 currently active Anime Last Stand promo codes** today:
+
+• VALENTINEBUGS — ShardLock 100x Shard Locks
+• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
+• Update84! — PremiumShard 25x Premium Shards
+• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/anime-last-stand/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 ANIME LAST STAND ACTIVE CODES (December 2026) — 6 WORKING TODAY!
+
+Top verified drops right now:
+• VALENTINEBUGS — ShardLock 100x Shard Locks
+• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
+• Update84! — PremiumShard 25x Premium Shards
+• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
+
+Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-last-stand/
 (Bookmark it — updates every 3 hours automatically!)
 ```
