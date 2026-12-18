@@ -2,43 +2,6 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
-## Reverse: 1999 (15 Active) — https://dailylootcodes.com/games/reverse-1999/
-**Target:** r/Reverse1999 | #Reverse1999 | FB Gaming Groups
-### X Post
-```text
-🚨 Reverse: 1999 NEW Codes (December 2026)! 15 active rewards verified today (incl. 5YRBRF9 -> Dust 19,999 Sharpodonty 19,999 Simple In).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/reverse-1999/
-
-#Reverse1999 #GamingCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 15 Working Reverse: 1999 Codes (Verified Today)
-```markdown
-Compiled and verified all **15 currently active Reverse: 1999 promo codes** today:
-
-• 5YRBRF9 — Dust 19,999 Sharpodonty 19,999 Simple Insight Package 3
-• 1999GIFT — Clear Drop 50 Dust 19,999
-• GachaGaming1999 — Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3
-• TempestWitch — Jar of Picrasma Candy 1 Simple Insight Casket 1 MF Polarization 1 Sharpodonty 10000
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/reverse-1999/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 REVERSE: 1999 ACTIVE CODES (December 2026) — 15 WORKING TODAY!
-
-Top verified drops right now:
-• 5YRBRF9 — Dust 19,999 Sharpodonty 19,999 Simple Insight Package 3
-• 1999GIFT — Clear Drop 50 Dust 19,999
-• GachaGaming1999 — Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3
-• TempestWitch — Jar of Picrasma Candy 1 Simple Insight Casket 1 MF Polarization 1 Sharpodonty 10000
-
-Claim all 15 codes step-by-step here 👉 https://dailylootcodes.com/games/reverse-1999/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
 ## Honkai: Star Rail (10 Active) — https://dailylootcodes.com/games/honkai-star-rail/
 **Target:** r/gachagaming | #HonkaiStarRail | FB Gaming Groups
 ### X Post
@@ -147,6 +110,43 @@ Top verified drops right now:
 • REPRESSED — Stardust 10
 
 Claim all 20 codes step-by-step here 👉 https://dailylootcodes.com/games/doors/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## Reverse: 1999 (15 Active) — https://dailylootcodes.com/games/reverse-1999/
+**Target:** r/Reverse1999 | #Reverse1999 | FB Gaming Groups
+### X Post
+```text
+🚨 Reverse: 1999 NEW Codes (December 2026)! 15 active rewards verified today (incl. 5YRBRF9 -> Dust 19,999 Sharpodonty 19,999 Simple In).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/reverse-1999/
+
+#Reverse1999 #GamingCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 15 Working Reverse: 1999 Codes (Verified Today)
+```markdown
+Compiled and verified all **15 currently active Reverse: 1999 promo codes** today:
+
+• 5YRBRF9 — Dust 19,999 Sharpodonty 19,999 Simple Insight Package 3
+• 1999GIFT — Clear Drop 50 Dust 19,999
+• GachaGaming1999 — Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3
+• TempestWitch — Jar of Picrasma Candy 1 Simple Insight Casket 1 MF Polarization 1 Sharpodonty 10000
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/reverse-1999/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 REVERSE: 1999 ACTIVE CODES (December 2026) — 15 WORKING TODAY!
+
+Top verified drops right now:
+• 5YRBRF9 — Dust 19,999 Sharpodonty 19,999 Simple Insight Package 3
+• 1999GIFT — Clear Drop 50 Dust 19,999
+• GachaGaming1999 — Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3
+• TempestWitch — Jar of Picrasma Candy 1 Simple Insight Casket 1 MF Polarization 1 Sharpodonty 10000
+
+Claim all 15 codes step-by-step here 👉 https://dailylootcodes.com/games/reverse-1999/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
