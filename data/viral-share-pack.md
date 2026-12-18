@@ -2,40 +2,40 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
-## Honkai: Star Rail (10 Active) — https://dailylootcodes.com/games/honkai-star-rail/
-**Target:** r/gachagaming | #HonkaiStarRail | FB Gaming Groups
+## Reverse: 1999 (16 Active) — https://dailylootcodes.com/games/reverse-1999/
+**Target:** r/Reverse1999 | #Reverse1999 | FB Gaming Groups
 ### X Post
 ```text
-🚨 Honkai: Star Rail NEW Codes (December 2026)! 10 active rewards verified today (incl. STARRAILGIFT -> Stellar Jade x100, Traveler's Guide x4, ).
+🚨 Reverse: 1999 NEW Codes (December 2026)! 16 active rewards verified today (incl. 5YRBRF9 -> Dust 19,999 Sharpodonty 19,999 Simple In).
 
 Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/honkai-star-rail/
+https://dailylootcodes.com/games/reverse-1999/
 
-#HonkaiStarRail #GamingCodes
+#Reverse1999 #GamingCodes
 ```
 ### Reddit Post
-**Title:** [December 2026] All 10 Working Honkai: Star Rail Codes (Verified Today)
+**Title:** [December 2026] All 16 Working Reverse: 1999 Codes (Verified Today)
 ```markdown
-Compiled and verified all **10 currently active Honkai: Star Rail promo codes** today:
+Compiled and verified all **16 currently active Reverse: 1999 promo codes** today:
 
-• STARRAILGIFT — Stellar Jade x100, Traveler's Guide x4, Bottled Soda x5, Credit x50,000
-• 4TKSX77Y58QK — Free items
-• CREATIONNYMPH — Stellar Jade x60, Fuel x1, Heroic Variable x1
-• OMEGA — Stellar Jade x60, Fuel x1
+• 5YRBRF9 — Dust 19,999 Sharpodonty 19,999 Simple Insight Package 3
+• 1999GIFT — Clear Drop 50 Dust 19,999
+• GachaGaming1999 — Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3
+• LegendoftheGrail — Clear Drop 30 Simple Insight Package 2 Enlighten III 3 Sharpodonty 20000
 
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/honkai-star-rail/
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/reverse-1999/
 ```
 ### Facebook Group / WhatsApp / Discord
 ```text
-🎁 HONKAI: STAR RAIL ACTIVE CODES (December 2026) — 10 WORKING TODAY!
+🎁 REVERSE: 1999 ACTIVE CODES (December 2026) — 16 WORKING TODAY!
 
 Top verified drops right now:
-• STARRAILGIFT — Stellar Jade x100, Traveler's Guide x4, Bottled Soda x5, Credit x50,000
-• 4TKSX77Y58QK — Free items
-• CREATIONNYMPH — Stellar Jade x60, Fuel x1, Heroic Variable x1
-• OMEGA — Stellar Jade x60, Fuel x1
+• 5YRBRF9 — Dust 19,999 Sharpodonty 19,999 Simple Insight Package 3
+• 1999GIFT — Clear Drop 50 Dust 19,999
+• GachaGaming1999 — Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3
+• LegendoftheGrail — Clear Drop 30 Simple Insight Package 2 Enlighten III 3 Sharpodonty 20000
 
-Claim all 10 codes step-by-step here 👉 https://dailylootcodes.com/games/honkai-star-rail/
+Claim all 16 codes step-by-step here 👉 https://dailylootcodes.com/games/reverse-1999/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
@@ -110,43 +110,6 @@ Top verified drops right now:
 • REPRESSED — Stardust 10
 
 Claim all 20 codes step-by-step here 👉 https://dailylootcodes.com/games/doors/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Reverse: 1999 (15 Active) — https://dailylootcodes.com/games/reverse-1999/
-**Target:** r/Reverse1999 | #Reverse1999 | FB Gaming Groups
-### X Post
-```text
-🚨 Reverse: 1999 NEW Codes (December 2026)! 15 active rewards verified today (incl. 5YRBRF9 -> Dust 19,999 Sharpodonty 19,999 Simple In).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/reverse-1999/
-
-#Reverse1999 #GamingCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 15 Working Reverse: 1999 Codes (Verified Today)
-```markdown
-Compiled and verified all **15 currently active Reverse: 1999 promo codes** today:
-
-• 5YRBRF9 — Dust 19,999 Sharpodonty 19,999 Simple Insight Package 3
-• 1999GIFT — Clear Drop 50 Dust 19,999
-• GachaGaming1999 — Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3
-• TempestWitch — Jar of Picrasma Candy 1 Simple Insight Casket 1 MF Polarization 1 Sharpodonty 10000
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/reverse-1999/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 REVERSE: 1999 ACTIVE CODES (December 2026) — 15 WORKING TODAY!
-
-Top verified drops right now:
-• 5YRBRF9 — Dust 19,999 Sharpodonty 19,999 Simple Insight Package 3
-• 1999GIFT — Clear Drop 50 Dust 19,999
-• GachaGaming1999 — Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3
-• TempestWitch — Jar of Picrasma Candy 1 Simple Insight Casket 1 MF Polarization 1 Sharpodonty 10000
-
-Claim all 15 codes step-by-step here 👉 https://dailylootcodes.com/games/reverse-1999/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
@@ -295,5 +258,42 @@ Top verified drops right now:
 • THETIMEISNEAR — RerollShard-CB 400x Technique Shards
 
 Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-last-stand/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## Warframe (5 Active) — https://dailylootcodes.com/games/warframe/
+**Target:** r/Warframe | #Warframe | FB Gaming Groups
+### X Post
+```text
+🚨 Warframe NEW Codes (December 2026)! 5 active rewards verified today (incl. Golden -> Adds Golden Parvos Glyph).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/warframe/
+
+#Warframe #GamingCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 5 Working Warframe Codes (Verified Today)
+```markdown
+Compiled and verified all **5 currently active Warframe promo codes** today:
+
+• Golden — Adds Golden Parvos Glyph
+• 1999-VOICEPLAY — Adds Big Bytes Pizza Glyph
+• 1999-QUINCY — Adds Party CD Glyph
+• WF-Ironmouse — Adds Awlspan Syandanna, Ghost Kuaka Floof, Daybreak Palette
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/warframe/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 WARFRAME ACTIVE CODES (December 2026) — 5 WORKING TODAY!
+
+Top verified drops right now:
+• Golden — Adds Golden Parvos Glyph
+• 1999-VOICEPLAY — Adds Big Bytes Pizza Glyph
+• 1999-QUINCY — Adds Party CD Glyph
+• WF-Ironmouse — Adds Awlspan Syandanna, Ghost Kuaka Floof, Daybreak Palette
+
+Claim all 5 codes step-by-step here 👉 https://dailylootcodes.com/games/warframe/
 (Bookmark it — updates every 3 hours automatically!)
 ```
