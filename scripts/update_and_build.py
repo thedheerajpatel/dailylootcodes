@@ -1073,6 +1073,8 @@ def render_footer(depth: int = 0) -> str:
           <li><a href="{prefix}terms/">Terms</a></li>
           <li><a href="{prefix}sitemap.xml">Sitemap</a></li>
           <li><a href="{SITE_URL}/feed.xml">RSS Feed</a></li>
+          <li><a href="https://t.me/DailyLootCodesHQ" target="_blank" rel="noopener noreferrer">Telegram Alerts</a></li>
+          <li><a href="https://discord.gg/uR5xZmCSb" target="_blank" rel="noopener noreferrer">Discord Server</a></li>
         </ul>
       </nav>
     </div>

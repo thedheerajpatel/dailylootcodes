@@ -641,6 +641,8 @@ def main() -> None:
     posted = state.setdefault("posted_hashes", {})
     telegraph_hashes = state.setdefault("telegraph_hashes", {})
     mastodon_hashes = state.setdefault("mastodon_hashes", {})
+    telegram_hashes = state.setdefault("telegram_hashes", {})
+    discord_hashes = state.setdefault("discord_hashes", {})
 
     pin_token = os.environ.get("PINTEREST_ACCESS_TOKEN", "").strip()
     pin_board = os.environ.get("PINTEREST_BOARD_ID", "").strip()
@@ -662,6 +664,8 @@ def main() -> None:
     sent_per_run = 0
     telegraph_sent = 0
     mastodon_sent = 0
+    telegram_sent = 0
+    discord_sent = 0
     mastodon_disabled = False
     for slug, gdata in db.get("games", {}).items():
         if not gdata.get("active"):
@@ -674,13 +678,19 @@ def main() -> None:
                 any_sent = post_pinterest(slug, gdata, pin_token, pin_board) or any_sent
             if bsky_handle and bsky_pass:
                 any_sent = post_bluesky(slug, gdata, bsky_handle, bsky_pass) or any_sent
-            if discord_url:
-                any_sent = post_discord(slug, gdata, discord_url) or any_sent
-            if tg_token and tg_chat_id:
-                any_sent = post_telegram(slug, gdata, tg_token, tg_chat_id) or any_sent
             if any_sent:
                 posted[slug] = sig
                 sent_per_run += 1
+
+        if discord_url and discord_hashes.get(slug) != sig and discord_sent < 2:
+            if post_discord(slug, gdata, discord_url):
+                discord_hashes[slug] = sig
+                discord_sent += 1
+
+        if tg_token and tg_chat_id and telegram_hashes.get(slug) != sig and telegram_sent < 2:
+            if post_telegram(slug, gdata, tg_token, tg_chat_id):
+                telegram_hashes[slug] = sig
+                telegram_sent += 1
 
         if telegraph_token and telegraph_hashes.get(slug) != sig and telegraph_sent < 3:
             t_url = post_telegraph(slug, gdata, telegraph_token)
