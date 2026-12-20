@@ -2,43 +2,6 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
-## Genshin Impact (19 Active) — https://dailylootcodes.com/games/genshin-impact/
-**Target:** r/gachagaming | #GenshinImpact | FB Gaming Groups
-### X Post
-```text
-🚨 Genshin Impact NEW Codes (December 2026)! 19 active rewards verified today (incl. PJ2KEBRAYSRM -> Primogem ×60, Adventurer's Experience ×5).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/genshin-impact/
-
-#GenshinImpact #GamingCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 19 Working Genshin Impact Codes (Verified Today)
-```markdown
-Compiled and verified all **19 currently active Genshin Impact promo codes** today:
-
-• PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
-• QYJWQVRI39BE — Primogem ×60, Adventurer's Experience ×5
-• QYJW21ZVV5Z8 — Primogem ×60, Adventurer's Experience ×5
-• QYJW92K1DS3X — Primogem ×60, Adventurer's Experience ×5
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/genshin-impact/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 GENSHIN IMPACT ACTIVE CODES (December 2026) — 19 WORKING TODAY!
-
-Top verified drops right now:
-• PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
-• QYJWQVRI39BE — Primogem ×60, Adventurer's Experience ×5
-• QYJW21ZVV5Z8 — Primogem ×60, Adventurer's Experience ×5
-• QYJW92K1DS3X — Primogem ×60, Adventurer's Experience ×5
-
-Claim all 19 codes step-by-step here 👉 https://dailylootcodes.com/games/genshin-impact/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
 ## Anime Reborn (33 Active) — https://dailylootcodes.com/games/anime-reborn/
 **Target:** r/AnimeReborn | #AnimeReborn | FB Gaming Groups
 ### X Post
@@ -295,5 +258,42 @@ Top verified drops right now:
 • THETIMEISNEAR — RerollShard-CB 400x Technique Shards
 
 Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-last-stand/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## Warframe (5 Active) — https://dailylootcodes.com/games/warframe/
+**Target:** r/Warframe | #Warframe | FB Gaming Groups
+### X Post
+```text
+🚨 Warframe NEW Codes (December 2026)! 5 active rewards verified today (incl. Golden -> Adds Golden Parvos Glyph).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/warframe/
+
+#Warframe #GamingCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 5 Working Warframe Codes (Verified Today)
+```markdown
+Compiled and verified all **5 currently active Warframe promo codes** today:
+
+• Golden — Adds Golden Parvos Glyph
+• 1999-VOICEPLAY — Adds Big Bytes Pizza Glyph
+• 1999-QUINCY — Adds Party CD Glyph
+• WF-Ironmouse — Adds Awlspan Syandanna, Ghost Kuaka Floof, Daybreak Palette
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/warframe/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 WARFRAME ACTIVE CODES (December 2026) — 5 WORKING TODAY!
+
+Top verified drops right now:
+• Golden — Adds Golden Parvos Glyph
+• 1999-VOICEPLAY — Adds Big Bytes Pizza Glyph
+• 1999-QUINCY — Adds Party CD Glyph
+• WF-Ironmouse — Adds Awlspan Syandanna, Ghost Kuaka Floof, Daybreak Palette
+
+Claim all 5 codes step-by-step here 👉 https://dailylootcodes.com/games/warframe/
 (Bookmark it — updates every 3 hours automatically!)
 ```
