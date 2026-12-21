@@ -2,6 +2,43 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
+## Honkai Impact 3rd (9 Active) — https://dailylootcodes.com/games/honkai-impact-3rd/
+**Target:** r/gachagaming | #HonkaiImpact3rd | FB Gaming Groups
+### X Post
+```text
+🚨 Honkai Impact 3rd NEW Codes (December 2026)! 9 active rewards verified today (incl. JQSMMXE5TO -> Griseo's Birthday Event).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/honkai-impact-3rd/
+
+#HonkaiImpact3rd #GamingCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 9 Working Honkai Impact 3rd Codes (Verified Today)
+```markdown
+Compiled and verified all **9 currently active Honkai Impact 3rd promo codes** today:
+
+• JQSMMXE5TO — Griseo's Birthday Event
+• SEEYOU2027 — 📝 Time Together: Year-End Messages
+• N61QCLK6JK — Kiana's Birthday Event
+• L3SRL2HW5K — Susannah's Birthday Event
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/honkai-impact-3rd/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 HONKAI IMPACT 3RD ACTIVE CODES (December 2026) — 9 WORKING TODAY!
+
+Top verified drops right now:
+• JQSMMXE5TO — Griseo's Birthday Event
+• SEEYOU2027 — 📝 Time Together: Year-End Messages
+• N61QCLK6JK — Kiana's Birthday Event
+• L3SRL2HW5K — Susannah's Birthday Event
+
+Claim all 9 codes step-by-step here 👉 https://dailylootcodes.com/games/honkai-impact-3rd/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
 ## Anime Reborn (33 Active) — https://dailylootcodes.com/games/anime-reborn/
 **Target:** r/AnimeReborn | #AnimeReborn | FB Gaming Groups
 ### X Post
@@ -258,42 +295,5 @@ Top verified drops right now:
 • THETIMEISNEAR — RerollShard-CB 400x Technique Shards
 
 Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-last-stand/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Warframe (5 Active) — https://dailylootcodes.com/games/warframe/
-**Target:** r/Warframe | #Warframe | FB Gaming Groups
-### X Post
-```text
-🚨 Warframe NEW Codes (December 2026)! 5 active rewards verified today (incl. Golden -> Adds Golden Parvos Glyph).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/warframe/
-
-#Warframe #GamingCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 5 Working Warframe Codes (Verified Today)
-```markdown
-Compiled and verified all **5 currently active Warframe promo codes** today:
-
-• Golden — Adds Golden Parvos Glyph
-• 1999-VOICEPLAY — Adds Big Bytes Pizza Glyph
-• 1999-QUINCY — Adds Party CD Glyph
-• WF-Ironmouse — Adds Awlspan Syandanna, Ghost Kuaka Floof, Daybreak Palette
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/warframe/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 WARFRAME ACTIVE CODES (December 2026) — 5 WORKING TODAY!
-
-Top verified drops right now:
-• Golden — Adds Golden Parvos Glyph
-• 1999-VOICEPLAY — Adds Big Bytes Pizza Glyph
-• 1999-QUINCY — Adds Party CD Glyph
-• WF-Ironmouse — Adds Awlspan Syandanna, Ghost Kuaka Floof, Daybreak Palette
-
-Claim all 5 codes step-by-step here 👉 https://dailylootcodes.com/games/warframe/
 (Bookmark it — updates every 3 hours automatically!)
 ```
