@@ -80,14 +80,16 @@
   },
   "last_telegraph_ts": 1797792214,
   "telegraph_digest_url": "https://telegra.ph/DailyLootCodes-Verified-Vault--321-Active-Codes-Dec-20-2026-12-20",
-  "last_bluesky_digest_ts": 1797749070,
+  "last_bluesky_digest_ts": 1797837117,
   "telegram_hashes": {
     "blox-fruits": "962ab12a5954429f",
     "dress-to-impress": "86813dd8714006d5",
     "fisch": "39b445055a410e1c",
     "anime-vanguards": "a9ba09accc315121",
     "blue-lock-rivals": "9e46e6d9b27a4765",
-    "bee-swarm-simulator": "60e7814c61082b23"
+    "bee-swarm-simulator": "60e7814c61082b23",
+    "anime-defenders": "e78561cba1f35211",
+    "genshin-impact": "525a7ab31568ef69"
   },
   "discord_hashes": {
     "blox-fruits": "962ab12a5954429f",
@@ -95,6 +97,8 @@
     "fisch": "39b445055a410e1c",
     "anime-vanguards": "a9ba09accc315121",
     "blue-lock-rivals": "9e46e6d9b27a4765",
-    "bee-swarm-simulator": "60e7814c61082b23"
+    "bee-swarm-simulator": "60e7814c61082b23",
+    "anime-defenders": "e78561cba1f35211",
+    "genshin-impact": "525a7ab31568ef69"
   }
 }
