@@ -107,40 +107,40 @@ Claim all 2 codes step-by-step here 👉 https://dailylootcodes.com/games/infini
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
-## Honkai Impact 3rd (9 Active) — https://dailylootcodes.com/games/honkai-impact-3rd/
-**Target:** r/gachagaming | #HonkaiImpact3rd | FB Gaming Groups
+## Genshin Impact (19 Active) — https://dailylootcodes.com/games/genshin-impact/
+**Target:** r/gachagaming | #GenshinImpact | FB Gaming Groups
 ### X Post
 ```text
-🚨 Honkai Impact 3rd NEW Codes (December 2026)! 9 active rewards verified today (incl. JQSMMXE5TO -> Griseo's Birthday Event).
+🚨 Genshin Impact NEW Codes (December 2026)! 19 active rewards verified today (incl. PJ2KEBRAYSRM -> Primogem ×60, Adventurer's Experience ×5).
 
 Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/honkai-impact-3rd/
+https://dailylootcodes.com/games/genshin-impact/
 
-#HonkaiImpact3rd #GamingCodes
+#GenshinImpact #GamingCodes
 ```
 ### Reddit Post
-**Title:** [December 2026] All 9 Working Honkai Impact 3rd Codes (Verified Today)
+**Title:** [December 2026] All 19 Working Genshin Impact Codes (Verified Today)
 ```markdown
-Compiled and verified all **9 currently active Honkai Impact 3rd promo codes** today:
+Compiled and verified all **19 currently active Genshin Impact promo codes** today:
 
-• JQSMMXE5TO — Griseo's Birthday Event
-• SEEYOU2027 — 📝 Time Together: Year-End Messages
-• N61QCLK6JK — Kiana's Birthday Event
-• L3SRL2HW5K — Susannah's Birthday Event
+• PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
+• QYJWQVRI39BE — Primogem ×60, Adventurer's Experience ×5
+• QYJW21ZVV5Z8 — Primogem ×60, Adventurer's Experience ×5
+• QYJW92K1DS3X — Primogem ×60, Adventurer's Experience ×5
 
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/honkai-impact-3rd/
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/genshin-impact/
 ```
 ### Facebook Group / WhatsApp / Discord
 ```text
-🎁 HONKAI IMPACT 3RD ACTIVE CODES (December 2026) — 9 WORKING TODAY!
+🎁 GENSHIN IMPACT ACTIVE CODES (December 2026) — 19 WORKING TODAY!
 
 Top verified drops right now:
-• JQSMMXE5TO — Griseo's Birthday Event
-• SEEYOU2027 — 📝 Time Together: Year-End Messages
-• N61QCLK6JK — Kiana's Birthday Event
-• L3SRL2HW5K — Susannah's Birthday Event
+• PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
+• QYJWQVRI39BE — Primogem ×60, Adventurer's Experience ×5
+• QYJW21ZVV5Z8 — Primogem ×60, Adventurer's Experience ×5
+• QYJW92K1DS3X — Primogem ×60, Adventurer's Experience ×5
 
-Claim all 9 codes step-by-step here 👉 https://dailylootcodes.com/games/honkai-impact-3rd/
+Claim all 19 codes step-by-step here 👉 https://dailylootcodes.com/games/genshin-impact/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
