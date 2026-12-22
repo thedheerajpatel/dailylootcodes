@@ -2,6 +2,111 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
+## King Legacy (16 Active) — https://dailylootcodes.com/games/king-legacy/
+**Target:** r/KingLegacy | #KingLegacy | FB Gaming Groups
+### X Post
+```text
+🚨 King Legacy NEW Codes (December 2026)! 16 active rewards verified today (incl. DinoxLive -> Money 100,000).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/king-legacy/
+
+#KingLegacy #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 16 Working King Legacy Codes (Verified Today)
+```markdown
+Compiled and verified all **16 currently active King Legacy promo codes** today:
+
+• DinoxLive — Money 100,000
+• Peodiz — Money 100,000
+• TRADE8SLOTS — Money 100,000
+• 4BVISITS — Gems1 40
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/king-legacy/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 KING LEGACY ACTIVE CODES (December 2026) — 16 WORKING TODAY!
+
+Top verified drops right now:
+• DinoxLive — Money 100,000
+• Peodiz — Money 100,000
+• TRADE8SLOTS — Money 100,000
+• 4BVISITS — Gems1 40
+
+Claim all 16 codes step-by-step here 👉 https://dailylootcodes.com/games/king-legacy/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## Pressure (3 Active) — https://dailylootcodes.com/games/pressure/
+**Target:** r/PressureRoblox | #Pressure | FB Gaming Groups
+### X Post
+```text
+🚨 Pressure NEW Codes (December 2026)! 3 active rewards verified today (incl. ModifiersAndMovies -> 2,500 Kroner).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/pressure/
+
+#Pressure #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 3 Working Pressure Codes (Verified Today)
+```markdown
+Compiled and verified all **3 currently active Pressure promo codes** today:
+
+• ModifiersAndMovies — 2,500 Kroner
+• wawa — 1 Ferryman's Quarter Ferryman Token
+• Gullible — 300 Kroner
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/pressure/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 PRESSURE ACTIVE CODES (December 2026) — 3 WORKING TODAY!
+
+Top verified drops right now:
+• ModifiersAndMovies — 2,500 Kroner
+• wawa — 1 Ferryman's Quarter Ferryman Token
+• Gullible — 300 Kroner
+
+Claim all 3 codes step-by-step here 👉 https://dailylootcodes.com/games/pressure/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## Infinity Nikki (2 Active) — https://dailylootcodes.com/games/infinity-nikki/
+**Target:** r/InfinityNikki | #InfinityNikki | FB Gaming Groups
+### X Post
+```text
+🚨 Infinity Nikki NEW Codes (December 2026)! 2 active rewards verified today (incl. EYESONTHEGOLDENFEAST -> Flavorful Moments).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/infinity-nikki/
+
+#InfinityNikki #GamingCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 2 Working Infinity Nikki Codes (Verified Today)
+```markdown
+Compiled and verified all **2 currently active Infinity Nikki promo codes** today:
+
+• EYESONTHEGOLDENFEAST — Flavorful Moments
+• MOMOWISHESNIKKILISTENS — Diamond 200 Diamond Bling 20K Bling
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/infinity-nikki/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 INFINITY NIKKI ACTIVE CODES (December 2026) — 2 WORKING TODAY!
+
+Top verified drops right now:
+• EYESONTHEGOLDENFEAST — Flavorful Moments
+• MOMOWISHESNIKKILISTENS — Diamond 200 Diamond Bling 20K Bling
+
+Claim all 2 codes step-by-step here 👉 https://dailylootcodes.com/games/infinity-nikki/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
 ## Honkai Impact 3rd (9 Active) — https://dailylootcodes.com/games/honkai-impact-3rd/
 **Target:** r/gachagaming | #HonkaiImpact3rd | FB Gaming Groups
 ### X Post
@@ -150,43 +255,6 @@ Claim all 16 codes step-by-step here 👉 https://dailylootcodes.com/games/rever
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
-## King Legacy (15 Active) — https://dailylootcodes.com/games/king-legacy/
-**Target:** r/KingLegacy | #KingLegacy | FB Gaming Groups
-### X Post
-```text
-🚨 King Legacy NEW Codes (December 2026)! 15 active rewards verified today (incl. DinoxLive -> Money 100,000).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/king-legacy/
-
-#KingLegacy #RobloxCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 15 Working King Legacy Codes (Verified Today)
-```markdown
-Compiled and verified all **15 currently active King Legacy promo codes** today:
-
-• DinoxLive — Money 100,000
-• Peodiz — Money 100,000
-• TRADE8SLOTS — Money 100,000
-• 4BVISITS — Gems1 40
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/king-legacy/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 KING LEGACY ACTIVE CODES (December 2026) — 15 WORKING TODAY!
-
-Top verified drops right now:
-• DinoxLive — Money 100,000
-• Peodiz — Money 100,000
-• TRADE8SLOTS — Money 100,000
-• 4BVISITS — Gems1 40
-
-Claim all 15 codes step-by-step here 👉 https://dailylootcodes.com/games/king-legacy/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
 ## AFK Arena (12 Active) — https://dailylootcodes.com/games/afk-arena/
 **Target:** r/afkarena | #AFKArena | FB Gaming Groups
 ### X Post
@@ -203,7 +271,7 @@ https://dailylootcodes.com/games/afk-arena/
 ```markdown
 Compiled and verified all **12 currently active AFK Arena promo codes** today:
 
-• misevj66yi — 60 Rare Hero Soulstones , 500 Diamonds , & 5 Common Hero Scrolls
+• misevj66yi — 60 Rare Hero Soulstones , 500 Diamonds , 5 Common Hero Scrolls
 • afk888 — 300 Diamonds , 20,000 Gold , and 100 Hero's Essence
 • uf4shqjngq — 30 Common Hero Scrolls
 • talene2022 — 300 Diamonds and 300K Gold
@@ -215,85 +283,11 @@ Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.co
 🎁 AFK ARENA ACTIVE CODES (December 2026) — 12 WORKING TODAY!
 
 Top verified drops right now:
-• misevj66yi — 60 Rare Hero Soulstones , 500 Diamonds , & 5 Common Hero Scrolls
+• misevj66yi — 60 Rare Hero Soulstones , 500 Diamonds , 5 Common Hero Scrolls
 • afk888 — 300 Diamonds , 20,000 Gold , and 100 Hero's Essence
 • uf4shqjngq — 30 Common Hero Scrolls
 • talene2022 — 300 Diamonds and 300K Gold
 
 Claim all 12 codes step-by-step here 👉 https://dailylootcodes.com/games/afk-arena/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Dragon Adventures (6 Active) — https://dailylootcodes.com/games/dragon-adventures/
-**Target:** r/DragonAdventures | #DragonAdventures | FB Gaming Groups
-### X Post
-```text
-🚨 Dragon Adventures NEW Codes (December 2026)! 6 active rewards verified today (incl. AESubRealm -> 1 Subrealm Preset Potion).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/dragon-adventures/
-
-#DragonAdventures #RobloxCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 6 Working Dragon Adventures Codes (Verified Today)
-```markdown
-Compiled and verified all **6 currently active Dragon Adventures promo codes** today:
-
-• AESubRealm — 1 Subrealm Preset Potion
-• Fluffy — 1 FluffyTSG Preset Potion
-• Galifran — 1 Galifran Preset Potion
-• Justyblox — 1 Justyblox Preset Potion
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/dragon-adventures/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 DRAGON ADVENTURES ACTIVE CODES (December 2026) — 6 WORKING TODAY!
-
-Top verified drops right now:
-• AESubRealm — 1 Subrealm Preset Potion
-• Fluffy — 1 FluffyTSG Preset Potion
-• Galifran — 1 Galifran Preset Potion
-• Justyblox — 1 Justyblox Preset Potion
-
-Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/dragon-adventures/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Anime Last Stand (6 Active) — https://dailylootcodes.com/games/anime-last-stand/
-**Target:** r/AnimeLastStand | #AnimeLastStand | FB Gaming Groups
-### X Post
-```text
-🚨 Anime Last Stand NEW Codes (December 2026)! 6 active rewards verified today (incl. VALENTINEBUGS -> ShardLock 100x Shard Locks).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/anime-last-stand/
-
-#AnimeLastStand #RobloxCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 6 Working Anime Last Stand Codes (Verified Today)
-```markdown
-Compiled and verified all **6 currently active Anime Last Stand promo codes** today:
-
-• VALENTINEBUGS — ShardLock 100x Shard Locks
-• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
-• Update84! — PremiumShard 25x Premium Shards
-• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/anime-last-stand/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 ANIME LAST STAND ACTIVE CODES (December 2026) — 6 WORKING TODAY!
-
-Top verified drops right now:
-• VALENTINEBUGS — ShardLock 100x Shard Locks
-• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
-• Update84! — PremiumShard 25x Premium Shards
-• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
-
-Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-last-stand/
 (Bookmark it — updates every 3 hours automatically!)
 ```

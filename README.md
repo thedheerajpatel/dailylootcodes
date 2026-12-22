@@ -1,6 +1,6 @@
 # DailyLootCodes.com — Automated Game Redeem Code Vault
 
-Live 24×7 automated tracker indexing **322 verified active promo codes** across **33 games** (updated every 3 hours on Cloudflare Pages).
+Live 24×7 automated tracker indexing **328 verified active promo codes** across **35 games** (updated every 3 hours on Cloudflare Pages).
 
 - **Live Portal:** https://dailylootcodes.com/
 - **New Drops Today:** https://dailylootcodes.com/new-codes/
@@ -44,6 +44,8 @@ Live 24×7 automated tracker indexing **322 verified active promo codes** across
 | Solo Leveling: ARISE | PC / Android / iOS | 3 active | [https://dailylootcodes.com/games/solo-leveling-arise/](https://dailylootcodes.com/games/solo-leveling-arise/) |
 | Reverse: 1999 | PC / Android / iOS | 16 active | [https://dailylootcodes.com/games/reverse-1999/](https://dailylootcodes.com/games/reverse-1999/) |
 | Warframe | PC / Console / iOS | 5 active | [https://dailylootcodes.com/games/warframe/](https://dailylootcodes.com/games/warframe/) |
-| King Legacy | Roblox | 15 active | [https://dailylootcodes.com/games/king-legacy/](https://dailylootcodes.com/games/king-legacy/) |
+| King Legacy | Roblox | 16 active | [https://dailylootcodes.com/games/king-legacy/](https://dailylootcodes.com/games/king-legacy/) |
 | Anime Reborn | Roblox | 33 active | [https://dailylootcodes.com/games/anime-reborn/](https://dailylootcodes.com/games/anime-reborn/) |
 | 99 Nights in the Forest | Roblox | 3 active | [https://dailylootcodes.com/games/99-nights-in-the-forest/](https://dailylootcodes.com/games/99-nights-in-the-forest/) |
+| Pressure | Roblox | 3 active | [https://dailylootcodes.com/games/pressure/](https://dailylootcodes.com/games/pressure/) |
+| Infinity Nikki | PC / PS5 / Android / iOS | 2 active | [https://dailylootcodes.com/games/infinity-nikki/](https://dailylootcodes.com/games/infinity-nikki/) |

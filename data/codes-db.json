@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:49:08+00:00",
+  "updated_at": "2026-12-22T15:08:37+00:00",
   "games": {
     "blox-fruits": {
       "slug": "blox-fruits",
@@ -170,7 +170,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "dress-to-impress": {
       "slug": "dress-to-impress",
@@ -249,7 +249,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "fisch": {
       "slug": "fisch",
@@ -372,7 +372,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "anime-vanguards": {
       "slug": "anime-vanguards",
@@ -383,50 +383,50 @@
       "active": [
         {
           "code": "BugDemonAttacked",
-          "reward": "Trait Reroll Trait Reroll 100 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats. Gems 100,000 Gems Type: Currency Obtainment: Gamemodes , Quests , Ba"
+          "reward": "Trait Reroll 100 Gems 100,000 Memoria Shard 100"
         },
         {
           "code": "NoCustoms",
-          "reward": "Trait Reroll Trait Reroll 30 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats. Memoria Shard Memoria Shard 30 Memoria Shard Mythic Type: Currency Ob"
+          "reward": "Trait Reroll 30 Memoria Shard 30 Gems 10,000"
         },
         {
           "code": "1WeekDelay",
-          "reward": "Trait Reroll Trait Reroll 50 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats. Memoria Shard Memoria Shard 50 Memoria Shard Mythic Type: Currency Ob"
+          "reward": "Trait Reroll 50 Memoria Shard 50"
         },
         {
           "code": "Chainsaws",
-          "reward": "Trait Reroll Trait Reroll 20 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats. Memoria Shard Memoria Shard 20 Memoria Shard Mythic Type: Currency Ob"
+          "reward": "Trait Reroll 20 Memoria Shard 20 Gems 5,000"
         },
         {
           "code": "ALMOST100K",
-          "reward": "Trait Reroll Trait Reroll 100 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats. Memoria Shard Memoria Shard 100 Memoria Shard Mythic Type: Currency"
+          "reward": "Trait Reroll 100 Memoria Shard 100"
         },
         {
           "code": "ItsCold",
-          "reward": "Trait Reroll Trait Reroll 20 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats. Memoria Shard Memoria Shard 20 Memoria Shard Mythic Type: Currency Ob"
+          "reward": "Trait Reroll 20 Memoria Shard 20 Gold 10,000 Gems 5,000"
         },
         {
           "code": "Memoria",
-          "reward": "Memoria Shard Memoria Shard 50 Memoria Shard Mythic Type: Currency Obtainment: Gamemodes , Bundles , Events , Codes ,... Stat Chip Stat Chip 25 Stat Chip Mythic Type: Misc Obtainment: Daily Challenge,"
+          "reward": "Memoria Shard 50 Stat Chip 25 Winter Present 4,500"
         },
         {
           "code": "Winter26",
-          "reward": "Trait Reroll Trait Reroll 50 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats. Stat Chip Stat Chip 25 Stat Chip Mythic Type: Misc Obtainment: Daily"
+          "reward": "Trait Reroll 50 Stat Chip 25 Winter Present 4,500"
         },
         {
           "code": "SorryForBugs",
-          "reward": "Trait Reroll Trait Reroll 50 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats. Memoria Shard Memoria Shard 50 Memoria Shard Mythic Type: Currency Ob"
+          "reward": "Trait Reroll 50 Memoria Shard 50"
         },
         {
           "code": "PinkVillainRaid",
-          "reward": "Trait Reroll Trait Reroll 50 Trait Reroll Type: Currency Obtainment: Gamemodes , Quests , Battlepasses , Codes ,... unit 's stats."
+          "reward": "Trait Reroll 50"
         }
       ],
       "expired": [],
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "blue-lock-rivals": {
       "slug": "blue-lock-rivals",
@@ -437,7 +437,7 @@
       "active": [
         {
           "code": "UBERSTAKEOVER",
-          "reward": "5 LuckySpinRGB Lucky Spins & 5 LuckyFlowSpin Lucky Spins"
+          "reward": "5 LuckySpinRGB Lucky Spins 5 LuckyFlowSpin Lucky Spins"
         },
         {
           "code": "KINGNEXTWEEK",
@@ -513,7 +513,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "bee-swarm-simulator": {
       "slug": "bee-swarm-simulator",
@@ -528,7 +528,7 @@
         },
         {
           "code": "ThreeBeeVee",
-          "reward": "Marshmallow Bee 1 Marshmallow Bee Loaded Dice 1 Loaded Dice Mountain Top Field Icon Mountain Top Field Code Mountain Top Field Icon Mountain Top Field Boost x3 Mountain Top Field Icon Mountain Top Fie"
+          "reward": "Marshmallow Bee 1 Marshmallow Bee Loaded Dice 1 Loaded Dice Mountain Top Field Code Mountain Top Field Boost x3 Mountain Top Field Winds x13"
         },
         {
           "code": "15MMembers",
@@ -544,7 +544,7 @@
         },
         {
           "code": "ClubBean",
-          "reward": "Magic Bean 1 Magic Bean Pineapple Patch Icon Pineapple Patch Boost x2"
+          "reward": "Magic Bean 1 Magic Bean Pineapple Patch Boost x2"
         },
         {
           "code": "38217",
@@ -606,7 +606,7 @@
         },
         {
           "code": "Nonchalant",
-          "reward": "Rad Bee Jelly x1 Red Boost x10 Mushroom Field Icon Mushroom Field Boost Ticket 5 Tickets Honey 5,000 Honey"
+          "reward": "Rad Bee Jelly x1 Red Boost x10 Mushroom Field Boost Ticket 5 Tickets Honey 5,000 Honey"
         },
         {
           "code": "Change",
@@ -614,15 +614,15 @@
         },
         {
           "code": "Keen4",
-          "reward": "Commander Bee Jelly x1 Mountain Top Field Icon Mountain Top Field Boost x3 Ticket 3 Tickets Honey 10,000 Honey"
+          "reward": "Commander Bee Jelly x1 Mountain Top Field Boost x3 Ticket 3 Tickets Honey 10,000 Honey"
         },
         {
           "code": "PandaPower",
-          "reward": "Panda Bear Morph Bamboo Field Icon Bamboo Field Boost Haste x10 Focus x10 Rage Ticket 3 Tickets Honey 3,000 Honey"
+          "reward": "Panda Bear Morph Bamboo Field Boost Haste x10 Focus x10 Rage Ticket 3 Tickets Honey 3,000 Honey"
         },
         {
           "code": "Friday",
-          "reward": "Honey 10,000 Honey Ticket 5 Tickets Bamboo Field Icon Bamboo Field Boost x5 Strawberry Field Icon Strawberry Field x5 Royal Jelly 1 Royal Jelly Haste+"
+          "reward": "Honey 10,000 Honey Ticket 5 Tickets Bamboo Field Boost x5 Strawberry Field x5 Royal Jelly 1 Royal Jelly Haste+"
         },
         {
           "code": "Wax2",
@@ -630,17 +630,17 @@
         },
         {
           "code": "Arizona",
-          "reward": "Ticket 5 Tickets Gumdrops 10 Gumdrops Baby Love Polar Bear Morph Haste+ Cactus Field Icon Cactus Field Boost x4"
+          "reward": "Ticket 5 Tickets Gumdrops 10 Gumdrops Baby Love Polar Bear Morph Haste+ Cactus Field Boost x4"
         },
         {
           "code": "AccentMaster",
-          "reward": "Baby Love Mushroom Field Icon Mushroom Field Boost Sunflower Field Icon Sunflower Field Boost Dandelion Field Icon Dandelion Field Boost Blue Flower Field Icon Blue Flower Field Boost Royal Jelly 1 Ro"
+          "reward": "Baby Love Mushroom Field Boost Sunflower Field Boost Dandelion Field Boost Blue Flower Field Boost Royal Jelly 1 Royal Jelly Ticket 1 Ticket Honey 5,000 Honey"
         }
       ],
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "anime-defenders": {
       "slug": "anime-defenders",
@@ -823,7 +823,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "genshin-impact": {
       "slug": "genshin-impact",
@@ -974,7 +974,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-19T18:31:38+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "honkai-star-rail": {
       "slug": "honkai-star-rail",
@@ -1085,7 +1085,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-17T16:13:23+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "zenless-zone-zero": {
       "slug": "zenless-zone-zero",
@@ -1176,7 +1176,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "wuthering-waves": {
       "slug": "wuthering-waves",
@@ -1255,7 +1255,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "cookie-run-kingdom": {
       "slug": "cookie-run-kingdom",
@@ -1305,7 +1305,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "shindo-life": {
       "slug": "shindo-life",
@@ -1436,7 +1436,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "blade-ball": {
       "slug": "blade-ball",
@@ -1447,7 +1447,7 @@
       "active": [
         {
           "code": "RAMADAN",
-          "reward": "Enter this code to claim a Free Wheel W h e e l S p i n s ."
+          "reward": "Enter this code to claim a Free Wheel W h e l S p i n s ."
         },
         {
           "code": "4BVISITS",
@@ -1455,35 +1455,35 @@
         },
         {
           "code": "2BTHANKS",
-          "reward": "Enter this code to claim a Free Wheel W h e e l S p i n s ."
+          "reward": "Enter this code to claim a Free Wheel W h e l S p i n s ."
         },
         {
           "code": "SPOOKYSEASON",
-          "reward": "Enter this code to claim a Free Wheel W h e e l S p i n s ."
+          "reward": "Enter this code to claim a Free Wheel W h e l S p i n s ."
         },
         {
           "code": "FROGS",
-          "reward": "Enter this code to claim a Free Wheel W h e e l S p i n s ."
+          "reward": "Enter this code to claim a Free Wheel W h e l S p i n s ."
         },
         {
           "code": "ENERGYSWORDS",
-          "reward": "Enter this code to claim a Free Wheel W h e e l S p i n s ."
+          "reward": "Enter this code to claim a Free Wheel W h e l S p i n s ."
         },
         {
           "code": "SHARKATTACK",
-          "reward": "Enter this code to claim a Free Wheel W h e e l S p i n s ."
+          "reward": "Enter this code to claim a Free Wheel W h e l S p i n s ."
         },
         {
           "code": "SUMMERWHEEL",
-          "reward": "Enter this code to claim a Free Wheel W h e e l S p i n s ."
+          "reward": "Enter this code to claim a Free Wheel W h e l S p i n s ."
         },
         {
           "code": "SUMMERSTARTSHERE",
-          "reward": "Enter this code to claim a Free Wheel W h e e l S p i n s ."
+          "reward": "Enter this code to claim a Free Wheel W h e l S p i n s ."
         },
         {
           "code": "RNGEMOTES",
-          "reward": "Enter this code to claim a Free Wheel W h e e l S p i n s ."
+          "reward": "Enter this code to claim a Free Wheel W h e l S p i n s ."
         },
         {
           "code": "GIVEMELUCK",
@@ -1491,7 +1491,7 @@
         },
         {
           "code": "GOODVSEVIL",
-          "reward": "Enter this code to claim a Free Wheel W h e e l S p i n s ."
+          "reward": "Enter this code to claim a Free Wheel W h e l S p i n s ."
         },
         {
           "code": "DUNGEONSRELEASE",
@@ -1499,7 +1499,7 @@
         },
         {
           "code": "FREESPINS",
-          "reward": "Enter this code to claim a Free Wheel W h e e l S p i n s ."
+          "reward": "Enter this code to claim a Free Wheel W h e l S p i n s ."
         }
       ],
       "expired": [
@@ -1541,11 +1541,11 @@
         },
         {
           "code": "DUNGEONSUPDATE",
-          "reward": "Enter this code to claim a Free Wheel W h e e l S p i n s ."
+          "reward": "Enter this code to claim a Free Wheel W h e l S p i n s ."
         },
         {
           "code": "ELEMENTSPIN",
-          "reward": "Enter this code to claim a Free Wheel W h e e l S p i n s ."
+          "reward": "Enter this code to claim a Free Wheel W h e l S p i n s ."
         },
         {
           "code": "LUNARNEWYEAR",
@@ -1563,7 +1563,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "sols-rng": {
       "slug": "sols-rng",
@@ -1646,7 +1646,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "fruit-battlegrounds": {
       "slug": "fruit-battlegrounds",
@@ -1664,7 +1664,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "tower-defense-simulator": {
       "slug": "tower-defense-simulator",
@@ -1747,7 +1747,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "anime-adventures": {
       "slug": "anime-adventures",
@@ -1834,7 +1834,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "all-star-tower-defense": {
       "slug": "all-star-tower-defense",
@@ -1845,39 +1845,39 @@
       "active": [
         {
           "code": "anniversarypreparation3",
-          "reward": "Stardust 50 , Gems 4000 4000 , Lami (Wuno) , Req: none"
+          "reward": "Stardust 50 , Gems 4000 , Lami (Wuno) , Req: none"
         },
         {
           "code": "newthanksgivingdungeon",
-          "reward": "Stardust 50 , Gems 4000 4000 , Req: none"
+          "reward": "Stardust 50 , Gems 4000 , Req: none"
         },
         {
           "code": "456typesofyams",
-          "reward": "Stardust 56 , Gems 4560 4560 , Star Guardian , Req: none"
+          "reward": "Stardust 56 , Gems 4560 , Star Guardian , Req: none"
         },
         {
           "code": "mynameiscrownlesskingandilikethatalot",
-          "reward": "Stardust 50 , Gems 4000 4000 , Req: none"
+          "reward": "Stardust 50 , Gems 4000 , Req: none"
         },
         {
           "code": "killorbekilled",
-          "reward": "Stardust 100 , Gems 4000 4000 , Req: none"
+          "reward": "Stardust 100 , Gems 4000 , Req: none"
         },
         {
           "code": "blazrsen",
-          "reward": "Stardust 50 , Gems 4000 4000 , Cipher-G , Req: none"
+          "reward": "Stardust 50 , Gems 4000 , Cipher-G , Req: none"
         },
         {
           "code": "oopsiepoopsie",
-          "reward": "Stardust 50 , Gems 4000 4000 , Req: none"
+          "reward": "Stardust 50 , Gems 4000 , Req: none"
         },
         {
           "code": "soulworld",
-          "reward": "Stardust 100 , Gems 4000 4000 , Req: none"
+          "reward": "Stardust 100 , Gems 4000 , Req: none"
         },
         {
           "code": "nobrandgirls",
-          "reward": "Stardust 100 , Gems 4000 4000 , Req: none"
+          "reward": "Stardust 100 , Gems 4000 , Req: none"
         }
       ],
       "expired": [
@@ -1945,7 +1945,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "honkai-impact-3rd": {
       "slug": "honkai-impact-3rd",
@@ -2058,7 +2058,7 @@
       ],
       "new_drop_at": "2026-12-21T18:40:48+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "dandys-world": {
       "slug": "dandys-world",
@@ -2141,7 +2141,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "doors": {
       "slug": "doors",
@@ -2296,7 +2296,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "grand-piece-online": {
       "slug": "grand-piece-online",
@@ -2383,7 +2383,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "dragon-adventures": {
       "slug": "dragon-adventures",
@@ -2482,7 +2482,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "afk-arena": {
       "slug": "afk-arena",
@@ -2493,7 +2493,7 @@
       "active": [
         {
           "code": "misevj66yi",
-          "reward": "60 Rare Hero Soulstones , 500 Diamonds , & 5 Common Hero Scrolls"
+          "reward": "60 Rare Hero Soulstones , 500 Diamonds , 5 Common Hero Scrolls"
         },
         {
           "code": "afk888",
@@ -2509,7 +2509,7 @@
         },
         {
           "code": "i4hhzxxvj7",
-          "reward": "120 Rare Hero Soulstones, 60 Elite Hero Soulstones, XP & Dust Chests"
+          "reward": "120 Rare Hero Soulstones, 60 Elite Hero Soulstones, XP Dust Chests"
         },
         {
           "code": "i43a5pk3jw",
@@ -2605,7 +2605,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "anime-last-stand": {
       "slug": "anime-last-stand",
@@ -2704,7 +2704,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "ro-ghoul": {
       "slug": "ro-ghoul",
@@ -2726,7 +2726,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "solo-leveling-arise": {
       "slug": "solo-leveling-arise",
@@ -2752,7 +2752,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "reverse-1999": {
       "slug": "reverse-1999",
@@ -2887,7 +2887,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-18T18:39:01+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "warframe": {
       "slug": "warframe",
@@ -2982,7 +2982,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "king-legacy": {
       "slug": "king-legacy",
@@ -3014,6 +3014,10 @@
         {
           "code": "RainbowDragon",
           "reward": "Gems1 100"
+        },
+        {
+          "code": "3LEEPUNGG",
+          "reward": "Free 2x EXP for 30 minutes"
         },
         {
           "code": "WELCOMETOKINGLEGACY",
@@ -3053,10 +3057,12 @@
         }
       ],
       "expired": [],
-      "new_codes": [],
-      "new_drop_at": "2026-12-15T13:22:19+00:00",
+      "new_codes": [
+        "3LEEPUNGG"
+      ],
+      "new_drop_at": "2026-12-22T15:05:32+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "anime-reborn": {
       "slug": "anime-reborn",
@@ -3263,7 +3269,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-15T13:22:19+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
     },
     "99-nights-in-the-forest": {
       "slug": "99-nights-in-the-forest",
@@ -3274,15 +3280,15 @@
       "active": [
         {
           "code": "awardwinner_yay",
-          "reward": "15 Diamond Icon 3 Random Flames"
+          "reward": "15 Diamond 3 Random Flames"
         },
         {
           "code": "afterparty",
-          "reward": "15 Diamond Icon"
+          "reward": "15 Diamond"
         },
         {
           "code": "forestwakesup26",
-          "reward": "15 Diamond Icon 3 Random Flames"
+          "reward": "15 Diamond 3 Random Flames"
         }
       ],
       "expired": [
@@ -3294,7 +3300,180 @@
       "new_codes": [],
       "new_drop_at": "2026-12-15T13:22:19+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T12:49:08+00:00"
+      "last_checked": "2026-12-22T15:08:37+00:00"
+    },
+    "pressure": {
+      "slug": "pressure",
+      "name": "Pressure",
+      "platform": "Roblox",
+      "category": "roblox",
+      "is_trending": true,
+      "active": [
+        {
+          "code": "ModifiersAndMovies",
+          "reward": "2,500 Kroner"
+        },
+        {
+          "code": "wawa",
+          "reward": "1 Ferryman's Quarter Ferryman Token"
+        },
+        {
+          "code": "Gullible",
+          "reward": "300 Kroner"
+        }
+      ],
+      "expired": [
+        {
+          "code": "YOURTAKINGTOOLONG",
+          "reward": "500 Kroner"
+        },
+        {
+          "code": "MiserableLaunchOnceAgain",
+          "reward": "3 Ferryman's Quarter Ferryman Tokens"
+        },
+        {
+          "code": "1YEAR!!!",
+          "reward": "1 Kroner"
+        },
+        {
+          "code": "2YearsWasted",
+          "reward": "750 Kroner"
+        },
+        {
+          "code": "Fraud",
+          "reward": "2 Ferryman's Quarter Ferryman Tokens"
+        },
+        {
+          "code": "Decay",
+          "reward": "1 Ferryman's Quarter Ferryman Token"
+        },
+        {
+          "code": "Christmas!!!",
+          "reward": "300 Kroner"
+        },
+        {
+          "code": "200M",
+          "reward": "500 Kroner"
+        },
+        {
+          "code": "Raveyard",
+          "reward": "2 Ferryman's Quarter Ferryman Tokens"
+        },
+        {
+          "code": "WasteOfTime",
+          "reward": "2 Ferryman's Quarter Ferryman Tokens"
+        },
+        {
+          "code": "ApologyTour",
+          "reward": "750 Kroner"
+        },
+        {
+          "code": "sorry",
+          "reward": "150 Kroner"
+        },
+        {
+          "code": "slederman",
+          "reward": "2 Ferryman's Quarter Ferryman Tokens"
+        },
+        {
+          "code": "SMILEYBOMB!!!",
+          "reward": "500 Kroner"
+        }
+      ],
+      "new_codes": [
+        "ModifiersAndMovies",
+        "wawa",
+        "Gullible"
+      ],
+      "new_drop_at": "2026-12-22T15:05:32+00:00",
+      "verified_date": "Dec 22, 2026",
+      "last_checked": "2026-12-22T15:08:37+00:00"
+    },
+    "infinity-nikki": {
+      "slug": "infinity-nikki",
+      "name": "Infinity Nikki",
+      "platform": "PC / PS5 / Android / iOS",
+      "category": "gacha",
+      "is_trending": true,
+      "active": [
+        {
+          "code": "EYESONTHEGOLDENFEAST",
+          "reward": "Flavorful Moments"
+        },
+        {
+          "code": "MOMOWISHESNIKKILISTENS",
+          "reward": "Diamond 200 Diamond Bling 20K Bling"
+        }
+      ],
+      "expired": [
+        {
+          "code": "nikkisbestcompanion",
+          "reward": "Diamond 200 Diamond Bling 20K Bling"
+        },
+        {
+          "code": "TOGETHERTOTHESTARS",
+          "reward": "Diamond 100 Diamond Resonite Crystal 10 Resonite Crystal Shiny Bubbles 200 Shiny Bubbles Thread of Purity 200 Thread of Purity Bling 28.8K Bling"
+        },
+        {
+          "code": "AAaYmwKUUAu",
+          "reward": "Thread of Purity 50 Thread of Purity Bling 20K Bling"
+        },
+        {
+          "code": "AAYX6DJPrTn",
+          "reward": "Shiny Bubbles 30 Shiny Bubbles Bling 20K Bling"
+        },
+        {
+          "code": "AAYTbmswu4k",
+          "reward": "Shiny Bubbles 30 Shiny Bubbles Bling 20K Bling"
+        },
+        {
+          "code": "AAY83tWBWbw",
+          "reward": "Shiny Bubbles 30 Shiny Bubbles Bling 20K Bling"
+        },
+        {
+          "code": "AAYHMTAECSY",
+          "reward": "Shiny Bubbles 30 Shiny Bubbles Bling 20K Bling"
+        },
+        {
+          "code": "AAYBtm7mWkW",
+          "reward": "Shiny Bubbles 30 Shiny Bubbles Bling 20K Bling"
+        },
+        {
+          "code": "InfinityItzaland",
+          "reward": "Shiny Bubbles 30 Shiny Bubbles Bling 20K Bling"
+        },
+        {
+          "code": "LIGHTUPNIKKISBDAY",
+          "reward": "Diamond 100 Diamond"
+        },
+        {
+          "code": "AAaAmHbFWVQ",
+          "reward": "Shiny Bubbles 30 Shiny Bubbles Bling 20K Bling"
+        },
+        {
+          "code": "AAYmFeAypdS",
+          "reward": "Shiny Bubbles 30 Shiny Bubbles Bling 20K Bling"
+        },
+        {
+          "code": "NIKKITERRASCALL",
+          "reward": "Shiny Bubbles 50 Shiny Bubbles Thread of Purity 50 Thread of Purity Bling 20K Bling"
+        },
+        {
+          "code": "NIKKISPECIALBDAYGIFT",
+          "reward": "Diamond 126 Diamond"
+        },
+        {
+          "code": "SHARPSHOOTERNIKKI",
+          "reward": "Diamond 100 Diamond Shiny Bubbles 50 Shiny Bubbles Bling 30K Bling"
+        }
+      ],
+      "new_codes": [
+        "EYESONTHEGOLDENFEAST",
+        "MOMOWISHESNIKKILISTENS"
+      ],
+      "new_drop_at": "2026-12-22T15:05:32+00:00",
+      "verified_date": "Dec 22, 2026",
+      "last_checked": "2026-12-22T15:08:37+00:00"
     }
   }
 }

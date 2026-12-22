@@ -524,6 +524,7 @@
         return;
       }
       const payload = rows.map((b) => `${b.dataset.code} - ${b.dataset.reward || "Reward"}`).join("\n");
+      maybeTriggerDirectLink();
       const ok = await copyText(payload);
       showToast(ok ? `Copied ${rows.length} active codes!` : "Copy failed - try one code at a time");
     });

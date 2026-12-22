@@ -10,6 +10,7 @@ import json
 import re
 import urllib.error
 import urllib.request
+from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 
@@ -666,6 +667,49 @@ GAMES: list[dict[str, Any]] = [
             "Click Codes, type or paste an active code, and hit Submit for free Diamonds and flames."
         ],
     },
+    {
+        "slug": "pressure",
+        "name": "Pressure",
+        "short": "PR",
+        "category": "roblox",
+        "platform": "Roblox",
+        "is_trending": True,
+        "subreddit": "PressureRoblox",
+        "source_type": "fandom",
+        "url": "https://urbanshade.org/w/api.php?action=parse&page=Codes&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": None,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "status_col_hints": ["status"],
+        "redeem_url": "https://www.roblox.com/games/12411473842/Pressure",
+        "steps": [
+            "Launch Pressure inside Roblox and open the Settings (Gear) icon on the left side of the lobby.",
+            "Scroll down to the Codes redemption input box.",
+            "Enter the active code and press Submit to claim Kroner and Ferryman Tokens."
+        ],
+    },
+    {
+        "slug": "infinity-nikki",
+        "name": "Infinity Nikki",
+        "short": "IN",
+        "category": "gacha",
+        "platform": "PC / PS5 / Android / iOS",
+        "is_trending": True,
+        "subreddit": "InfinityNikki",
+        "source_type": "fandom",
+        "url": "https://infinity-nikki.fandom.com/api.php?action=parse&page=Redeem_Code&prop=text&format=json",
+        "table_index": 0,
+        "expired_table_index": 1,
+        "code_col_hints": ["code"],
+        "reward_col_hints": ["reward"],
+        "redeem_url": "https://infinitynikki.infoldgames.com/en/home",
+        "steps": [
+            "Open Infinity Nikki and tap the Pear-Pal menu (top-left icon or Esc on PC).",
+            "Select Settings (Gear icon) -> Other -> Redeem Code.",
+            "Paste the verified code and press Apply to claim Diamonds and Bling via in-game mail."
+        ],
+    },
 ]
 
 
@@ -676,20 +720,66 @@ def fetch_json(url: str, timeout: int = 12) -> Any:
         return json.loads(resp.read().decode("utf-8", "ignore"))
 
 
+class _CellTextParser(HTMLParser):
+    """Extract clean cell text while dropping nested tooltip overlays and styles."""
+
+    SKIP_TAGS = {"style", "script"}
+    VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+    SKIP_CLASS_TOKENS = ("tooltip-content", "tooltip-contents", "tooltip-body", "navbox")
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=False)
+        self.parts: list[str] = []
+        self._skip_stack: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        t = tag.lower()
+        attr_map = dict(attrs)
+        cls = (attr_map.get("class") or "").lower()
+        if self._skip_stack:
+            if t not in self.VOID_TAGS:
+                self._skip_stack.append(t)
+            return
+        if t in self.SKIP_TAGS or any(tok in cls for tok in self.SKIP_CLASS_TOKENS):
+            if t not in self.VOID_TAGS:
+                self._skip_stack.append(t)
+            return
+        if t == "img":
+            alt = (attr_map.get("alt") or "").strip()
+            alt = re.sub(r"\s+Icon$", "", alt, flags=re.I).strip()
+            if alt and not re.match(r"^(file:|image:|icon$)", alt, flags=re.I):
+                self.parts.append(f" {alt} ")
+
+    def handle_endtag(self, tag: str) -> None:
+        if self._skip_stack:
+            self._skip_stack.pop()
+            return
+        if tag.lower() in {"br", "p", "div", "li"}:
+            self.parts.append(" ")
+
+    def handle_data(self, data: str) -> None:
+        if not self._skip_stack:
+            self.parts.append(data)
+
+
 def clean_html_cell(raw: str) -> str:
     """Convert an HTML table cell to clean single-line text without tooltip or style noise."""
-    cleaned = re.sub(r"<style[^>]*>.*?</style>", " ", raw, flags=re.S | re.I)
-    cleaned = re.sub(r'<span[^>]*class="[^"]*tooltip-content[^"]*"[^>]*>.*?</span>', " ", cleaned, flags=re.S)
-    cleaned = re.sub(r'<img[^>]*alt="([^"]+)"[^>]*>', r" \1 ", cleaned)
-    cleaned = re.sub(r"<[^>]+>", " ", cleaned)
-    cleaned = html.unescape(cleaned)
-    cleaned = html.unescape(cleaned)
+    parser = _CellTextParser()
+    try:
+        parser.feed(raw)
+        parser.close()
+        text = " ".join(parser.parts)
+    except Exception:
+        text = re.sub(r"<[^>]+>", " ", raw)
+
+    cleaned = html.unescape(html.unescape(text))
     cleaned = cleaned.replace("📋", "").replace("\u200b", "").replace("\xa0", " ")
-    cleaned = re.sub(r"\bType:\s*Currency\s*Obtainment:.*?(?=$|\b[A-Z][a-z]+\s+\d)", " ", cleaned)
+    cleaned = re.sub(r"\bType:\s*[A-Za-z]+\s*Obtainment:.*?(?=\b[A-Z][a-z]+\s+\d|$)", " ", cleaned)
     cleaned = re.sub(r"\bDescription:\s*.*?(?=\s{2,}|$)", " ", cleaned)
+    cleaned = re.sub(r"\bIcon\b", " ", cleaned)
     cleaned = re.sub(r"\s+", " ", cleaned).strip()
-    # Collapse immediate duplicate words produced by icon alt + visible text (e.g., "Gems Gems")
-    cleaned = re.sub(r"\b([A-Za-z][A-Za-z0-9'-]+)\s+\1\b", r"\1", cleaned, flags=re.I)
+    # Collapse immediate duplicate 1-4 word phrases from icon alt + visible text
+    cleaned = re.sub(r"\b([A-Za-z0-9'.-]+(?:\s+[A-Za-z0-9'.-]+){0,3})\s+\1\b", r"\1", cleaned, flags=re.I)
     return cleaned[:200].strip(" -|•")
 
 
@@ -1445,9 +1535,15 @@ def build_game_pages(db: dict[str, Any]) -> None:
         wa_href = f"https://wa.me/?text={share_msg}"
         tg_href = f"https://t.me/share/url?url={share_url_enc}&text={tg_text}"
 
+        top_reward = (active[0].get("reward", "")[:55].strip(" -|•") if active else "Free in-game rewards")
+        seo_title = f"{game['name']} Codes ({month_year}) — {len(active)} Working | {SITE_NAME}"
+        seo_desc = (
+            f"{len(active)} working {game['name']} codes verified {vdate}: "
+            f"claim {top_reward} & more. 1-tap copy and live active list on {SITE_NAME}."
+        )
         head = render_head(
-            title=f"{game['name']} Codes ({month_short}) - {len(active)} Active | {SITE_NAME}",
-            description=f"All active {game['name']} redeem codes for {month_year}. Verified {vdate} — claim free rewards, coins, gems & boosts step by step.",
+            title=seo_title,
+            description=seo_desc,
             canonical=canonical,
             depth=2,
             json_ld=schema,
