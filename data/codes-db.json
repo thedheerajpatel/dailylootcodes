@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:11:53+00:00",
+  "updated_at": "2026-12-22T15:43:13+00:00",
   "games": {
     "blox-fruits": {
       "slug": "blox-fruits",
@@ -170,7 +170,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "dress-to-impress": {
       "slug": "dress-to-impress",
@@ -249,7 +249,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "fisch": {
       "slug": "fisch",
@@ -372,7 +372,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "anime-vanguards": {
       "slug": "anime-vanguards",
@@ -426,7 +426,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "blue-lock-rivals": {
       "slug": "blue-lock-rivals",
@@ -513,7 +513,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "bee-swarm-simulator": {
       "slug": "bee-swarm-simulator",
@@ -640,7 +640,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "anime-defenders": {
       "slug": "anime-defenders",
@@ -823,7 +823,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "genshin-impact": {
       "slug": "genshin-impact",
@@ -833,9 +833,39 @@
       "is_trending": false,
       "active": [
         {
+          "code": "AMONGSNEZHNAYA",
+          "reward": "Mora ×20000, Hero's Wit ×3, Rimecurrant Ice Cream, Mint Jelly"
+        },
+        {
+          "code": "TSARITSASCALLTOARMS",
+          "reward": "Primogem ×40, Mora ×20000, Hero's Wit ×3"
+        },
+        {
+          "code": "ULBBS93Q1I7R",
+          "reward": "Mora ×10000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Stir-Fried Fish Noodles ×5, Jueyun Chili Chicken ×5"
+        },
+        {
+          "code": "BDDXLL2RKD9S",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
+        },
+        {
           "code": "PJ2KEBRAYSRM",
           "reward": "Primogem ×60, Adventurer's Experience ×5"
         },
+        {
+          "code": "ANASTASYA",
+          "reward": "Mora ×20000, Hero's Wit ×2, Mystic Enhancement Ore ×2"
+        },
+        {
+          "code": "QYJWFB784MFL",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
+        },
+        {
+          "code": "GS73XIABBB",
+          "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5"
+        }
+      ],
+      "expired": [
         {
           "code": "QYJWQVRI39BE",
           "reward": "Primogem ×60, Adventurer's Experience ×5"
@@ -849,15 +879,7 @@
           "reward": "Primogem ×60, Adventurer's Experience ×5"
         },
         {
-          "code": "QYJWFB784MFL",
-          "reward": "Primogem ×60, Adventurer's Experience ×5"
-        },
-        {
           "code": "KHTQ9H12ZRJO",
-          "reward": "Primogem ×60, Adventurer's Experience ×5"
-        },
-        {
-          "code": "BDDXLL2RKD9S",
           "reward": "Primogem ×60, Adventurer's Experience ×5"
         },
         {
@@ -865,15 +887,7 @@
           "reward": "Primogem ×60, Adventurer's Experience ×5"
         },
         {
-          "code": "ANASTASYA",
-          "reward": "Mora ×20000, Hero's Wit ×2, Mystic Enhancement Ore ×2"
-        },
-        {
           "code": "GS73XOQOTQ",
-          "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5"
-        },
-        {
-          "code": "GS73XIABBB",
           "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5"
         },
         {
@@ -883,18 +897,6 @@
         {
           "code": "GS73XANALH",
           "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5"
-        },
-        {
-          "code": "TSARITSASCALLTOARMS",
-          "reward": "Primogem ×40, Mora ×20000, Hero's Wit ×20000"
-        },
-        {
-          "code": "AMONGSNEZHNAYA",
-          "reward": "Mora ×20000, Hero's Wit ×3, Rimecurrant Ice Cream ×1, Mint Jelly ×1"
-        },
-        {
-          "code": "ULBBS93Q1I7R",
-          "reward": "Mora ×10000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Jueyun Chili Chicken ×5, Stir-Fried Fish Noodles ×5"
         },
         {
           "code": "GS73XDGELU",
@@ -907,9 +909,7 @@
         {
           "code": "IVYY6F3FI6ZM",
           "reward": "Primogem ×60, Adventurer's Experience ×5"
-        }
-      ],
-      "expired": [
+        },
         {
           "code": "6ALMWAVKLK35",
           "reward": "Expired promo reward"
@@ -925,56 +925,12 @@
         {
           "code": "DEOB21CK9Y6N",
           "reward": "Expired promo reward"
-        },
-        {
-          "code": "EMVDL6W28D8A",
-          "reward": "Expired promo reward"
-        },
-        {
-          "code": "GENSHINGIFT",
-          "reward": "Expired promo reward"
-        },
-        {
-          "code": "HVDLLZ29Y26W",
-          "reward": "Expired promo reward"
-        },
-        {
-          "code": "HVQAUTYB8NKE",
-          "reward": "Expired promo reward"
-        },
-        {
-          "code": "JS45ETDJLKMD",
-          "reward": "Expired promo reward"
-        },
-        {
-          "code": "LA5E77CLZX5V",
-          "reward": "Expired promo reward"
-        },
-        {
-          "code": "MTLF6DKA7PQZ",
-          "reward": "Expired promo reward"
-        },
-        {
-          "code": "PAGG9M78TJBQ",
-          "reward": "Expired promo reward"
-        },
-        {
-          "code": "AZHGG7H2ZQZS",
-          "reward": "Mora ×10000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Stir-Fried Fish Noodles ×5, Jueyun Chili Chicken ×5"
-        },
-        {
-          "code": "CDOF4X83H7X2",
-          "reward": "Mora ×10000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Stir-Fried Fish Noodles ×5, Jueyun Chili Chicken ×5"
-        },
-        {
-          "code": "POYMANSXF877",
-          "reward": "Primogem ×20, Geode of Replication ×160"
         }
       ],
       "new_codes": [],
       "new_drop_at": "2026-12-19T18:31:38+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "honkai-star-rail": {
       "slug": "honkai-star-rail",
@@ -984,32 +940,16 @@
       "is_trending": false,
       "active": [
         {
-          "code": "STARRAILGIFT",
-          "reward": "Stellar Jade x100, Traveler's Guide x4, Bottled Soda x5, Credit x50,000"
+          "code": "5S6ZHRWTDNJB",
+          "reward": "60 stellar jade"
         },
         {
           "code": "4TKSX77Y58QK",
-          "reward": "Free items"
+          "reward": "30 stellar jade, three traveler’s guides, five condensed aether, four lost gold fragments, and 20k credits"
         },
         {
-          "code": "CREATIONNYMPH",
-          "reward": "Stellar Jade x60, Fuel x1, Heroic Variable x1"
-        },
-        {
-          "code": "OMEGA",
-          "reward": "Stellar Jade x60, Fuel x1"
-        },
-        {
-          "code": "AEONAHA",
-          "reward": "Traveler's Guide ×3, Aeon Balloon ×2"
-        },
-        {
-          "code": "7B4VU9SSYEVT",
-          "reward": "Stellar Jade ×50, Credit ×10000"
-        },
-        {
-          "code": "5S6ZHRWTDNJB",
-          "reward": "60 stellar jade"
+          "code": "STARRAILGIFT",
+          "reward": "50 stellar jade, 10k credits, two traveler’s guides, and five bottled soda"
         },
         {
           "code": "IFYOUAREREADINGTHIS",
@@ -1022,6 +962,22 @@
         {
           "code": "CTK5DRQVT48F",
           "reward": "In-game rewards"
+        },
+        {
+          "code": "CREATIONNYMPH",
+          "reward": "60 stellar jade and one fuel"
+        },
+        {
+          "code": "OMEGA",
+          "reward": "60 stellar jade and one fuel"
+        },
+        {
+          "code": "AEONAHA",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "7B4VU9SSYEVT",
+          "reward": "50 stellar jade and 10k credits"
         }
       ],
       "expired": [
@@ -1085,7 +1041,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-17T16:13:23+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "zenless-zone-zero": {
       "slug": "zenless-zone-zero",
@@ -1095,23 +1051,19 @@
       "is_trending": false,
       "active": [
         {
+          "code": "RETURN2ZZZ",
+          "reward": "Polychrome ×60, Denny ×6,666"
+        },
+        {
           "code": "ZENLESSGIFT",
-          "reward": "Polychrome x50, Official Investigator Log x2, W-Engine Power Supply x3, Bangboo Algorithm Module x1"
+          "reward": "50 polychrome, two official investigator logs, three w-engine power supplies, and one bangboo algorithm module"
         },
         {
           "code": "ZZZ34SUNBRINGER",
-          "reward": "Polychrome ×60, Denny ×6666"
-        },
-        {
-          "code": "ZZZHSRCOLLAB",
-          "reward": "Polychrome ×50"
+          "reward": "Polychrome ×60, Denny ×6,666"
         },
         {
           "code": "INKSHIFT34",
-          "reward": "Polychrome ×20, Denny ×2,222"
-        },
-        {
-          "code": "LEVELUP34",
           "reward": "Polychrome ×20, Denny ×2,222"
         },
         {
@@ -1119,8 +1071,12 @@
           "reward": "Polychrome ×20, Denny ×2,222"
         },
         {
-          "code": "RETURN2ZZZ",
-          "reward": "Polychrome ×60, Denny ×6,666"
+          "code": "LEVELUP34",
+          "reward": "Polychrome ×20, Denny ×2,222"
+        },
+        {
+          "code": "ZZZHSRCOLLAB",
+          "reward": "Polychrome ×50"
         }
       ],
       "expired": [
@@ -1176,7 +1132,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "wuthering-waves": {
       "slug": "wuthering-waves",
@@ -1255,7 +1211,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "cookie-run-kingdom": {
       "slug": "cookie-run-kingdom",
@@ -1305,7 +1261,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "shindo-life": {
       "slug": "shindo-life",
@@ -1436,7 +1392,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "blade-ball": {
       "slug": "blade-ball",
@@ -1563,7 +1519,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "sols-rng": {
       "slug": "sols-rng",
@@ -1646,7 +1602,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "fruit-battlegrounds": {
       "slug": "fruit-battlegrounds",
@@ -1664,7 +1620,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "tower-defense-simulator": {
       "slug": "tower-defense-simulator",
@@ -1747,7 +1703,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "anime-adventures": {
       "slug": "anime-adventures",
@@ -1834,7 +1790,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "all-star-tower-defense": {
       "slug": "all-star-tower-defense",
@@ -1945,7 +1901,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "honkai-impact-3rd": {
       "slug": "honkai-impact-3rd",
@@ -2058,7 +2014,7 @@
       ],
       "new_drop_at": "2026-12-21T18:40:48+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "dandys-world": {
       "slug": "dandys-world",
@@ -2141,7 +2097,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "doors": {
       "slug": "doors",
@@ -2296,7 +2252,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "grand-piece-online": {
       "slug": "grand-piece-online",
@@ -2383,7 +2339,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "dragon-adventures": {
       "slug": "dragon-adventures",
@@ -2482,7 +2438,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "afk-arena": {
       "slug": "afk-arena",
@@ -2605,7 +2561,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "anime-last-stand": {
       "slug": "anime-last-stand",
@@ -2704,7 +2660,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "ro-ghoul": {
       "slug": "ro-ghoul",
@@ -2726,7 +2682,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "solo-leveling-arise": {
       "slug": "solo-leveling-arise",
@@ -2752,7 +2708,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "reverse-1999": {
       "slug": "reverse-1999",
@@ -2887,7 +2843,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-18T18:39:01+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "warframe": {
       "slug": "warframe",
@@ -2982,7 +2938,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "king-legacy": {
       "slug": "king-legacy",
@@ -3062,7 +3018,7 @@
       ],
       "new_drop_at": "2026-12-22T15:05:32+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "anime-reborn": {
       "slug": "anime-reborn",
@@ -3269,7 +3225,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-15T13:22:19+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "99-nights-in-the-forest": {
       "slug": "99-nights-in-the-forest",
@@ -3300,7 +3256,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-15T13:22:19+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "pressure": {
       "slug": "pressure",
@@ -3387,7 +3343,7 @@
       ],
       "new_drop_at": "2026-12-22T15:05:32+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     },
     "infinity-nikki": {
       "slug": "infinity-nikki",
@@ -3473,7 +3429,7 @@
       ],
       "new_drop_at": "2026-12-22T15:05:32+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:11:53+00:00"
+      "last_checked": "2026-12-22T15:43:13+00:00"
     }
   }
 }
