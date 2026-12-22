@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:08:37+00:00",
+  "updated_at": "2026-12-22T15:11:53+00:00",
   "games": {
     "blox-fruits": {
       "slug": "blox-fruits",
@@ -170,7 +170,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "dress-to-impress": {
       "slug": "dress-to-impress",
@@ -249,7 +249,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "fisch": {
       "slug": "fisch",
@@ -372,7 +372,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "anime-vanguards": {
       "slug": "anime-vanguards",
@@ -426,7 +426,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "blue-lock-rivals": {
       "slug": "blue-lock-rivals",
@@ -513,7 +513,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "bee-swarm-simulator": {
       "slug": "bee-swarm-simulator",
@@ -640,7 +640,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "anime-defenders": {
       "slug": "anime-defenders",
@@ -823,7 +823,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "genshin-impact": {
       "slug": "genshin-impact",
@@ -974,7 +974,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-19T18:31:38+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "honkai-star-rail": {
       "slug": "honkai-star-rail",
@@ -1085,7 +1085,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-17T16:13:23+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "zenless-zone-zero": {
       "slug": "zenless-zone-zero",
@@ -1176,7 +1176,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "wuthering-waves": {
       "slug": "wuthering-waves",
@@ -1255,7 +1255,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "cookie-run-kingdom": {
       "slug": "cookie-run-kingdom",
@@ -1266,23 +1266,23 @@
       "active": [
         {
           "code": "CRKINTAIWAN2026",
-          "reward": "Butter Amber Butter Amber 1 Radiant Beascuit Dough Radiant Beascuit Dough 50 Skill Powder Concentrate Lv.80 Skill Powder Concentrate Lv.80 1 Star Jelly Concentrate Lv.80 Star Jelly Concentrate Lv.80 1"
+          "reward": "Butter Amber 1 Radiant Beascuit Dough 50 Skill Powder Concentrate Lv.80 1 Star Jelly Concentrate Lv.80 1 Juicy Stamina Jellies 100"
         },
         {
           "code": "CRKINTAIPEI2026",
-          "reward": "Fateful Cookie Cutter Fateful Cookie Cutter 5 Crystals 3,000 Rainbow Cube Rainbow Cube 1,500 Radiant Beascuit Dough Radiant Beascuit Dough 50 Butter Amber Butter Amber 1"
+          "reward": "Fateful Cookie Cutter 5 Crystals 3,000 Rainbow Cube 1,500 Radiant Beascuit Dough 50 Butter Amber 1"
         },
         {
           "code": "CRKTWILIGHTLIVE",
-          "reward": "Fateful Cookie Cutter Fateful Cookie Cutter 15 Crystals 5,000 Rainbow Cube Rainbow Cube 4,500 Radiant Beascuit Dough Radiant Beascuit Dough 200 Butter Amber Butter Amber 3"
+          "reward": "Fateful Cookie Cutter 15 Crystals 5,000 Rainbow Cube 4,500 Radiant Beascuit Dough 200 Butter Amber 3"
         },
         {
           "code": "KINGDOMSTAR2026",
-          "reward": "EXP Star Jelly Lv.3 EXP Star Jelly Lv.3 555 EXP Star Jelly Lv.4 EXP Star Jelly Lv.4 555 EXP Star Jelly Lv.5 EXP Star Jelly Lv.5 555 EXP Star Jelly Lv.6 EXP Star Jelly Lv.6 555 EXP Star Jelly Lv.7 EXP"
+          "reward": "EXP Star Jelly Lv.3 555 EXP Star Jelly Lv.4 555 EXP Star Jelly Lv.5 555 EXP Star Jelly Lv.6 555 EXP Star Jelly Lv.7 555"
         },
         {
           "code": "CRKANIMEIMPULSE2026",
-          "reward": "Crystals 5,000 Rainbow Cube Rainbow Cube 3,000"
+          "reward": "Crystals 5,000 Rainbow Cube 3,000"
         },
         {
           "code": "XMASINKINGDOM",
@@ -1290,7 +1290,7 @@
         },
         {
           "code": "TRENDYCOOKIESYT",
-          "reward": "Crystals 3,000 Rainbow Cube Rainbow Cube 1,500 Choco Chalk Choco Chalk 1,000"
+          "reward": "Crystals 3,000 Rainbow Cube 1,500 Choco Chalk 1,000"
         },
         {
           "code": "THANX300MPLAYERS",
@@ -1298,14 +1298,14 @@
         },
         {
           "code": "SPECIALONAIR",
-          "reward": "Fateful Cookie Cutter Fateful Cookie Cutter 15 Crystals 5,000 Rainbow Cube Rainbow Cube 4,500 Radiant Beascuit Dough Radiant Beascuit Dough 200 Butter Amber Butter Amber 3"
+          "reward": "Fateful Cookie Cutter 15 Crystals 5,000 Rainbow Cube 4,500 Radiant Beascuit Dough 200 Butter Amber 3"
         }
       ],
       "expired": [],
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "shindo-life": {
       "slug": "shindo-life",
@@ -1436,7 +1436,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "blade-ball": {
       "slug": "blade-ball",
@@ -1563,7 +1563,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "sols-rng": {
       "slug": "sols-rng",
@@ -1646,7 +1646,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "fruit-battlegrounds": {
       "slug": "fruit-battlegrounds",
@@ -1664,7 +1664,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "tower-defense-simulator": {
       "slug": "tower-defense-simulator",
@@ -1747,7 +1747,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "anime-adventures": {
       "slug": "anime-adventures",
@@ -1758,7 +1758,7 @@
       "active": [
         {
           "code": "2MILLIONFAVES",
-          "reward": "Star Remnant Gems 2000 Gems 2000 Gems"
+          "reward": "Star Remnant Gems 2000 Gems"
         },
         {
           "code": "CELESTIALCOMPASSU21",
@@ -1780,11 +1780,11 @@
       "expired": [
         {
           "code": "2BILLIONAA",
-          "reward": "50x Star Remnant Star Remnant Gems 500 Gems 500 Gems Stars 5000 Stars 5000 Stars"
+          "reward": "50x Star Remnant Gems 500 Gems Stars 5000 Stars"
         },
         {
           "code": "UPD20INCOMING",
-          "reward": "Star Remnant Gems 500 Gems 500 Gems Stars 2000 Stars 2000 Stars"
+          "reward": "Star Remnant Gems 500 Gems Stars 2000 Stars"
         },
         {
           "code": "DUNGEONS",
@@ -1792,31 +1792,31 @@
         },
         {
           "code": "UPDATESOON5189",
-          "reward": "Gems 500 Gems 500 Gems"
+          "reward": "Gems 500 Gems"
         },
         {
           "code": "ASSASSIN",
-          "reward": "Gems 500 Gems 500 Gems Stars 1500 Stars 1500 Stars"
+          "reward": "Gems 500 Gems Stars 1500 Stars"
         },
         {
           "code": "UPDSOON",
-          "reward": "Gems 500 Gems 500 Gems Stars 1500 Stars 1500 Stars"
+          "reward": "Gems 500 Gems Stars 1500 Stars"
         },
         {
           "code": "HOLIDAYS2024",
-          "reward": "Gems 500 Gems 500 Gems Stars 1500 Stars 1500 Stars"
+          "reward": "Gems 500 Gems Stars 1500 Stars"
         },
         {
           "code": "MERRYCHRISTMAS2",
-          "reward": "Gems 500 Gems 500 Gems Stars 1500 Stars 1500 Stars"
+          "reward": "Gems 500 Gems Stars 1500 Stars"
         },
         {
           "code": "SHUTDOWNCODE1230",
-          "reward": "Gems 500 Gems 500 Gems Stars 1500 Stars 1500 Stars"
+          "reward": "Gems 500 Gems Stars 1500 Stars"
         },
         {
           "code": "HOLYGRAIL",
-          "reward": "Gems 500 Gems 500 Gems"
+          "reward": "Gems 500 Gems"
         },
         {
           "code": "BILLION",
@@ -1824,17 +1824,17 @@
         },
         {
           "code": "REASON2FIGHT",
-          "reward": "Gems 500 Gems 500 Gems (confirmation needed)"
+          "reward": "Gems 500 Gems (confirmation needed)"
         },
         {
           "code": "TOURNAMENTUIFIX",
-          "reward": "Gems 500 Gems 500 Gems"
+          "reward": "Gems 500 Gems"
         }
       ],
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "all-star-tower-defense": {
       "slug": "all-star-tower-defense",
@@ -1945,7 +1945,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "honkai-impact-3rd": {
       "slug": "honkai-impact-3rd",
@@ -2058,7 +2058,7 @@
       ],
       "new_drop_at": "2026-12-21T18:40:48+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "dandys-world": {
       "slug": "dandys-world",
@@ -2141,7 +2141,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "doors": {
       "slug": "doors",
@@ -2296,7 +2296,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "grand-piece-online": {
       "slug": "grand-piece-online",
@@ -2383,7 +2383,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "dragon-adventures": {
       "slug": "dragon-adventures",
@@ -2482,7 +2482,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "afk-arena": {
       "slug": "afk-arena",
@@ -2605,7 +2605,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "anime-last-stand": {
       "slug": "anime-last-stand",
@@ -2704,7 +2704,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "ro-ghoul": {
       "slug": "ro-ghoul",
@@ -2726,7 +2726,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "solo-leveling-arise": {
       "slug": "solo-leveling-arise",
@@ -2752,7 +2752,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "reverse-1999": {
       "slug": "reverse-1999",
@@ -2887,7 +2887,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-18T18:39:01+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "warframe": {
       "slug": "warframe",
@@ -2982,7 +2982,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "king-legacy": {
       "slug": "king-legacy",
@@ -3062,7 +3062,7 @@
       ],
       "new_drop_at": "2026-12-22T15:05:32+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "anime-reborn": {
       "slug": "anime-reborn",
@@ -3269,7 +3269,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-15T13:22:19+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "99-nights-in-the-forest": {
       "slug": "99-nights-in-the-forest",
@@ -3300,7 +3300,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-15T13:22:19+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "pressure": {
       "slug": "pressure",
@@ -3387,7 +3387,7 @@
       ],
       "new_drop_at": "2026-12-22T15:05:32+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     },
     "infinity-nikki": {
       "slug": "infinity-nikki",
@@ -3473,7 +3473,7 @@
       ],
       "new_drop_at": "2026-12-22T15:05:32+00:00",
       "verified_date": "Dec 22, 2026",
-      "last_checked": "2026-12-22T15:08:37+00:00"
+      "last_checked": "2026-12-22T15:11:53+00:00"
     }
   }
 }
