@@ -2,43 +2,6 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
-## King Legacy (16 Active) — https://dailylootcodes.com/games/king-legacy/
-**Target:** r/KingLegacy | #KingLegacy | FB Gaming Groups
-### X Post
-```text
-🚨 King Legacy NEW Codes (December 2026)! 16 active rewards verified today (incl. DinoxLive -> Money 100,000).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/king-legacy/
-
-#KingLegacy #RobloxCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 16 Working King Legacy Codes (Verified Today)
-```markdown
-Compiled and verified all **16 currently active King Legacy promo codes** today:
-
-• DinoxLive — Money 100,000
-• Peodiz — Money 100,000
-• TRADE8SLOTS — Money 100,000
-• 4BVISITS — Gems1 40
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/king-legacy/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 KING LEGACY ACTIVE CODES (December 2026) — 16 WORKING TODAY!
-
-Top verified drops right now:
-• DinoxLive — Money 100,000
-• Peodiz — Money 100,000
-• TRADE8SLOTS — Money 100,000
-• 4BVISITS — Gems1 40
-
-Claim all 16 codes step-by-step here 👉 https://dailylootcodes.com/games/king-legacy/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
 ## Pressure (3 Active) — https://dailylootcodes.com/games/pressure/
 **Target:** r/PressureRoblox | #Pressure | FB Gaming Groups
 ### X Post
@@ -74,36 +37,36 @@ Claim all 3 codes step-by-step here 👉 https://dailylootcodes.com/games/pressu
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
-## Infinity Nikki (2 Active) — https://dailylootcodes.com/games/infinity-nikki/
-**Target:** r/InfinityNikki | #InfinityNikki | FB Gaming Groups
+## Dandy's World (2 Active) — https://dailylootcodes.com/games/dandys-world/
+**Target:** r/DandysWorld_ | #DandysWorld | FB Gaming Groups
 ### X Post
 ```text
-🚨 Infinity Nikki NEW Codes (December 2026)! 2 active rewards verified today (incl. EYESONTHEGOLDENFEAST -> Flavorful Moments).
+🚨 Dandy's World NEW Codes (December 2026)! 2 active rewards verified today (incl. ICHOR -> 50 Ichor).
 
 Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/infinity-nikki/
+https://dailylootcodes.com/games/dandys-world/
 
-#InfinityNikki #GamingCodes
+#DandysWorld #RobloxCodes
 ```
 ### Reddit Post
-**Title:** [December 2026] All 2 Working Infinity Nikki Codes (Verified Today)
+**Title:** [December 2026] All 2 Working Dandy's World Codes (Verified Today)
 ```markdown
-Compiled and verified all **2 currently active Infinity Nikki promo codes** today:
+Compiled and verified all **2 currently active Dandy's World promo codes** today:
 
-• EYESONTHEGOLDENFEAST — Flavorful Moments
-• MOMOWISHESNIKKILISTENS — Diamond 200 Diamond Bling 20K Bling
+• ICHOR — 50 Ichor
+• AD2026 — "American Dream 2026" Profile Print
 
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/infinity-nikki/
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/dandys-world/
 ```
 ### Facebook Group / WhatsApp / Discord
 ```text
-🎁 INFINITY NIKKI ACTIVE CODES (December 2026) — 2 WORKING TODAY!
+🎁 DANDY'S WORLD ACTIVE CODES (December 2026) — 2 WORKING TODAY!
 
 Top verified drops right now:
-• EYESONTHEGOLDENFEAST — Flavorful Moments
-• MOMOWISHESNIKKILISTENS — Diamond 200 Diamond Bling 20K Bling
+• ICHOR — 50 Ichor
+• AD2026 — "American Dream 2026" Profile Print
 
-Claim all 2 codes step-by-step here 👉 https://dailylootcodes.com/games/infinity-nikki/
+Claim all 2 codes step-by-step here 👉 https://dailylootcodes.com/games/dandys-world/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
@@ -289,5 +252,42 @@ Top verified drops right now:
 • LegendoftheGrail — Clear Drop 30 Simple Insight Package 2 Enlighten III 3 Sharpodonty 20000
 
 Claim all 16 codes step-by-step here 👉 https://dailylootcodes.com/games/reverse-1999/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## King Legacy (16 Active) — https://dailylootcodes.com/games/king-legacy/
+**Target:** r/KingLegacy | #KingLegacy | FB Gaming Groups
+### X Post
+```text
+🚨 King Legacy NEW Codes (December 2026)! 16 active rewards verified today (incl. DinoxLive -> Money 100,000).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/king-legacy/
+
+#KingLegacy #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 16 Working King Legacy Codes (Verified Today)
+```markdown
+Compiled and verified all **16 currently active King Legacy promo codes** today:
+
+• DinoxLive — Money 100,000
+• Peodiz — Money 100,000
+• TRADE8SLOTS — Money 100,000
+• 4BVISITS — Gems1 40
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/king-legacy/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 KING LEGACY ACTIVE CODES (December 2026) — 16 WORKING TODAY!
+
+Top verified drops right now:
+• DinoxLive — Money 100,000
+• Peodiz — Money 100,000
+• TRADE8SLOTS — Money 100,000
+• 4BVISITS — Gems1 40
+
+Claim all 16 codes step-by-step here 👉 https://dailylootcodes.com/games/king-legacy/
 (Bookmark it — updates every 3 hours automatically!)
 ```
