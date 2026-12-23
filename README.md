@@ -1,6 +1,6 @@
 # DailyLootCodes.com — Automated Game Redeem Code Vault
 
-Live 24×7 automated tracker indexing **326 verified active promo codes** across **35 games** (updated every 3 hours on Cloudflare Pages).
+Live 24×7 automated tracker indexing **325 verified active promo codes** across **35 games** (updated every 3 hours on Cloudflare Pages).
 
 - **Live Portal:** https://dailylootcodes.com/
 - **New Drops Today:** https://dailylootcodes.com/new-codes/
@@ -34,7 +34,7 @@ Live 24×7 automated tracker indexing **326 verified active promo codes** across
 | Anime Adventures | Roblox | 5 active | [https://dailylootcodes.com/games/anime-adventures/](https://dailylootcodes.com/games/anime-adventures/) |
 | All Star Tower Defense | Roblox | 9 active | [https://dailylootcodes.com/games/all-star-tower-defense/](https://dailylootcodes.com/games/all-star-tower-defense/) |
 | Honkai Impact 3rd | PC / Mobile | 9 active | [https://dailylootcodes.com/games/honkai-impact-3rd/](https://dailylootcodes.com/games/honkai-impact-3rd/) |
-| Dandy's World | Roblox | 2 active | [https://dailylootcodes.com/games/dandys-world/](https://dailylootcodes.com/games/dandys-world/) |
+| Dandy's World | Roblox | 1 active | [https://dailylootcodes.com/games/dandys-world/](https://dailylootcodes.com/games/dandys-world/) |
 | DOORS | Roblox | 20 active | [https://dailylootcodes.com/games/doors/](https://dailylootcodes.com/games/doors/) |
 | Grand Piece Online | Roblox | 3 active | [https://dailylootcodes.com/games/grand-piece-online/](https://dailylootcodes.com/games/grand-piece-online/) |
 | Dragon Adventures | Roblox | 6 active | [https://dailylootcodes.com/games/dragon-adventures/](https://dailylootcodes.com/games/dragon-adventures/) |
