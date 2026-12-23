@@ -144,6 +144,43 @@ Claim all 19 codes step-by-step here 👉 https://dailylootcodes.com/games/gensh
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
+## Honkai: Star Rail (9 Active) — https://dailylootcodes.com/games/honkai-star-rail/
+**Target:** r/gachagaming | #HonkaiStarRail | FB Gaming Groups
+### X Post
+```text
+🚨 Honkai: Star Rail NEW Codes (December 2026)! 9 active rewards verified today (incl. STARRAILGIFT -> Stellar Jade x100, Traveler's Guide x4, ).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/honkai-star-rail/
+
+#HonkaiStarRail #GamingCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 9 Working Honkai: Star Rail Codes (Verified Today)
+```markdown
+Compiled and verified all **9 currently active Honkai: Star Rail promo codes** today:
+
+• STARRAILGIFT — Stellar Jade x100, Traveler's Guide x4, Bottled Soda x5, Credit x50,000
+• 4TKSX77Y58QK — Free items
+• CREATIONNYMPH — Stellar Jade x60, Fuel x1, Heroic Variable x1
+• OMEGA — Stellar Jade x60, Fuel x1
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/honkai-star-rail/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 HONKAI: STAR RAIL ACTIVE CODES (December 2026) — 9 WORKING TODAY!
+
+Top verified drops right now:
+• STARRAILGIFT — Stellar Jade x100, Traveler's Guide x4, Bottled Soda x5, Credit x50,000
+• 4TKSX77Y58QK — Free items
+• CREATIONNYMPH — Stellar Jade x60, Fuel x1, Heroic Variable x1
+• OMEGA — Stellar Jade x60, Fuel x1
+
+Claim all 9 codes step-by-step here 👉 https://dailylootcodes.com/games/honkai-star-rail/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
 ## Anime Reborn (33 Active) — https://dailylootcodes.com/games/anime-reborn/
 **Target:** r/AnimeReborn | #AnimeReborn | FB Gaming Groups
 ### X Post
@@ -252,42 +289,5 @@ Top verified drops right now:
 • LegendoftheGrail — Clear Drop 30 Simple Insight Package 2 Enlighten III 3 Sharpodonty 20000
 
 Claim all 16 codes step-by-step here 👉 https://dailylootcodes.com/games/reverse-1999/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## AFK Arena (12 Active) — https://dailylootcodes.com/games/afk-arena/
-**Target:** r/afkarena | #AFKArena | FB Gaming Groups
-### X Post
-```text
-🚨 AFK Arena NEW Codes (December 2026)! 12 active rewards verified today (incl. misevj66yi -> 60 Rare Hero Soulstones , 500 Diamonds ,).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/afk-arena/
-
-#AFKArena #GamingCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 12 Working AFK Arena Codes (Verified Today)
-```markdown
-Compiled and verified all **12 currently active AFK Arena promo codes** today:
-
-• misevj66yi — 60 Rare Hero Soulstones , 500 Diamonds , 5 Common Hero Scrolls
-• afk888 — 300 Diamonds , 20,000 Gold , and 100 Hero's Essence
-• uf4shqjngq — 30 Common Hero Scrolls
-• talene2022 — 300 Diamonds and 300K Gold
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/afk-arena/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 AFK ARENA ACTIVE CODES (December 2026) — 12 WORKING TODAY!
-
-Top verified drops right now:
-• misevj66yi — 60 Rare Hero Soulstones , 500 Diamonds , 5 Common Hero Scrolls
-• afk888 — 300 Diamonds , 20,000 Gold , and 100 Hero's Essence
-• uf4shqjngq — 30 Common Hero Scrolls
-• talene2022 — 300 Diamonds and 300K Gold
-
-Claim all 12 codes step-by-step here 👉 https://dailylootcodes.com/games/afk-arena/
 (Bookmark it — updates every 3 hours automatically!)
 ```
