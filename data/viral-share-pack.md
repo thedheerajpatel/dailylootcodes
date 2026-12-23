@@ -37,11 +37,11 @@ Claim all 3 codes step-by-step here 👉 https://dailylootcodes.com/games/pressu
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
-## Dandy's World (2 Active) — https://dailylootcodes.com/games/dandys-world/
+## Dandy's World (1 Active) — https://dailylootcodes.com/games/dandys-world/
 **Target:** r/DandysWorld_ | #DandysWorld | FB Gaming Groups
 ### X Post
 ```text
-🚨 Dandy's World NEW Codes (December 2026)! 2 active rewards verified today (incl. ICHOR -> 50 Ichor).
+🚨 Dandy's World NEW Codes (December 2026)! 1 active rewards verified today (incl. ICHOR -> 50 Ichor).
 
 Full verified list + 1-tap copy 👇
 https://dailylootcodes.com/games/dandys-world/
@@ -49,61 +49,22 @@ https://dailylootcodes.com/games/dandys-world/
 #DandysWorld #RobloxCodes
 ```
 ### Reddit Post
-**Title:** [December 2026] All 2 Working Dandy's World Codes (Verified Today)
+**Title:** [December 2026] All 1 Working Dandy's World Codes (Verified Today)
 ```markdown
-Compiled and verified all **2 currently active Dandy's World promo codes** today:
+Compiled and verified all **1 currently active Dandy's World promo codes** today:
 
 • ICHOR — 50 Ichor
-• AD2026 — "American Dream 2026" Profile Print
 
 Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/dandys-world/
 ```
 ### Facebook Group / WhatsApp / Discord
 ```text
-🎁 DANDY'S WORLD ACTIVE CODES (December 2026) — 2 WORKING TODAY!
+🎁 DANDY'S WORLD ACTIVE CODES (December 2026) — 1 WORKING TODAY!
 
 Top verified drops right now:
 • ICHOR — 50 Ichor
-• AD2026 — "American Dream 2026" Profile Print
 
-Claim all 2 codes step-by-step here 👉 https://dailylootcodes.com/games/dandys-world/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Genshin Impact (19 Active) — https://dailylootcodes.com/games/genshin-impact/
-**Target:** r/gachagaming | #GenshinImpact | FB Gaming Groups
-### X Post
-```text
-🚨 Genshin Impact NEW Codes (December 2026)! 19 active rewards verified today (incl. PJ2KEBRAYSRM -> Primogem ×60, Adventurer's Experience ×5).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/genshin-impact/
-
-#GenshinImpact #GamingCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 19 Working Genshin Impact Codes (Verified Today)
-```markdown
-Compiled and verified all **19 currently active Genshin Impact promo codes** today:
-
-• PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
-• QYJWQVRI39BE — Primogem ×60, Adventurer's Experience ×5
-• QYJW21ZVV5Z8 — Primogem ×60, Adventurer's Experience ×5
-• QYJW92K1DS3X — Primogem ×60, Adventurer's Experience ×5
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/genshin-impact/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 GENSHIN IMPACT ACTIVE CODES (December 2026) — 19 WORKING TODAY!
-
-Top verified drops right now:
-• PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
-• QYJWQVRI39BE — Primogem ×60, Adventurer's Experience ×5
-• QYJW21ZVV5Z8 — Primogem ×60, Adventurer's Experience ×5
-• QYJW92K1DS3X — Primogem ×60, Adventurer's Experience ×5
-
-Claim all 19 codes step-by-step here 👉 https://dailylootcodes.com/games/genshin-impact/
+Claim all 1 codes step-by-step here 👉 https://dailylootcodes.com/games/dandys-world/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
@@ -289,5 +250,42 @@ Top verified drops right now:
 • 4BVISITS — Gems1 40
 
 Claim all 16 codes step-by-step here 👉 https://dailylootcodes.com/games/king-legacy/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## AFK Arena (12 Active) — https://dailylootcodes.com/games/afk-arena/
+**Target:** r/afkarena | #AFKArena | FB Gaming Groups
+### X Post
+```text
+🚨 AFK Arena NEW Codes (December 2026)! 12 active rewards verified today (incl. misevj66yi -> 60 Rare Hero Soulstones , 500 Diamonds ,).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/afk-arena/
+
+#AFKArena #GamingCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 12 Working AFK Arena Codes (Verified Today)
+```markdown
+Compiled and verified all **12 currently active AFK Arena promo codes** today:
+
+• misevj66yi — 60 Rare Hero Soulstones , 500 Diamonds , 5 Common Hero Scrolls
+• afk888 — 300 Diamonds , 20,000 Gold , and 100 Hero's Essence
+• uf4shqjngq — 30 Common Hero Scrolls
+• talene2022 — 300 Diamonds and 300K Gold
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/afk-arena/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 AFK ARENA ACTIVE CODES (December 2026) — 12 WORKING TODAY!
+
+Top verified drops right now:
+• misevj66yi — 60 Rare Hero Soulstones , 500 Diamonds , 5 Common Hero Scrolls
+• afk888 — 300 Diamonds , 20,000 Gold , and 100 Hero's Essence
+• uf4shqjngq — 30 Common Hero Scrolls
+• talene2022 — 300 Diamonds and 300K Gold
+
+Claim all 12 codes step-by-step here 👉 https://dailylootcodes.com/games/afk-arena/
 (Bookmark it — updates every 3 hours automatically!)
 ```
