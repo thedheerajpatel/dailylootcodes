@@ -1,6 +1,6 @@
 # DailyLootCodes.com — Automated Game Redeem Code Vault
 
-Live 24×7 automated tracker indexing **326 verified active promo codes** across **35 games** (updated every 3 hours on Cloudflare Pages).
+Live 24×7 automated tracker indexing **321 verified active promo codes** across **35 games** (updated every 3 hours on Cloudflare Pages).
 
 - **Live Portal:** https://dailylootcodes.com/
 - **New Drops Today:** https://dailylootcodes.com/new-codes/
@@ -10,7 +10,7 @@ Live 24×7 automated tracker indexing **326 verified active promo codes** across
 - **2026 Gaming Codes Statistics (Dataset):** https://dailylootcodes.com/gaming-codes-statistics-2026/
 - **RSS / MRSS Feed:** https://dailylootcodes.com/feed.xml
 
-## Tracked Games (December 23, 2026)
+## Tracked Games (December 24, 2026)
 
 | Game | Platform | Active Codes | Live Page |
 | :--- | :--- | :--- | :--- |
@@ -33,7 +33,7 @@ Live 24×7 automated tracker indexing **326 verified active promo codes** across
 | Tower Defense Simulator | Roblox | 2 active | [https://dailylootcodes.com/games/tower-defense-simulator/](https://dailylootcodes.com/games/tower-defense-simulator/) |
 | Anime Adventures | Roblox | 5 active | [https://dailylootcodes.com/games/anime-adventures/](https://dailylootcodes.com/games/anime-adventures/) |
 | All Star Tower Defense | Roblox | 9 active | [https://dailylootcodes.com/games/all-star-tower-defense/](https://dailylootcodes.com/games/all-star-tower-defense/) |
-| Honkai Impact 3rd | PC / Mobile | 9 active | [https://dailylootcodes.com/games/honkai-impact-3rd/](https://dailylootcodes.com/games/honkai-impact-3rd/) |
+| Honkai Impact 3rd | PC / Mobile | 4 active | [https://dailylootcodes.com/games/honkai-impact-3rd/](https://dailylootcodes.com/games/honkai-impact-3rd/) |
 | Dandy's World | Roblox | 1 active | [https://dailylootcodes.com/games/dandys-world/](https://dailylootcodes.com/games/dandys-world/) |
 | DOORS | Roblox | 20 active | [https://dailylootcodes.com/games/doors/](https://dailylootcodes.com/games/doors/) |
 | Grand Piece Online | Roblox | 3 active | [https://dailylootcodes.com/games/grand-piece-online/](https://dailylootcodes.com/games/grand-piece-online/) |
