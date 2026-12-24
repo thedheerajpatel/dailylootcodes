@@ -2,41 +2,6 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
-## Pressure (3 Active) — https://dailylootcodes.com/games/pressure/
-**Target:** r/PressureRoblox | #Pressure | FB Gaming Groups
-### X Post
-```text
-🚨 Pressure NEW Codes (December 2026)! 3 active rewards verified today (incl. ModifiersAndMovies -> 2,500 Kroner).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/pressure/
-
-#Pressure #RobloxCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 3 Working Pressure Codes (Verified Today)
-```markdown
-Compiled and verified all **3 currently active Pressure promo codes** today:
-
-• ModifiersAndMovies — 2,500 Kroner
-• wawa — 1 Ferryman's Quarter Ferryman Token
-• Gullible — 300 Kroner
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/pressure/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 PRESSURE ACTIVE CODES (December 2026) — 3 WORKING TODAY!
-
-Top verified drops right now:
-• ModifiersAndMovies — 2,500 Kroner
-• wawa — 1 Ferryman's Quarter Ferryman Token
-• Gullible — 300 Kroner
-
-Claim all 3 codes step-by-step here 👉 https://dailylootcodes.com/games/pressure/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
 ## Dandy's World (1 Active) — https://dailylootcodes.com/games/dandys-world/
 **Target:** r/DandysWorld_ | #DandysWorld | FB Gaming Groups
 ### X Post
@@ -287,5 +252,42 @@ Top verified drops right now:
 • talene2022 — 300 Diamonds and 300K Gold
 
 Claim all 12 codes step-by-step here 👉 https://dailylootcodes.com/games/afk-arena/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## Dragon Adventures (6 Active) — https://dailylootcodes.com/games/dragon-adventures/
+**Target:** r/DragonAdventures | #DragonAdventures | FB Gaming Groups
+### X Post
+```text
+🚨 Dragon Adventures NEW Codes (December 2026)! 6 active rewards verified today (incl. AESubRealm -> 1 Subrealm Preset Potion).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/dragon-adventures/
+
+#DragonAdventures #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 6 Working Dragon Adventures Codes (Verified Today)
+```markdown
+Compiled and verified all **6 currently active Dragon Adventures promo codes** today:
+
+• AESubRealm — 1 Subrealm Preset Potion
+• Fluffy — 1 FluffyTSG Preset Potion
+• Galifran — 1 Galifran Preset Potion
+• Justyblox — 1 Justyblox Preset Potion
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/dragon-adventures/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 DRAGON ADVENTURES ACTIVE CODES (December 2026) — 6 WORKING TODAY!
+
+Top verified drops right now:
+• AESubRealm — 1 Subrealm Preset Potion
+• Fluffy — 1 FluffyTSG Preset Potion
+• Galifran — 1 Galifran Preset Potion
+• Justyblox — 1 Justyblox Preset Potion
+
+Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/dragon-adventures/
 (Bookmark it — updates every 3 hours automatically!)
 ```
