@@ -1,6 +1,6 @@
 # DailyLootCodes.com — Automated Game Redeem Code Vault
 
-Live 24×7 automated tracker indexing **321 verified active promo codes** across **35 games** (updated every 3 hours on Cloudflare Pages).
+Live 24×7 automated tracker indexing **323 verified active promo codes** across **35 games** (updated every 3 hours on Cloudflare Pages).
 
 - **Live Portal:** https://dailylootcodes.com/
 - **New Drops Today:** https://dailylootcodes.com/new-codes/
@@ -21,8 +21,8 @@ Live 24×7 automated tracker indexing **321 verified active promo codes** across
 | Blue Lock: Rivals | Roblox | 3 active | [https://dailylootcodes.com/games/blue-lock-rivals/](https://dailylootcodes.com/games/blue-lock-rivals/) |
 | Bee Swarm Simulator | Roblox | 13 active | [https://dailylootcodes.com/games/bee-swarm-simulator/](https://dailylootcodes.com/games/bee-swarm-simulator/) |
 | Anime Defenders | Roblox | 31 active | [https://dailylootcodes.com/games/anime-defenders/](https://dailylootcodes.com/games/anime-defenders/) |
-| Genshin Impact | PC / Mobile / Console | 19 active | [https://dailylootcodes.com/games/genshin-impact/](https://dailylootcodes.com/games/genshin-impact/) |
-| Honkai: Star Rail | PC / Mobile / PS5 | 9 active | [https://dailylootcodes.com/games/honkai-star-rail/](https://dailylootcodes.com/games/honkai-star-rail/) |
+| Genshin Impact | PC / Mobile / Console | 20 active | [https://dailylootcodes.com/games/genshin-impact/](https://dailylootcodes.com/games/genshin-impact/) |
+| Honkai: Star Rail | PC / Mobile / PS5 | 10 active | [https://dailylootcodes.com/games/honkai-star-rail/](https://dailylootcodes.com/games/honkai-star-rail/) |
 | Zenless Zone Zero | PC / Mobile / PS5 | 7 active | [https://dailylootcodes.com/games/zenless-zone-zero/](https://dailylootcodes.com/games/zenless-zone-zero/) |
 | Wuthering Waves | PC / Mobile / PS5 | 1 active | [https://dailylootcodes.com/games/wuthering-waves/](https://dailylootcodes.com/games/wuthering-waves/) |
 | Cookie Run: Kingdom | Android / iOS / PC | 9 active | [https://dailylootcodes.com/games/cookie-run-kingdom/](https://dailylootcodes.com/games/cookie-run-kingdom/) |

@@ -2,42 +2,48 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
-## Dandy's World (1 Active) — https://dailylootcodes.com/games/dandys-world/
-**Target:** r/DandysWorld_ | #DandysWorld | FB Gaming Groups
+## Genshin Impact (20 Active) — https://dailylootcodes.com/games/genshin-impact/
+**Target:** r/gachagaming | #GenshinImpact | FB Gaming Groups
 ### X Post
 ```text
-🚨 Dandy's World NEW Codes (December 2026)! 1 active rewards verified today (incl. ICHOR -> 50 Ichor).
+🚨 Genshin Impact NEW Codes (December 2026)! 20 active rewards verified today (incl. PJ2KEBRAYSRM -> Primogem ×60, Adventurer's Experience ×5).
 
 Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/dandys-world/
+https://dailylootcodes.com/games/genshin-impact/
 
-#DandysWorld #RobloxCodes
+#GenshinImpact #GamingCodes
 ```
 ### Reddit Post
-**Title:** [December 2026] All 1 Working Dandy's World Codes (Verified Today)
+**Title:** [December 2026] All 20 Working Genshin Impact Codes (Verified Today)
 ```markdown
-Compiled and verified all **1 currently active Dandy's World promo codes** today:
+Compiled and verified all **20 currently active Genshin Impact promo codes** today:
 
-• ICHOR — 50 Ichor
+• PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
+• QYJWQVRI39BE — Primogem ×60, Adventurer's Experience ×5
+• QYJW21ZVV5Z8 — Primogem ×60, Adventurer's Experience ×5
+• QYJW92K1DS3X — Primogem ×60, Adventurer's Experience ×5
 
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/dandys-world/
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/genshin-impact/
 ```
 ### Facebook Group / WhatsApp / Discord
 ```text
-🎁 DANDY'S WORLD ACTIVE CODES (December 2026) — 1 WORKING TODAY!
+🎁 GENSHIN IMPACT ACTIVE CODES (December 2026) — 20 WORKING TODAY!
 
 Top verified drops right now:
-• ICHOR — 50 Ichor
+• PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
+• QYJWQVRI39BE — Primogem ×60, Adventurer's Experience ×5
+• QYJW21ZVV5Z8 — Primogem ×60, Adventurer's Experience ×5
+• QYJW92K1DS3X — Primogem ×60, Adventurer's Experience ×5
 
-Claim all 1 codes step-by-step here 👉 https://dailylootcodes.com/games/dandys-world/
+Claim all 20 codes step-by-step here 👉 https://dailylootcodes.com/games/genshin-impact/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
-## Honkai: Star Rail (9 Active) — https://dailylootcodes.com/games/honkai-star-rail/
+## Honkai: Star Rail (10 Active) — https://dailylootcodes.com/games/honkai-star-rail/
 **Target:** r/gachagaming | #HonkaiStarRail | FB Gaming Groups
 ### X Post
 ```text
-🚨 Honkai: Star Rail NEW Codes (December 2026)! 9 active rewards verified today (incl. STARRAILGIFT -> Stellar Jade x100, Traveler's Guide x4, ).
+🚨 Honkai: Star Rail NEW Codes (December 2026)! 10 active rewards verified today (incl. STARRAILGIFT -> Stellar Jade x100, Traveler's Guide x4, ).
 
 Full verified list + 1-tap copy 👇
 https://dailylootcodes.com/games/honkai-star-rail/
@@ -45,9 +51,9 @@ https://dailylootcodes.com/games/honkai-star-rail/
 #HonkaiStarRail #GamingCodes
 ```
 ### Reddit Post
-**Title:** [December 2026] All 9 Working Honkai: Star Rail Codes (Verified Today)
+**Title:** [December 2026] All 10 Working Honkai: Star Rail Codes (Verified Today)
 ```markdown
-Compiled and verified all **9 currently active Honkai: Star Rail promo codes** today:
+Compiled and verified all **10 currently active Honkai: Star Rail promo codes** today:
 
 • STARRAILGIFT — Stellar Jade x100, Traveler's Guide x4, Bottled Soda x5, Credit x50,000
 • 4TKSX77Y58QK — Free items
@@ -58,7 +64,7 @@ Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.co
 ```
 ### Facebook Group / WhatsApp / Discord
 ```text
-🎁 HONKAI: STAR RAIL ACTIVE CODES (December 2026) — 9 WORKING TODAY!
+🎁 HONKAI: STAR RAIL ACTIVE CODES (December 2026) — 10 WORKING TODAY!
 
 Top verified drops right now:
 • STARRAILGIFT — Stellar Jade x100, Traveler's Guide x4, Bottled Soda x5, Credit x50,000
@@ -66,7 +72,7 @@ Top verified drops right now:
 • CREATIONNYMPH — Stellar Jade x60, Fuel x1, Heroic Variable x1
 • OMEGA — Stellar Jade x60, Fuel x1
 
-Claim all 9 codes step-by-step here 👉 https://dailylootcodes.com/games/honkai-star-rail/
+Claim all 10 codes step-by-step here 👉 https://dailylootcodes.com/games/honkai-star-rail/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
