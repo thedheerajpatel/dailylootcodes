@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:38:08+00:00",
+  "updated_at": "2026-12-25T17:15:03+00:00",
   "games": {
     "blox-fruits": {
       "slug": "blox-fruits",
@@ -170,7 +170,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "dress-to-impress": {
       "slug": "dress-to-impress",
@@ -249,7 +249,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "fisch": {
       "slug": "fisch",
@@ -372,7 +372,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "anime-vanguards": {
       "slug": "anime-vanguards",
@@ -426,7 +426,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "blue-lock-rivals": {
       "slug": "blue-lock-rivals",
@@ -513,7 +513,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "bee-swarm-simulator": {
       "slug": "bee-swarm-simulator",
@@ -640,7 +640,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "anime-defenders": {
       "slug": "anime-defenders",
@@ -823,7 +823,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "genshin-impact": {
       "slug": "genshin-impact",
@@ -837,31 +837,7 @@
           "reward": "Primogem ×60, Adventurer's Experience ×5"
         },
         {
-          "code": "QYJWQVRI39BE",
-          "reward": "Primogem ×60, Adventurer's Experience ×5"
-        },
-        {
-          "code": "QYJW21ZVV5Z8",
-          "reward": "Primogem ×60, Adventurer's Experience ×5"
-        },
-        {
-          "code": "QYJW92K1DS3X",
-          "reward": "Primogem ×60, Adventurer's Experience ×5"
-        },
-        {
-          "code": "QYJWFB784MFL",
-          "reward": "Primogem ×60, Adventurer's Experience ×5"
-        },
-        {
-          "code": "KHTQ9H12ZRJO",
-          "reward": "Primogem ×60, Adventurer's Experience ×5"
-        },
-        {
           "code": "BDDXLL2RKD9S",
-          "reward": "Primogem ×60, Adventurer's Experience ×5"
-        },
-        {
-          "code": "YSUQJBOHAYII",
           "reward": "Primogem ×60, Adventurer's Experience ×5"
         },
         {
@@ -870,18 +846,6 @@
         },
         {
           "code": "GS73XOQOTQ",
-          "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5"
-        },
-        {
-          "code": "GS73XIABBB",
-          "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5"
-        },
-        {
-          "code": "GS73XANLRT",
-          "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5"
-        },
-        {
-          "code": "GS73XANALH",
           "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5"
         },
         {
@@ -897,6 +861,48 @@
           "reward": "Mora ×10000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Jueyun Chili Chicken ×5, Stir-Fried Fish Noodles ×5"
         },
         {
+          "code": "IVYY41SS212I",
+          "reward": "In-game rewards"
+        },
+        {
+          "code": "QYJWFB784MFL",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
+        },
+        {
+          "code": "GS73XIABBB",
+          "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5"
+        }
+      ],
+      "expired": [
+        {
+          "code": "QYJWQVRI39BE",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
+        },
+        {
+          "code": "QYJW21ZVV5Z8",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
+        },
+        {
+          "code": "QYJW92K1DS3X",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
+        },
+        {
+          "code": "KHTQ9H12ZRJO",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
+        },
+        {
+          "code": "YSUQJBOHAYII",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
+        },
+        {
+          "code": "GS73XANLRT",
+          "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5"
+        },
+        {
+          "code": "GS73XANALH",
+          "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5"
+        },
+        {
           "code": "GS73XDGELU",
           "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5"
         },
@@ -908,12 +914,6 @@
           "code": "IVYY6F3FI6ZM",
           "reward": "Primogem ×60, Adventurer's Experience ×5"
         },
-        {
-          "code": "IVYY41SS212I",
-          "reward": "Primogem ×60, Adventurer's Experience ×5"
-        }
-      ],
-      "expired": [
         {
           "code": "6ALMWAVKLK35",
           "reward": "Expired promo reward"
@@ -933,42 +933,12 @@
         {
           "code": "EMVDL6W28D8A",
           "reward": "Expired promo reward"
-        },
-        {
-          "code": "GENSHINGIFT",
-          "reward": "Expired promo reward"
-        },
-        {
-          "code": "HVDLLZ29Y26W",
-          "reward": "Expired promo reward"
-        },
-        {
-          "code": "HVQAUTYB8NKE",
-          "reward": "Expired promo reward"
-        },
-        {
-          "code": "JS45ETDJLKMD",
-          "reward": "Expired promo reward"
-        },
-        {
-          "code": "LA5E77CLZX5V",
-          "reward": "Expired promo reward"
-        },
-        {
-          "code": "MTLF6DKA7PQZ",
-          "reward": "Expired promo reward"
-        },
-        {
-          "code": "PAGG9M78TJBQ",
-          "reward": "Expired promo reward"
         }
       ],
-      "new_codes": [
-        "IVYY41SS212I"
-      ],
+      "new_codes": [],
       "new_drop_at": "2026-12-24T15:43:18+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "honkai-star-rail": {
       "slug": "honkai-star-rail",
@@ -1080,12 +1050,10 @@
           "reward": "60 stellar jade"
         }
       ],
-      "new_codes": [
-        "5A5VAMGNBAV3"
-      ],
+      "new_codes": [],
       "new_drop_at": "2026-12-24T15:43:18+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "zenless-zone-zero": {
       "slug": "zenless-zone-zero",
@@ -1176,7 +1144,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "wuthering-waves": {
       "slug": "wuthering-waves",
@@ -1255,7 +1223,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "cookie-run-kingdom": {
       "slug": "cookie-run-kingdom",
@@ -1305,7 +1273,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "shindo-life": {
       "slug": "shindo-life",
@@ -1436,7 +1404,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "blade-ball": {
       "slug": "blade-ball",
@@ -1563,7 +1531,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "sols-rng": {
       "slug": "sols-rng",
@@ -1646,7 +1614,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "fruit-battlegrounds": {
       "slug": "fruit-battlegrounds",
@@ -1664,7 +1632,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "tower-defense-simulator": {
       "slug": "tower-defense-simulator",
@@ -1747,7 +1715,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "anime-adventures": {
       "slug": "anime-adventures",
@@ -1834,7 +1802,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "all-star-tower-defense": {
       "slug": "all-star-tower-defense",
@@ -1945,7 +1913,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "honkai-impact-3rd": {
       "slug": "honkai-impact-3rd",
@@ -2036,7 +2004,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-21T18:40:48+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "dandys-world": {
       "slug": "dandys-world",
@@ -2115,7 +2083,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-23T15:42:40+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "doors": {
       "slug": "doors",
@@ -2270,7 +2238,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "grand-piece-online": {
       "slug": "grand-piece-online",
@@ -2357,7 +2325,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "dragon-adventures": {
       "slug": "dragon-adventures",
@@ -2456,7 +2424,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "afk-arena": {
       "slug": "afk-arena",
@@ -2579,7 +2547,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "anime-last-stand": {
       "slug": "anime-last-stand",
@@ -2678,7 +2646,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "ro-ghoul": {
       "slug": "ro-ghoul",
@@ -2700,7 +2668,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "solo-leveling-arise": {
       "slug": "solo-leveling-arise",
@@ -2726,7 +2694,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "reverse-1999": {
       "slug": "reverse-1999",
@@ -2861,7 +2829,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-18T18:39:01+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "warframe": {
       "slug": "warframe",
@@ -2956,7 +2924,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "king-legacy": {
       "slug": "king-legacy",
@@ -3034,7 +3002,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-22T15:05:32+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "anime-reborn": {
       "slug": "anime-reborn",
@@ -3241,7 +3209,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-15T13:22:19+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "99-nights-in-the-forest": {
       "slug": "99-nights-in-the-forest",
@@ -3272,7 +3240,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-15T13:22:19+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "pressure": {
       "slug": "pressure",
@@ -3283,79 +3251,85 @@
       "active": [
         {
           "code": "ModifiersAndMovies",
-          "reward": "2,500 Kroner"
+          "reward": "Gives 2500 Kroner"
         },
         {
           "code": "wawa",
-          "reward": "1 Ferryman's Quarter Ferryman Token"
+          "reward": "Gives 1 Revive (works)"
+        },
+        {
+          "code": "Sucker",
+          "reward": "Takes away 300 Kroner"
         },
         {
           "code": "Gullible",
-          "reward": "300 Kroner"
+          "reward": "Gives Takes away 300 Kroner."
         }
       ],
       "expired": [
         {
-          "code": "YOURTAKINGTOOLONG",
-          "reward": "500 Kroner"
+          "code": "slederman",
+          "reward": "Gives 2 Revives."
+        },
+        {
+          "code": "SMILEYBOMB!!!",
+          "reward": "Gives 500 Kroner."
+        },
+        {
+          "code": "sorry",
+          "reward": "Gives 150 Kroner."
+        },
+        {
+          "code": "WasteOfTime",
+          "reward": "Gives 2 Revives."
+        },
+        {
+          "code": "ApologyTour",
+          "reward": "Gives 750 Kroner."
+        },
+        {
+          "code": "Raveyard",
+          "reward": "Gives 2 Revives."
+        },
+        {
+          "code": "200M",
+          "reward": "Gives 500 Kroner."
+        },
+        {
+          "code": "Christmas!!!",
+          "reward": "Gives 300 Kroner."
+        },
+        {
+          "code": "Decay",
+          "reward": "Gives 1 Revive."
+        },
+        {
+          "code": "2YearsWasted",
+          "reward": "Gives 750 Kroner."
+        },
+        {
+          "code": "Fraud",
+          "reward": "Gives 2 Revives."
         },
         {
           "code": "MiserableLaunchOnceAgain",
-          "reward": "3 Ferryman's Quarter Ferryman Tokens"
+          "reward": "Gives 3 Revives."
+        },
+        {
+          "code": "YOURTAKINGTOOLONG",
+          "reward": "Gives 500 Kroner."
         },
         {
           "code": "1YEAR!!!",
           "reward": "1 Kroner"
-        },
-        {
-          "code": "2YearsWasted",
-          "reward": "750 Kroner"
-        },
-        {
-          "code": "Fraud",
-          "reward": "2 Ferryman's Quarter Ferryman Tokens"
-        },
-        {
-          "code": "Decay",
-          "reward": "1 Ferryman's Quarter Ferryman Token"
-        },
-        {
-          "code": "Christmas!!!",
-          "reward": "300 Kroner"
-        },
-        {
-          "code": "200M",
-          "reward": "500 Kroner"
-        },
-        {
-          "code": "Raveyard",
-          "reward": "2 Ferryman's Quarter Ferryman Tokens"
-        },
-        {
-          "code": "WasteOfTime",
-          "reward": "2 Ferryman's Quarter Ferryman Tokens"
-        },
-        {
-          "code": "ApologyTour",
-          "reward": "750 Kroner"
-        },
-        {
-          "code": "sorry",
-          "reward": "150 Kroner"
-        },
-        {
-          "code": "slederman",
-          "reward": "2 Ferryman's Quarter Ferryman Tokens"
-        },
-        {
-          "code": "SMILEYBOMB!!!",
-          "reward": "500 Kroner"
         }
       ],
-      "new_codes": [],
-      "new_drop_at": "2026-12-22T15:05:32+00:00",
-      "verified_date": "Dec 24, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "new_codes": [
+        "Sucker"
+      ],
+      "new_drop_at": "2026-12-25T17:13:27+00:00",
+      "verified_date": "Dec 25, 2026",
+      "last_checked": "2026-12-25T17:15:03+00:00"
     },
     "infinity-nikki": {
       "slug": "infinity-nikki",
@@ -3438,7 +3412,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-22T15:05:32+00:00",
       "verified_date": "Dec 25, 2026",
-      "last_checked": "2026-12-25T15:38:08+00:00"
+      "last_checked": "2026-12-25T17:15:03+00:00"
     }
   }
 }

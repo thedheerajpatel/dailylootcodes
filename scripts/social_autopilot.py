@@ -53,6 +53,7 @@ def post_pinterest(slug: str, gdata: dict[str, Any], token: str, board_id: str) 
     month_year = dt.datetime.now(dt.timezone.utc).strftime("%B %Y")
     name = gdata["name"]
     tags = " ".join(f"#{t}" for t in HASHTAGS.get(gdata.get("category", "roblox"), []))
+    today_tag = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
     payload = {
         "board_id": board_id,
         "title": f"{name} Codes ({month_year}) — {count} Working Promo Codes",
@@ -63,7 +64,7 @@ def post_pinterest(slug: str, gdata: dict[str, Any], token: str, board_id: str) 
         "link": f"{SITE_URL}/games/{slug}/",
         "media_source": {
             "source_type": "image_url",
-            "url": f"{SITE_URL}/pins/{slug}.png",
+            "url": f"{SITE_URL}/pins/{slug}.png?v={today_tag}",
         },
         "alt_text": f"{name} active redeem codes for {month_year}",
     }
@@ -443,15 +444,29 @@ def build_tech_digest_markdown(db: dict[str, Any]) -> tuple[str, str]:
     games = db.get("games", {})
     total_active = sum(len(g.get("active", [])) for g in games.values())
     rows = []
+    fresh_highlights = []
     for slug, g in games.items():
         cnt = len(g.get("active", []))
         rows.append(f"| [{g['name']}]({SITE_URL}/games/{slug}/) | {g['platform']} | {cnt} active | [{SITE_URL}/games/{slug}/]({SITE_URL}/games/{slug}/) |")
+        if g.get("new_codes"):
+            fresh_highlights.append(f"- **{g['name']}**: `{', '.join(g['new_codes'][:3])}` -> [Claim Here]({SITE_URL}/games/{slug}/)")
+
+    fresh_section = ""
+    if fresh_highlights:
+        fresh_section = "\n### Fresh Verified Code Drops\n" + "\n".join(fresh_highlights[:8]) + "\n"
 
     title = f"Automating Live Game Promo Code Tracking Across {len(games)} Ecosystems ({date_str})"
     body = f"""Keeping track of live promotional codes across Roblox, HoYoverse, and mobile RPG titles requires parsing structured wiki tables, public JSON endpoints, and static edge caching without heavy server costs.
 
 On [DailyLootCodes.com]({SITE_URL}/), our open static pipeline refreshes every 3 hours via GitHub Actions and deploys to Cloudflare Pages, currently indexing **{total_active} verified active codes** across **{len(games)} tracked titles**.
 
+### Live Category Hubs
+- [Today's New Drops]({SITE_URL}/new-codes/)
+- [Working Roblox Promo Codes]({SITE_URL}/roblox-codes/)
+- [HoYoverse & Gacha Codes]({SITE_URL}/gacha-codes/)
+- [Mobile & Cross-Platform Codes]({SITE_URL}/mobile-codes/)
+- [2026 Gaming Promo Codes Statistics]({SITE_URL}/gaming-codes-statistics-2026/)
+{fresh_section}
 ### Live Tracked Game Endpoints & Pages ({date_str})
 
 | Game | Platform | Status | Live Tracker |
@@ -470,9 +485,9 @@ Explore the full live vault at [{SITE_URL}/]({SITE_URL}/).
 
 
 def maybe_post_devto(db: dict[str, Any], state: dict[str, Any], api_key: str) -> None:
-    """Publish a Dev.to automation/data digest at most once every 72 hours."""
+    """Publish a Dev.to automation/data digest at most once every 48 hours."""
     now_ts = int(dt.datetime.now(dt.timezone.utc).timestamp())
-    if now_ts - int(state.get("last_devto_ts", 0)) < 72 * 3600:
+    if now_ts - int(state.get("last_devto_ts", 0)) < 48 * 3600:
         return
     title, body = build_tech_digest_markdown(db)
     resp = requests.post(

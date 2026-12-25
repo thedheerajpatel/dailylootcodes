@@ -99,6 +99,14 @@
   function mountBannerSlot(slotEl, cfg) {
     return new Promise((resolve) => {
       if (!slotEl || !cfg || !cfg.key) return resolve();
+      let settled = false;
+      const done = () => {
+        if (!settled) {
+          settled = true;
+          resolve();
+        }
+      };
+      const timer = setTimeout(done, 1500);
       slotEl.style.minHeight = `${cfg.height}px`;
       window.atOptions = {
         key: cfg.key,
@@ -110,8 +118,8 @@
       const invokeScript = document.createElement("script");
       invokeScript.src = cfg.scriptSrc || `https://www.highperformanceformat.com/${cfg.key}/invoke.js`;
       invokeScript.dataset.cfasync = "false";
-      invokeScript.onload = resolve;
-      invokeScript.onerror = resolve;
+      invokeScript.onload = () => { clearTimeout(timer); done(); };
+      invokeScript.onerror = () => { clearTimeout(timer); done(); };
       slotEl.appendChild(invokeScript);
     });
   }
@@ -539,7 +547,6 @@
     initCopyAllCodes();
     initPWA();
     hydrateClaimedButtons();
-    // Defer non-critical ad script injection slightly so LCP renders immediately
-    setTimeout(initAds, 350);
+    initAds();
   });
 })();

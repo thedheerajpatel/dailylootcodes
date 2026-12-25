@@ -44,6 +44,7 @@ GAMES: list[dict[str, Any]] = [
         "slug": "dress-to-impress",
         "name": "Dress To Impress",
         "short": "DTI",
+        "aliases": ["DTI"],
         "category": "roblox",
         "platform": "Roblox",
         "source_type": "fandom",
@@ -120,6 +121,7 @@ GAMES: list[dict[str, Any]] = [
         "slug": "bee-swarm-simulator",
         "name": "Bee Swarm Simulator",
         "short": "BS",
+        "aliases": ["BSS", "Bee Swarm"],
         "category": "roblox",
         "platform": "Roblox",
         "source_type": "fandom",
@@ -158,6 +160,7 @@ GAMES: list[dict[str, Any]] = [
         "slug": "genshin-impact",
         "name": "Genshin Impact",
         "short": "GI",
+        "aliases": ["Genshin"],
         "category": "gacha",
         "platform": "PC / Mobile / Console",
         "source_type": "hoyo",
@@ -174,6 +177,7 @@ GAMES: list[dict[str, Any]] = [
         "slug": "honkai-star-rail",
         "name": "Honkai: Star Rail",
         "short": "SR",
+        "aliases": ["HSR", "Star Rail"],
         "category": "gacha",
         "platform": "PC / Mobile / PS5",
         "source_type": "hoyo",
@@ -190,6 +194,7 @@ GAMES: list[dict[str, Any]] = [
         "slug": "zenless-zone-zero",
         "name": "Zenless Zone Zero",
         "short": "ZZ",
+        "aliases": ["ZZZ"],
         "category": "gacha",
         "platform": "PC / Mobile / PS5",
         "source_type": "hoyo",
@@ -206,6 +211,7 @@ GAMES: list[dict[str, Any]] = [
         "slug": "wuthering-waves",
         "name": "Wuthering Waves",
         "short": "WW",
+        "aliases": ["WuWa"],
         "category": "gacha",
         "platform": "PC / Mobile / PS5",
         "source_type": "fandom",
@@ -225,6 +231,7 @@ GAMES: list[dict[str, Any]] = [
         "slug": "cookie-run-kingdom",
         "name": "Cookie Run: Kingdom",
         "short": "CK",
+        "aliases": ["CRK", "Cookie Run Kingdom"],
         "category": "mobile",
         "platform": "Android / iOS / PC",
         "source_type": "fandom",
@@ -320,6 +327,7 @@ GAMES: list[dict[str, Any]] = [
         "slug": "tower-defense-simulator",
         "name": "Tower Defense Simulator",
         "short": "TDS",
+        "aliases": ["TDS"],
         "category": "roblox",
         "platform": "Roblox",
         "source_type": "fandom",
@@ -359,6 +367,7 @@ GAMES: list[dict[str, Any]] = [
         "slug": "all-star-tower-defense",
         "name": "All Star Tower Defense",
         "short": "ASTD",
+        "aliases": ["ASTD"],
         "category": "roblox",
         "platform": "Roblox",
         "source_type": "fandom",
@@ -378,6 +387,7 @@ GAMES: list[dict[str, Any]] = [
         "slug": "honkai-impact-3rd",
         "name": "Honkai Impact 3rd",
         "short": "HI3",
+        "aliases": ["HI3"],
         "category": "gacha",
         "platform": "PC / Mobile",
         "source_type": "fandom",
@@ -397,6 +407,7 @@ GAMES: list[dict[str, Any]] = [
         "slug": "dandys-world",
         "name": "Dandy's World",
         "short": "DW",
+        "aliases": ["Dandy World"],
         "category": "roblox",
         "platform": "Roblox",
         "is_trending": True,
@@ -439,6 +450,7 @@ GAMES: list[dict[str, Any]] = [
         "slug": "grand-piece-online",
         "name": "Grand Piece Online",
         "short": "GPO",
+        "aliases": ["GPO"],
         "category": "roblox",
         "platform": "Roblox",
         "is_trending": True,
@@ -503,6 +515,7 @@ GAMES: list[dict[str, Any]] = [
         "slug": "anime-last-stand",
         "name": "Anime Last Stand",
         "short": "ALS",
+        "aliases": ["ALS"],
         "category": "roblox",
         "platform": "Roblox",
         "is_trending": True,
@@ -545,6 +558,7 @@ GAMES: list[dict[str, Any]] = [
         "slug": "solo-leveling-arise",
         "name": "Solo Leveling: ARISE",
         "short": "SLA",
+        "aliases": ["SLA", "Solo Leveling Arise"],
         "category": "gacha",
         "platform": "PC / Android / iOS",
         "is_trending": True,
@@ -650,6 +664,7 @@ GAMES: list[dict[str, Any]] = [
         "slug": "99-nights-in-the-forest",
         "name": "99 Nights in the Forest",
         "short": "99",
+        "aliases": ["99 Nights"],
         "category": "roblox",
         "platform": "Roblox",
         "is_trending": True,
@@ -676,7 +691,7 @@ GAMES: list[dict[str, Any]] = [
         "is_trending": True,
         "subreddit": "PressureRoblox",
         "source_type": "fandom",
-        "url": "https://urbanshade.org/w/api.php?action=parse&page=Codes&prop=text&format=json",
+        "url": "https://pressure.fandom.com/api.php?action=parse&page=Codes&prop=text&format=json",
         "table_index": 0,
         "expired_table_index": None,
         "code_col_hints": ["code"],
@@ -713,11 +728,30 @@ GAMES: list[dict[str, Any]] = [
 ]
 
 
+BROWSER_UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
+
+
 def fetch_json(url: str, timeout: int = 12) -> Any:
-    """Fetch JSON from an upstream endpoint with a polite User-Agent."""
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.loads(resp.read().decode("utf-8", "ignore"))
+    """Fetch JSON from an upstream endpoint, falling back to browser headers on 403/429."""
+    headers = {"User-Agent": USER_AGENT, "Accept": "application/json,text/html,*/*"}
+    try:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8", "ignore"))
+    except urllib.error.HTTPError as exc:
+        if exc.code not in (403, 429):
+            raise
+        fallback_headers = {
+            "User-Agent": BROWSER_UA,
+            "Accept": "application/json,text/html,*/*",
+            "Accept-Language": "en-US,en;q=0.9",
+        }
+        req = urllib.request.Request(url, headers=fallback_headers)
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8", "ignore"))
 
 
 class _CellTextParser(HTMLParser):
@@ -1210,8 +1244,9 @@ def build_homepage(db: dict[str, Any]) -> None:
         else:
             badge_txt = f"{count} Active Codes" if count > 0 else "Updated Today"
         trending_tag = " trending viral new" if game.get("is_trending") else ""
+        alias_terms = " ".join(game.get("aliases", []))
         reward_terms = " ".join(str(item.get("reward", "")) for item in active[:6])
-        search_terms = f"{game['name']} {game['platform']} {game['category']}{trending_tag} codes {reward_terms}"
+        search_terms = f"{game['name']} {alias_terms} {game['platform']} {game['category']}{trending_tag} codes {reward_terms}"
         cards_html.append(
             f"""        <article class="game-card" data-game-card data-slug="{game['slug']}" data-category="{game['category']}" data-search="{html.escape(search_terms)}">
           <div class="game-card-top">
@@ -1469,10 +1504,16 @@ def build_game_pages(db: dict[str, Any]) -> None:
             for r in related
         )
 
+        aliases = game.get("aliases", [])
+        primary_alias = aliases[0] if aliases else ""
+        alias_tag = f" ({primary_alias})" if primary_alias else ""
+        alias_note = f" · aka {', '.join(aliases)}" if aliases else ""
+        last_checked = gdata.get("last_checked") or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
         faq_items = [
             (
-                f"What are the working {game['name']} codes for {month_year}?",
-                f"There are currently {len(active)} active {game['name']} codes verified as of {vdate} on DailyLootCodes.com. The list is re-checked against developer sources every 3 hours.",
+                f"What are the working {game['name']}{alias_tag} codes for {month_year}?",
+                f"There are currently {len(active)} active {game['name']}{alias_tag} codes verified as of {vdate} on DailyLootCodes.com. The list is re-checked against developer sources every 3 hours.",
             ),
             (
                 f"How do I redeem {game['name']} codes?",
@@ -1536,10 +1577,34 @@ def build_game_pages(db: dict[str, Any]) -> None:
         tg_href = f"https://t.me/share/url?url={share_url_enc}&text={tg_text}"
 
         top_reward = (active[0].get("reward", "")[:55].strip(" -|•") if active else "Free in-game rewards")
-        seo_title = f"{game['name']} Codes ({month_year}) — {len(active)} Working | {SITE_NAME}"
-        seo_desc = (
-            f"{len(active)} working {game['name']} codes verified {vdate}: "
-            f"claim {top_reward} & more. 1-tap copy and live active list on {SITE_NAME}."
+        sample_codes = " & ".join(item["code"] for item in active[:2])
+        title_candidate = f"{game['name']}{alias_tag} Codes ({month_short}) — {len(active)} Working | {SITE_NAME}"
+        if len(title_candidate) <= 70:
+            seo_title = title_candidate
+        else:
+            seo_title = f"{game['name']} Codes ({month_short}) — {len(active)} Working | {SITE_NAME}"
+
+        if active:
+            seo_desc = (
+                f"{len(active)} working {game['name']}{alias_tag} codes verified {vdate} "
+                f"(try {sample_codes}): claim {top_reward}. 1-tap copy on {SITE_NAME}."
+            )
+        else:
+            seo_desc = (
+                f"Live {game['name']}{alias_tag} promo code tracker checked {vdate}. "
+                f"Bookmark for the next developer drop on {SITE_NAME}."
+            )
+
+        schema.append(
+            {
+                "@context": "https://schema.org",
+                "@type": "WebPage",
+                "name": seo_title,
+                "description": seo_desc,
+                "url": canonical,
+                "dateModified": last_checked,
+                "inLanguage": "en",
+            }
         )
         head = render_head(
             title=seo_title,
@@ -1550,6 +1615,12 @@ def build_game_pages(db: dict[str, Any]) -> None:
             og_image=f"{SITE_URL}/pins/{slug}.png",
         )
 
+        cat_hub_map = {
+            "roblox": ("roblox-codes", "Roblox Hub"),
+            "gacha": ("gacha-codes", "Gacha Hub"),
+            "mobile": ("mobile-codes", "Mobile Hub"),
+        }
+        hub_slug, hub_label = cat_hub_map.get(game["category"], ("new-codes", "New Drops"))
         body = f"""{render_header(2)}
   <main id="main-content" class="container">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
@@ -1567,8 +1638,8 @@ def build_game_pages(db: dict[str, Any]) -> None:
       <div class="game-head">
         <div class="game-icon game-icon-lg" data-cat="{game['category']}" style="--tile-h: {tile_hue(game)}" aria-hidden="true">{html.escape(game['short'])}</div>
         <div class="game-head-copy">
-          <h1>{html.escape(game['name'])} Codes ({html.escape(month_year)})</h1>
-          <p class="game-sub">{html.escape(game['platform'])} &middot; {len(active)} active codes &middot; Last verified {html.escape(vdate)}</p>
+          <h1>{html.escape(game['name'])}{html.escape(alias_tag)} Codes ({html.escape(month_year)})</h1>
+          <p class="game-sub">{html.escape(game['platform'])} &middot; {len(active)} active codes &middot; Last verified {html.escape(vdate)}{html.escape(alias_note)}</p>
         </div>
       </div>
       <p>Claim all active <strong>{html.escape(game['name'])}</strong> promo codes below. Click <strong>Reveal &amp; Claim</strong> to verify status, copy the exact code, and track your claimed progress automatically.</p>
@@ -1616,6 +1687,16 @@ def build_game_pages(db: dict[str, Any]) -> None:
 
     <div id="ad-native-slot" class="ad-slot" aria-label="Sponsored recommendations"></div>
 
+    <section class="info-panel" aria-labelledby="alerts-heading">
+      <h2 id="alerts-heading">Never Miss New {html.escape(game['name'])}{html.escape(alias_tag)} Codes</h2>
+      <p class="muted">Codes expire quickly after milestones and livestreams. Get instant alerts the moment new {html.escape(game['name'])} drops go live:</p>
+      <div class="dialog-actions">
+        <a class="btn btn-primary" href="https://t.me/DailyLootCodesHQ" target="_blank" rel="noopener noreferrer">Join Telegram Alerts ↗</a>
+        <a class="btn btn-secondary" href="https://discord.gg/uR5xZmCSb" target="_blank" rel="noopener noreferrer">Join Discord Server ↗</a>
+        <a class="btn btn-secondary" href="../../new-codes/">Browse Today's New Drops</a>
+      </div>
+    </section>
+
     <section class="info-panel" aria-labelledby="how-to-heading">
       <h2 id="how-to-heading">How to Redeem {html.escape(game['name'])} Codes</h2>
       <ol>
@@ -1654,7 +1735,10 @@ def build_game_pages(db: dict[str, Any]) -> None:
     <section aria-labelledby="related-heading">
       <div class="section-head">
         <h2 id="related-heading">More Active Game Code Vaults</h2>
-        <a href="../../">View all {len(GAMES)} games →</a>
+        <div class="card-meta-actions">
+          <a href="../../{hub_slug}/">{hub_label}</a>
+          <a href="../../">View all {len(GAMES)} games →</a>
+        </div>
       </div>
       <div class="games-grid">
 {related_html}
@@ -2222,6 +2306,9 @@ Sitemap: {SITE_URL}/sitemap.xml
     rss_items = []
     pin_items = []
     month_year = dt.datetime.now(dt.timezone.utc).strftime("%B %Y")
+    today_tag = now_iso[:10]
+    day_ordinal = dt.datetime.now(dt.timezone.utc).timetuple().tm_yday
+
     for g in GAMES:
         active = db["games"].get(g["slug"], {}).get("active", [])
         summary = ", ".join(x["code"] for x in active[:5]) if active else "Updated daily"
@@ -2240,13 +2327,36 @@ Sitemap: {SITE_URL}/sitemap.xml
       <media:content url="{pin_url}" type="image/png" medium="image" width="1000" height="1500"/>
     </item>"""
         )
+
+    # Rotate 10 prioritized pins daily (fresh drops first + rotating vaults) so Pinterest RSS publishes steadily without duplicate fatigue
+    pin_pool = [
+        (idx, g)
+        for idx, g in enumerate(GAMES)
+        if db["games"].get(g["slug"], {}).get("active")
+    ]
+    pin_pool.sort(
+        key=lambda pair: (
+            1 if db["games"].get(pair[1]["slug"], {}).get("new_codes") else 0,
+            1 if pair[1].get("is_trending") else 0,
+            (pair[0] - (day_ordinal * 5)) % max(1, len(GAMES)),
+        ),
+        reverse=True,
+    )
+    for _, g in pin_pool[:10]:
+        active = db["games"].get(g["slug"], {}).get("active", [])
+        summary = ", ".join(x["code"] for x in active[:4])
+        pin_url = f"{SITE_URL}/pins/{g['slug']}.png?v={today_tag}"
+        pin_file = ROOT / "pins" / f"{g['slug']}.png"
+        pin_len = pin_file.stat().st_size if pin_file.exists() else 0
+        link_url = f"{SITE_URL}/games/{g['slug']}/"
+        alias_tag = f" ({g['aliases'][0]})" if g.get("aliases") else ""
         pin_items.append(
             f"""    <item>
-      <title>{html.escape(f"{g['name']} Codes ({month_year}) — {len(active)} Working Promo Codes")}</title>
+      <title>{html.escape(f"{g['name']}{alias_tag} Codes ({month_year}) — {len(active)} Working Promo Codes")}</title>
       <link>{link_url}</link>
-      <guid>{link_url}#pin-{now_iso[:10]}</guid>
+      <guid isPermaLink="false">{link_url}#pin-{today_tag}</guid>
       <pubDate>{rfc_date}</pubDate>
-      <description>{html.escape(f"Claim {len(active)} verified {g['name']} redeem codes ({g['platform']}) updated today: {summary}. Copy & redeem free rewards on DailyLootCodes.com.")}</description>
+      <description>{html.escape(f"Claim {len(active)} verified {g['name']}{alias_tag} redeem codes ({g['platform']}) updated today: {summary}. Copy & redeem free rewards on DailyLootCodes.com.")}</description>
       <enclosure url="{pin_url}" length="{pin_len}" type="image/png"/>
       <media:content url="{pin_url}" type="image/png" medium="image" width="1000" height="1500"/>
     </item>"""

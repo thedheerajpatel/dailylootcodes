@@ -1,6 +1,6 @@
 # DailyLootCodes.com — Automated Game Redeem Code Vault
 
-Live 24×7 automated tracker indexing **323 verified active promo codes** across **35 games** (updated every 3 hours on Cloudflare Pages).
+Live 24×7 automated tracker indexing **314 verified active promo codes** across **35 games** (updated every 3 hours on Cloudflare Pages).
 
 - **Live Portal:** https://dailylootcodes.com/
 - **New Drops Today:** https://dailylootcodes.com/new-codes/
@@ -21,7 +21,7 @@ Live 24×7 automated tracker indexing **323 verified active promo codes** across
 | Blue Lock: Rivals | Roblox | 3 active | [https://dailylootcodes.com/games/blue-lock-rivals/](https://dailylootcodes.com/games/blue-lock-rivals/) |
 | Bee Swarm Simulator | Roblox | 13 active | [https://dailylootcodes.com/games/bee-swarm-simulator/](https://dailylootcodes.com/games/bee-swarm-simulator/) |
 | Anime Defenders | Roblox | 31 active | [https://dailylootcodes.com/games/anime-defenders/](https://dailylootcodes.com/games/anime-defenders/) |
-| Genshin Impact | PC / Mobile / Console | 20 active | [https://dailylootcodes.com/games/genshin-impact/](https://dailylootcodes.com/games/genshin-impact/) |
+| Genshin Impact | PC / Mobile / Console | 10 active | [https://dailylootcodes.com/games/genshin-impact/](https://dailylootcodes.com/games/genshin-impact/) |
 | Honkai: Star Rail | PC / Mobile / PS5 | 10 active | [https://dailylootcodes.com/games/honkai-star-rail/](https://dailylootcodes.com/games/honkai-star-rail/) |
 | Zenless Zone Zero | PC / Mobile / PS5 | 7 active | [https://dailylootcodes.com/games/zenless-zone-zero/](https://dailylootcodes.com/games/zenless-zone-zero/) |
 | Wuthering Waves | PC / Mobile / PS5 | 1 active | [https://dailylootcodes.com/games/wuthering-waves/](https://dailylootcodes.com/games/wuthering-waves/) |
@@ -47,5 +47,5 @@ Live 24×7 automated tracker indexing **323 verified active promo codes** across
 | King Legacy | Roblox | 16 active | [https://dailylootcodes.com/games/king-legacy/](https://dailylootcodes.com/games/king-legacy/) |
 | Anime Reborn | Roblox | 33 active | [https://dailylootcodes.com/games/anime-reborn/](https://dailylootcodes.com/games/anime-reborn/) |
 | 99 Nights in the Forest | Roblox | 3 active | [https://dailylootcodes.com/games/99-nights-in-the-forest/](https://dailylootcodes.com/games/99-nights-in-the-forest/) |
-| Pressure | Roblox | 3 active | [https://dailylootcodes.com/games/pressure/](https://dailylootcodes.com/games/pressure/) |
+| Pressure | Roblox | 4 active | [https://dailylootcodes.com/games/pressure/](https://dailylootcodes.com/games/pressure/) |
 | Infinity Nikki | PC / PS5 / Android / iOS | 2 active | [https://dailylootcodes.com/games/infinity-nikki/](https://dailylootcodes.com/games/infinity-nikki/) |
