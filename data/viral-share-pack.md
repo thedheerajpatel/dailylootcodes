@@ -39,6 +39,43 @@ Claim all 4 codes step-by-step here 👉 https://dailylootcodes.com/games/pressu
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
+## All Star Tower Defense (10 Active) — https://dailylootcodes.com/games/all-star-tower-defense/
+**Target:** r/roblox | #AllStarTowerDefense | FB Gaming Groups
+### X Post
+```text
+🚨 All Star Tower Defense NEW Codes (December 2026)! 10 active rewards verified today (incl. merryxmas26 -> Stardust 150 , Gems 4000 , Jeff (Holiday).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/all-star-tower-defense/
+
+#AllStarTowerDefense #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 10 Working All Star Tower Defense Codes (Verified Today)
+```markdown
+Compiled and verified all **10 currently active All Star Tower Defense promo codes** today:
+
+• merryxmas26 — Stardust 150 , Gems 4000 , Jeff (Holiday CEO)
+• anniversarypreparation3 — Stardust 50 , Gems 4000 , Lami (Wuno)
+• newthanksgivingdungeon — Stardust 50 , Gems 4000
+• 456typesofyams — Stardust 56 , Gems 4560 , Star Guardian
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/all-star-tower-defense/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 ALL STAR TOWER DEFENSE ACTIVE CODES (December 2026) — 10 WORKING TODAY!
+
+Top verified drops right now:
+• merryxmas26 — Stardust 150 , Gems 4000 , Jeff (Holiday CEO)
+• anniversarypreparation3 — Stardust 50 , Gems 4000 , Lami (Wuno)
+• newthanksgivingdungeon — Stardust 50 , Gems 4000
+• 456typesofyams — Stardust 56 , Gems 4560 , Star Guardian
+
+Claim all 10 codes step-by-step here 👉 https://dailylootcodes.com/games/all-star-tower-defense/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
 ## Anime Reborn (33 Active) — https://dailylootcodes.com/games/anime-reborn/
 **Target:** r/AnimeReborn | #AnimeReborn | FB Gaming Groups
 ### X Post
@@ -258,42 +295,5 @@ Top verified drops right now:
 • Justyblox — 1 Justyblox Preset Potion
 
 Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/dragon-adventures/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Anime Last Stand (6 Active) — https://dailylootcodes.com/games/anime-last-stand/
-**Target:** r/AnimeLastStand | #AnimeLastStand | FB Gaming Groups
-### X Post
-```text
-🚨 Anime Last Stand NEW Codes (December 2026)! 6 active rewards verified today (incl. VALENTINEBUGS -> ShardLock 100x Shard Locks).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/anime-last-stand/
-
-#AnimeLastStand #RobloxCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 6 Working Anime Last Stand Codes (Verified Today)
-```markdown
-Compiled and verified all **6 currently active Anime Last Stand promo codes** today:
-
-• VALENTINEBUGS — ShardLock 100x Shard Locks
-• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
-• Update84! — PremiumShard 25x Premium Shards
-• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/anime-last-stand/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 ANIME LAST STAND ACTIVE CODES (December 2026) — 6 WORKING TODAY!
-
-Top verified drops right now:
-• VALENTINEBUGS — ShardLock 100x Shard Locks
-• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
-• Update84! — PremiumShard 25x Premium Shards
-• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
-
-Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-last-stand/
 (Bookmark it — updates every 3 hours automatically!)
 ```
