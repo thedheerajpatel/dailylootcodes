@@ -76,6 +76,43 @@ Claim all 10 codes step-by-step here 👉 https://dailylootcodes.com/games/all-s
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
+## Sol's RNG (5 Active) — https://dailylootcodes.com/games/sols-rng/
+**Target:** r/roblox | #SolsRNG | FB Gaming Groups
+### X Post
+```text
+🚨 Sol's RNG NEW Codes (December 2026)! 5 active rewards verified today (incl. GargantuaBiome -> 20 Potion Chest , 5 Rare Potion Chest).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/sols-rng/
+
+#SolsRNG #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 5 Working Sol's RNG Codes (Verified Today)
+```markdown
+Compiled and verified all **5 currently active Sol's RNG promo codes** today:
+
+• GargantuaBiome — 20 Potion Chest , 5 Rare Potion Chest
+• AdominAbuse — 3x Miracle Rose
+• AdosTAKEOVER — 1 Ado’s TAKEOVER Package I Vouchers
+• WinterUPD — 20 Potion Chest , 5 Rare Potion Chest
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/sols-rng/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 SOL'S RNG ACTIVE CODES (December 2026) — 5 WORKING TODAY!
+
+Top verified drops right now:
+• GargantuaBiome — 20 Potion Chest , 5 Rare Potion Chest
+• AdominAbuse — 3x Miracle Rose
+• AdosTAKEOVER — 1 Ado’s TAKEOVER Package I Vouchers
+• WinterUPD — 20 Potion Chest , 5 Rare Potion Chest
+
+Claim all 5 codes step-by-step here 👉 https://dailylootcodes.com/games/sols-rng/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
 ## Anime Reborn (33 Active) — https://dailylootcodes.com/games/anime-reborn/
 **Target:** r/AnimeReborn | #AnimeReborn | FB Gaming Groups
 ### X Post
@@ -258,42 +295,5 @@ Top verified drops right now:
 • talene2022 — 300 Diamonds and 300K Gold
 
 Claim all 12 codes step-by-step here 👉 https://dailylootcodes.com/games/afk-arena/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Dragon Adventures (6 Active) — https://dailylootcodes.com/games/dragon-adventures/
-**Target:** r/DragonAdventures | #DragonAdventures | FB Gaming Groups
-### X Post
-```text
-🚨 Dragon Adventures NEW Codes (December 2026)! 6 active rewards verified today (incl. AESubRealm -> 1 Subrealm Preset Potion).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/dragon-adventures/
-
-#DragonAdventures #RobloxCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 6 Working Dragon Adventures Codes (Verified Today)
-```markdown
-Compiled and verified all **6 currently active Dragon Adventures promo codes** today:
-
-• AESubRealm — 1 Subrealm Preset Potion
-• Fluffy — 1 FluffyTSG Preset Potion
-• Galifran — 1 Galifran Preset Potion
-• Justyblox — 1 Justyblox Preset Potion
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/dragon-adventures/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 DRAGON ADVENTURES ACTIVE CODES (December 2026) — 6 WORKING TODAY!
-
-Top verified drops right now:
-• AESubRealm — 1 Subrealm Preset Potion
-• Fluffy — 1 FluffyTSG Preset Potion
-• Galifran — 1 Galifran Preset Potion
-• Justyblox — 1 Justyblox Preset Potion
-
-Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/dragon-adventures/
 (Bookmark it — updates every 3 hours automatically!)
 ```
