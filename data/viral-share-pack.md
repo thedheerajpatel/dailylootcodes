@@ -39,43 +39,6 @@ Claim all 8 codes step-by-step here 👉 https://dailylootcodes.com/games/all-st
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
-## Sol's RNG (5 Active) — https://dailylootcodes.com/games/sols-rng/
-**Target:** r/roblox | #SolsRNG | FB Gaming Groups
-### X Post
-```text
-🚨 Sol's RNG NEW Codes (December 2026)! 5 active rewards verified today (incl. GargantuaBiome -> 20 Potion Chest , 5 Rare Potion Chest).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/sols-rng/
-
-#SolsRNG #RobloxCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 5 Working Sol's RNG Codes (Verified Today)
-```markdown
-Compiled and verified all **5 currently active Sol's RNG promo codes** today:
-
-• GargantuaBiome — 20 Potion Chest , 5 Rare Potion Chest
-• AdominAbuse — 3x Miracle Rose
-• AdosTAKEOVER — 1 Ado’s TAKEOVER Package I Vouchers
-• WinterUPD — 20 Potion Chest , 5 Rare Potion Chest
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/sols-rng/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 SOL'S RNG ACTIVE CODES (December 2026) — 5 WORKING TODAY!
-
-Top verified drops right now:
-• GargantuaBiome — 20 Potion Chest , 5 Rare Potion Chest
-• AdominAbuse — 3x Miracle Rose
-• AdosTAKEOVER — 1 Ado’s TAKEOVER Package I Vouchers
-• WinterUPD — 20 Potion Chest , 5 Rare Potion Chest
-
-Claim all 5 codes step-by-step here 👉 https://dailylootcodes.com/games/sols-rng/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
 ## Anime Reborn (33 Active) — https://dailylootcodes.com/games/anime-reborn/
 **Target:** r/AnimeReborn | #AnimeReborn | FB Gaming Groups
 ### X Post
@@ -295,5 +258,42 @@ Top verified drops right now:
 • Justyblox — 1 Justyblox Preset Potion
 
 Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/dragon-adventures/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## Anime Last Stand (6 Active) — https://dailylootcodes.com/games/anime-last-stand/
+**Target:** r/AnimeLastStand | #AnimeLastStand | FB Gaming Groups
+### X Post
+```text
+🚨 Anime Last Stand NEW Codes (December 2026)! 6 active rewards verified today (incl. VALENTINEBUGS -> ShardLock 100x Shard Locks).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/anime-last-stand/
+
+#AnimeLastStand #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 6 Working Anime Last Stand Codes (Verified Today)
+```markdown
+Compiled and verified all **6 currently active Anime Last Stand promo codes** today:
+
+• VALENTINEBUGS — ShardLock 100x Shard Locks
+• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
+• Update84! — PremiumShard 25x Premium Shards
+• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/anime-last-stand/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 ANIME LAST STAND ACTIVE CODES (December 2026) — 6 WORKING TODAY!
+
+Top verified drops right now:
+• VALENTINEBUGS — ShardLock 100x Shard Locks
+• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
+• Update84! — PremiumShard 25x Premium Shards
+• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
+
+Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-last-stand/
 (Bookmark it — updates every 3 hours automatically!)
 ```
