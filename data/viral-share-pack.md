@@ -2,11 +2,11 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
-## All Star Tower Defense (10 Active) — https://dailylootcodes.com/games/all-star-tower-defense/
+## All Star Tower Defense (8 Active) — https://dailylootcodes.com/games/all-star-tower-defense/
 **Target:** r/roblox | #AllStarTowerDefense | FB Gaming Groups
 ### X Post
 ```text
-🚨 All Star Tower Defense NEW Codes (December 2026)! 10 active rewards verified today (incl. merryxmas26 -> Stardust 150 , Gems 4000 , Jeff (Holiday).
+🚨 All Star Tower Defense NEW Codes (December 2026)! 8 active rewards verified today (incl. merryxmas26 -> Stardust 150 , Gems 4000 , Jeff (Holiday).
 
 Full verified list + 1-tap copy 👇
 https://dailylootcodes.com/games/all-star-tower-defense/
@@ -14,9 +14,9 @@ https://dailylootcodes.com/games/all-star-tower-defense/
 #AllStarTowerDefense #RobloxCodes
 ```
 ### Reddit Post
-**Title:** [December 2026] All 10 Working All Star Tower Defense Codes (Verified Today)
+**Title:** [December 2026] All 8 Working All Star Tower Defense Codes (Verified Today)
 ```markdown
-Compiled and verified all **10 currently active All Star Tower Defense promo codes** today:
+Compiled and verified all **8 currently active All Star Tower Defense promo codes** today:
 
 • merryxmas26 — Stardust 150 , Gems 4000 , Jeff (Holiday CEO)
 • anniversarypreparation3 — Stardust 50 , Gems 4000 , Lami (Wuno)
@@ -27,7 +27,7 @@ Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.co
 ```
 ### Facebook Group / WhatsApp / Discord
 ```text
-🎁 ALL STAR TOWER DEFENSE ACTIVE CODES (December 2026) — 10 WORKING TODAY!
+🎁 ALL STAR TOWER DEFENSE ACTIVE CODES (December 2026) — 8 WORKING TODAY!
 
 Top verified drops right now:
 • merryxmas26 — Stardust 150 , Gems 4000 , Jeff (Holiday CEO)
@@ -35,7 +35,7 @@ Top verified drops right now:
 • newthanksgivingdungeon — Stardust 50 , Gems 4000
 • 456typesofyams — Stardust 56 , Gems 4560 , Star Guardian
 
-Claim all 10 codes step-by-step here 👉 https://dailylootcodes.com/games/all-star-tower-defense/
+Claim all 8 codes step-by-step here 👉 https://dailylootcodes.com/games/all-star-tower-defense/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
