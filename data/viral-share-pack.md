@@ -2,6 +2,43 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
+## Zenless Zone Zero (8 Active) — https://dailylootcodes.com/games/zenless-zone-zero/
+**Target:** r/gachagaming | #ZenlessZoneZero | FB Gaming Groups
+### X Post
+```text
+🚨 Zenless Zone Zero NEW Codes (December 2026)! 8 active rewards verified today (incl. ZENLESSGIFT -> Polychrome x50, Official Investigator Lo).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/zenless-zone-zero/
+
+#ZenlessZoneZero #GamingCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 8 Working Zenless Zone Zero Codes (Verified Today)
+```markdown
+Compiled and verified all **8 currently active Zenless Zone Zero promo codes** today:
+
+• ZENLESSGIFT — Polychrome x50, Official Investigator Log x2, W-Engine Power Supply x3, Bangboo Algorithm Module x1
+• ZZZ34SUNBRINGER — Polychrome ×60, Denny ×6666
+• ZZZHSRCOLLAB — Polychrome ×50
+• INKSHIFT34 — Polychrome ×20, Denny ×2,222
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/zenless-zone-zero/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 ZENLESS ZONE ZERO ACTIVE CODES (December 2026) — 8 WORKING TODAY!
+
+Top verified drops right now:
+• ZENLESSGIFT — Polychrome x50, Official Investigator Log x2, W-Engine Power Supply x3, Bangboo Algorithm Module x1
+• ZZZ34SUNBRINGER — Polychrome ×60, Denny ×6666
+• ZZZHSRCOLLAB — Polychrome ×50
+• INKSHIFT34 — Polychrome ×20, Denny ×2,222
+
+Claim all 8 codes step-by-step here 👉 https://dailylootcodes.com/games/zenless-zone-zero/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
 ## All Star Tower Defense (8 Active) — https://dailylootcodes.com/games/all-star-tower-defense/
 **Target:** r/roblox | #AllStarTowerDefense | FB Gaming Groups
 ### X Post
@@ -258,42 +295,5 @@ Top verified drops right now:
 • Justyblox — 1 Justyblox Preset Potion
 
 Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/dragon-adventures/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Anime Last Stand (6 Active) — https://dailylootcodes.com/games/anime-last-stand/
-**Target:** r/AnimeLastStand | #AnimeLastStand | FB Gaming Groups
-### X Post
-```text
-🚨 Anime Last Stand NEW Codes (December 2026)! 6 active rewards verified today (incl. VALENTINEBUGS -> ShardLock 100x Shard Locks).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/anime-last-stand/
-
-#AnimeLastStand #RobloxCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 6 Working Anime Last Stand Codes (Verified Today)
-```markdown
-Compiled and verified all **6 currently active Anime Last Stand promo codes** today:
-
-• VALENTINEBUGS — ShardLock 100x Shard Locks
-• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
-• Update84! — PremiumShard 25x Premium Shards
-• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/anime-last-stand/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 ANIME LAST STAND ACTIVE CODES (December 2026) — 6 WORKING TODAY!
-
-Top verified drops right now:
-• VALENTINEBUGS — ShardLock 100x Shard Locks
-• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
-• Update84! — PremiumShard 25x Premium Shards
-• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
-
-Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-last-stand/
 (Bookmark it — updates every 3 hours automatically!)
 ```
