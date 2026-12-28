@@ -39,40 +39,40 @@ Claim all 8 codes step-by-step here 👉 https://dailylootcodes.com/games/zenles
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
-## All Star Tower Defense (8 Active) — https://dailylootcodes.com/games/all-star-tower-defense/
-**Target:** r/roblox | #AllStarTowerDefense | FB Gaming Groups
+## Honkai Impact 3rd (5 Active) — https://dailylootcodes.com/games/honkai-impact-3rd/
+**Target:** r/gachagaming | #HonkaiImpact3rd | FB Gaming Groups
 ### X Post
 ```text
-🚨 All Star Tower Defense NEW Codes (December 2026)! 8 active rewards verified today (incl. merryxmas26 -> Stardust 150 , Gems 4000 , Jeff (Holiday).
+🚨 Honkai Impact 3rd NEW Codes (December 2026)! 5 active rewards verified today (incl. ZYI8UOJY6Z -> Plan Your Next Stop with Vi).
 
 Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/all-star-tower-defense/
+https://dailylootcodes.com/games/honkai-impact-3rd/
 
-#AllStarTowerDefense #RobloxCodes
+#HonkaiImpact3rd #GamingCodes
 ```
 ### Reddit Post
-**Title:** [December 2026] All 8 Working All Star Tower Defense Codes (Verified Today)
+**Title:** [December 2026] All 5 Working Honkai Impact 3rd Codes (Verified Today)
 ```markdown
-Compiled and verified all **8 currently active All Star Tower Defense promo codes** today:
+Compiled and verified all **5 currently active Honkai Impact 3rd promo codes** today:
 
-• merryxmas26 — Stardust 150 , Gems 4000 , Jeff (Holiday CEO)
-• anniversarypreparation3 — Stardust 50 , Gems 4000 , Lami (Wuno)
-• newthanksgivingdungeon — Stardust 50 , Gems 4000
-• 456typesofyams — Stardust 56 , Gems 4560 , Star Guardian
+• ZYI8UOJY6Z — Plan Your Next Stop with Vi
+• JQSMMXE5TO — Griseo's Birthday Event
+• SEEYOU2027 — 📝 Time Together: Year-End Messages
+• N61QCLK6JK — Kiana's Birthday Event
 
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/all-star-tower-defense/
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/honkai-impact-3rd/
 ```
 ### Facebook Group / WhatsApp / Discord
 ```text
-🎁 ALL STAR TOWER DEFENSE ACTIVE CODES (December 2026) — 8 WORKING TODAY!
+🎁 HONKAI IMPACT 3RD ACTIVE CODES (December 2026) — 5 WORKING TODAY!
 
 Top verified drops right now:
-• merryxmas26 — Stardust 150 , Gems 4000 , Jeff (Holiday CEO)
-• anniversarypreparation3 — Stardust 50 , Gems 4000 , Lami (Wuno)
-• newthanksgivingdungeon — Stardust 50 , Gems 4000
-• 456typesofyams — Stardust 56 , Gems 4560 , Star Guardian
+• ZYI8UOJY6Z — Plan Your Next Stop with Vi
+• JQSMMXE5TO — Griseo's Birthday Event
+• SEEYOU2027 — 📝 Time Together: Year-End Messages
+• N61QCLK6JK — Kiana's Birthday Event
 
-Claim all 8 codes step-by-step here 👉 https://dailylootcodes.com/games/all-star-tower-defense/
+Claim all 5 codes step-by-step here 👉 https://dailylootcodes.com/games/honkai-impact-3rd/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
