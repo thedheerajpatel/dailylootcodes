@@ -39,43 +39,6 @@ Claim all 11 codes step-by-step here 👉 https://dailylootcodes.com/games/gensh
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
-## Honkai Impact 3rd (5 Active) — https://dailylootcodes.com/games/honkai-impact-3rd/
-**Target:** r/gachagaming | #HonkaiImpact3rd | FB Gaming Groups
-### X Post
-```text
-🚨 Honkai Impact 3rd NEW Codes (December 2026)! 5 active rewards verified today (incl. ZYI8UOJY6Z -> Plan Your Next Stop with Vi).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/honkai-impact-3rd/
-
-#HonkaiImpact3rd #GamingCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 5 Working Honkai Impact 3rd Codes (Verified Today)
-```markdown
-Compiled and verified all **5 currently active Honkai Impact 3rd promo codes** today:
-
-• ZYI8UOJY6Z — Plan Your Next Stop with Vi
-• JQSMMXE5TO — Griseo's Birthday Event
-• SEEYOU2027 — 📝 Time Together: Year-End Messages
-• N61QCLK6JK — Kiana's Birthday Event
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/honkai-impact-3rd/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 HONKAI IMPACT 3RD ACTIVE CODES (December 2026) — 5 WORKING TODAY!
-
-Top verified drops right now:
-• ZYI8UOJY6Z — Plan Your Next Stop with Vi
-• JQSMMXE5TO — Griseo's Birthday Event
-• SEEYOU2027 — 📝 Time Together: Year-End Messages
-• N61QCLK6JK — Kiana's Birthday Event
-
-Claim all 5 codes step-by-step here 👉 https://dailylootcodes.com/games/honkai-impact-3rd/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
 ## Anime Reborn (33 Active) — https://dailylootcodes.com/games/anime-reborn/
 **Target:** r/AnimeReborn | #AnimeReborn | FB Gaming Groups
 ### X Post
@@ -295,5 +258,42 @@ Top verified drops right now:
 • Justyblox — 1 Justyblox Preset Potion
 
 Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/dragon-adventures/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## Anime Last Stand (6 Active) — https://dailylootcodes.com/games/anime-last-stand/
+**Target:** r/AnimeLastStand | #AnimeLastStand | FB Gaming Groups
+### X Post
+```text
+🚨 Anime Last Stand NEW Codes (December 2026)! 6 active rewards verified today (incl. VALENTINEBUGS -> ShardLock 100x Shard Locks).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/anime-last-stand/
+
+#AnimeLastStand #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 6 Working Anime Last Stand Codes (Verified Today)
+```markdown
+Compiled and verified all **6 currently active Anime Last Stand promo codes** today:
+
+• VALENTINEBUGS — ShardLock 100x Shard Locks
+• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
+• Update84! — PremiumShard 25x Premium Shards
+• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/anime-last-stand/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 ANIME LAST STAND ACTIVE CODES (December 2026) — 6 WORKING TODAY!
+
+Top verified drops right now:
+• VALENTINEBUGS — ShardLock 100x Shard Locks
+• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
+• Update84! — PremiumShard 25x Premium Shards
+• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
+
+Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-last-stand/
 (Bookmark it — updates every 3 hours automatically!)
 ```
