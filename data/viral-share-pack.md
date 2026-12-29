@@ -2,11 +2,11 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
-## Genshin Impact (11 Active) — https://dailylootcodes.com/games/genshin-impact/
+## Genshin Impact (12 Active) — https://dailylootcodes.com/games/genshin-impact/
 **Target:** r/gachagaming | #GenshinImpact | FB Gaming Groups
 ### X Post
 ```text
-🚨 Genshin Impact NEW Codes (December 2026)! 11 active rewards verified today (incl. PJ2KEBRAYSRM -> Primogem ×60, Adventurer's Experience ×5).
+🚨 Genshin Impact NEW Codes (December 2026)! 12 active rewards verified today (incl. BDDXLL2RKD9S -> Primogem ×60, Adventurer's Experience ×5).
 
 Full verified list + 1-tap copy 👇
 https://dailylootcodes.com/games/genshin-impact/
@@ -14,28 +14,28 @@ https://dailylootcodes.com/games/genshin-impact/
 #GenshinImpact #GamingCodes
 ```
 ### Reddit Post
-**Title:** [December 2026] All 11 Working Genshin Impact Codes (Verified Today)
+**Title:** [December 2026] All 12 Working Genshin Impact Codes (Verified Today)
 ```markdown
-Compiled and verified all **11 currently active Genshin Impact promo codes** today:
+Compiled and verified all **12 currently active Genshin Impact promo codes** today:
 
-• PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
 • BDDXLL2RKD9S — Primogem ×60, Adventurer's Experience ×5
 • ANASTASYA — Mora ×20000, Hero's Wit ×2, Mystic Enhancement Ore ×2
 • GS73XOQOTQ — Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5
+• TSARITSASCALLTOARMS — Primogem ×40, Mora ×20000, Hero's Wit ×20000
 
 Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/genshin-impact/
 ```
 ### Facebook Group / WhatsApp / Discord
 ```text
-🎁 GENSHIN IMPACT ACTIVE CODES (December 2026) — 11 WORKING TODAY!
+🎁 GENSHIN IMPACT ACTIVE CODES (December 2026) — 12 WORKING TODAY!
 
 Top verified drops right now:
-• PJ2KEBRAYSRM — Primogem ×60, Adventurer's Experience ×5
 • BDDXLL2RKD9S — Primogem ×60, Adventurer's Experience ×5
 • ANASTASYA — Mora ×20000, Hero's Wit ×2, Mystic Enhancement Ore ×2
 • GS73XOQOTQ — Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5
+• TSARITSASCALLTOARMS — Primogem ×40, Mora ×20000, Hero's Wit ×20000
 
-Claim all 11 codes step-by-step here 👉 https://dailylootcodes.com/games/genshin-impact/
+Claim all 12 codes step-by-step here 👉 https://dailylootcodes.com/games/genshin-impact/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 

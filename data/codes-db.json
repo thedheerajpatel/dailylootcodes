@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:31:40+00:00",
+  "updated_at": "2026-12-29T17:00:46+00:00",
   "games": {
     "blox-fruits": {
       "slug": "blox-fruits",
@@ -170,7 +170,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "dress-to-impress": {
       "slug": "dress-to-impress",
@@ -249,7 +249,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "fisch": {
       "slug": "fisch",
@@ -372,7 +372,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "anime-vanguards": {
       "slug": "anime-vanguards",
@@ -426,7 +426,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "blue-lock-rivals": {
       "slug": "blue-lock-rivals",
@@ -513,7 +513,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "bee-swarm-simulator": {
       "slug": "bee-swarm-simulator",
@@ -636,7 +636,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "anime-defenders": {
       "slug": "anime-defenders",
@@ -819,7 +819,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "genshin-impact": {
       "slug": "genshin-impact",
@@ -828,10 +828,6 @@
       "category": "gacha",
       "is_trending": false,
       "active": [
-        {
-          "code": "PJ2KEBRAYSRM",
-          "reward": "Primogem ×60, Adventurer's Experience ×5"
-        },
         {
           "code": "BDDXLL2RKD9S",
           "reward": "Primogem ×60, Adventurer's Experience ×5"
@@ -861,8 +857,16 @@
           "reward": "Mora ×20000, Grace of Everwinter ×1, Hero's Wit ×3, Order of the Morning ×1, Hoarfrost Soup ×1, Iridescent Aria ×1, \"Energy-Replenishing Meal\" ×1"
         },
         {
+          "code": "TSARITSA",
+          "reward": "Primogem ×30, Mora ×20000, Hero's Wit ×2"
+        },
+        {
           "code": "IVYY41SS212I",
           "reward": "In-game rewards"
+        },
+        {
+          "code": "PJ2KEBRAYSRM",
+          "reward": "Primogem ×60, Adventurer's Experience ×5"
         },
         {
           "code": "QYJWFB784MFL",
@@ -936,11 +940,11 @@
         }
       ],
       "new_codes": [
-        "HAPPYNEWYEAR"
+        "TSARITSA"
       ],
-      "new_drop_at": "2026-12-28T10:59:38+00:00",
+      "new_drop_at": "2026-12-29T17:00:26+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "honkai-star-rail": {
       "slug": "honkai-star-rail",
@@ -1055,7 +1059,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-24T15:43:18+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "zenless-zone-zero": {
       "slug": "zenless-zone-zero",
@@ -1150,7 +1154,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-27T15:28:21+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "wuthering-waves": {
       "slug": "wuthering-waves",
@@ -1229,7 +1233,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "cookie-run-kingdom": {
       "slug": "cookie-run-kingdom",
@@ -1279,7 +1283,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "shindo-life": {
       "slug": "shindo-life",
@@ -1410,7 +1414,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "blade-ball": {
       "slug": "blade-ball",
@@ -1537,7 +1541,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "sols-rng": {
       "slug": "sols-rng",
@@ -1632,7 +1636,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-26T12:39:34+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "fruit-battlegrounds": {
       "slug": "fruit-battlegrounds",
@@ -1650,7 +1654,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "tower-defense-simulator": {
       "slug": "tower-defense-simulator",
@@ -1733,7 +1737,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "anime-adventures": {
       "slug": "anime-adventures",
@@ -1820,7 +1824,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "all-star-tower-defense": {
       "slug": "all-star-tower-defense",
@@ -1927,7 +1931,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-27T00:45:02+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "honkai-impact-3rd": {
       "slug": "honkai-impact-3rd",
@@ -2022,7 +2026,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-28T00:46:06+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "dandys-world": {
       "slug": "dandys-world",
@@ -2101,7 +2105,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-23T15:42:40+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "doors": {
       "slug": "doors",
@@ -2256,7 +2260,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "grand-piece-online": {
       "slug": "grand-piece-online",
@@ -2343,7 +2347,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "dragon-adventures": {
       "slug": "dragon-adventures",
@@ -2442,7 +2446,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "afk-arena": {
       "slug": "afk-arena",
@@ -2565,7 +2569,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "anime-last-stand": {
       "slug": "anime-last-stand",
@@ -2664,7 +2668,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "ro-ghoul": {
       "slug": "ro-ghoul",
@@ -2686,7 +2690,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "solo-leveling-arise": {
       "slug": "solo-leveling-arise",
@@ -2712,7 +2716,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "reverse-1999": {
       "slug": "reverse-1999",
@@ -2847,7 +2851,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-18T18:39:01+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "warframe": {
       "slug": "warframe",
@@ -2942,7 +2946,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "king-legacy": {
       "slug": "king-legacy",
@@ -3020,7 +3024,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-22T15:05:32+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "anime-reborn": {
       "slug": "anime-reborn",
@@ -3227,7 +3231,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-15T13:22:19+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "99-nights-in-the-forest": {
       "slug": "99-nights-in-the-forest",
@@ -3258,7 +3262,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-15T13:22:19+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "pressure": {
       "slug": "pressure",
@@ -3345,7 +3349,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-25T17:13:27+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     },
     "infinity-nikki": {
       "slug": "infinity-nikki",
@@ -3428,7 +3432,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-22T15:05:32+00:00",
       "verified_date": "Dec 29, 2026",
-      "last_checked": "2026-12-29T06:31:40+00:00"
+      "last_checked": "2026-12-29T17:00:46+00:00"
     }
   }
 }
