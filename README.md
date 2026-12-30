@@ -1,6 +1,6 @@
 # DailyLootCodes.com — Automated Game Redeem Code Vault
 
-Live 24×7 automated tracker indexing **317 verified active promo codes** across **35 games** (updated every 3 hours on Cloudflare Pages).
+Live 24×7 automated tracker indexing **318 verified active promo codes** across **35 games** (updated every 3 hours on Cloudflare Pages).
 
 - **Live Portal:** https://dailylootcodes.com/
 - **New Drops Today:** https://dailylootcodes.com/new-codes/
@@ -10,12 +10,12 @@ Live 24×7 automated tracker indexing **317 verified active promo codes** across
 - **2026 Gaming Codes Statistics (Dataset):** https://dailylootcodes.com/gaming-codes-statistics-2026/
 - **RSS / MRSS Feed:** https://dailylootcodes.com/feed.xml
 
-## Tracked Games (December 29, 2026)
+## Tracked Games (December 30, 2026)
 
 | Game | Platform | Active Codes | Live Page |
 | :--- | :--- | :--- | :--- |
 | Blox Fruits | Roblox | 24 active | [https://dailylootcodes.com/games/blox-fruits/](https://dailylootcodes.com/games/blox-fruits/) |
-| Dress To Impress | Roblox | 1 active | [https://dailylootcodes.com/games/dress-to-impress/](https://dailylootcodes.com/games/dress-to-impress/) |
+| Dress To Impress | Roblox | 2 active | [https://dailylootcodes.com/games/dress-to-impress/](https://dailylootcodes.com/games/dress-to-impress/) |
 | Fisch | Roblox | 12 active | [https://dailylootcodes.com/games/fisch/](https://dailylootcodes.com/games/fisch/) |
 | Anime Vanguards | Roblox | 10 active | [https://dailylootcodes.com/games/anime-vanguards/](https://dailylootcodes.com/games/anime-vanguards/) |
 | Blue Lock: Rivals | Roblox | 3 active | [https://dailylootcodes.com/games/blue-lock-rivals/](https://dailylootcodes.com/games/blue-lock-rivals/) |
