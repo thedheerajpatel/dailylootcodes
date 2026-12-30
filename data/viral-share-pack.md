@@ -2,43 +2,6 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
-## Genshin Impact (10 Active) — https://dailylootcodes.com/games/genshin-impact/
-**Target:** r/gachagaming | #GenshinImpact | FB Gaming Groups
-### X Post
-```text
-🚨 Genshin Impact NEW Codes (December 2026)! 10 active rewards verified today (incl. BDDXLL2RKD9S -> Primogem ×60, Adventurer's Experience ×5).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/genshin-impact/
-
-#GenshinImpact #GamingCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 10 Working Genshin Impact Codes (Verified Today)
-```markdown
-Compiled and verified all **10 currently active Genshin Impact promo codes** today:
-
-• BDDXLL2RKD9S — Primogem ×60, Adventurer's Experience ×5
-• ANASTASYA — Mora ×20000, Hero's Wit ×2, Mystic Enhancement Ore ×2
-• GS73XOQOTQ — Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5
-• TSARITSASCALLTOARMS — Primogem ×40, Mora ×20000, Hero's Wit ×20000
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/genshin-impact/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 GENSHIN IMPACT ACTIVE CODES (December 2026) — 10 WORKING TODAY!
-
-Top verified drops right now:
-• BDDXLL2RKD9S — Primogem ×60, Adventurer's Experience ×5
-• ANASTASYA — Mora ×20000, Hero's Wit ×2, Mystic Enhancement Ore ×2
-• GS73XOQOTQ — Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5
-• TSARITSASCALLTOARMS — Primogem ×40, Mora ×20000, Hero's Wit ×20000
-
-Claim all 10 codes step-by-step here 👉 https://dailylootcodes.com/games/genshin-impact/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
 ## Zenless Zone Zero (9 Active) — https://dailylootcodes.com/games/zenless-zone-zero/
 **Target:** r/gachagaming | #ZenlessZoneZero | FB Gaming Groups
 ### X Post
@@ -291,5 +254,42 @@ Top verified drops right now:
 • talene2022 — 300 Diamonds and 300K Gold
 
 Claim all 12 codes step-by-step here 👉 https://dailylootcodes.com/games/afk-arena/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## Dragon Adventures (6 Active) — https://dailylootcodes.com/games/dragon-adventures/
+**Target:** r/DragonAdventures | #DragonAdventures | FB Gaming Groups
+### X Post
+```text
+🚨 Dragon Adventures NEW Codes (December 2026)! 6 active rewards verified today (incl. AESubRealm -> 1 Subrealm Preset Potion).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/dragon-adventures/
+
+#DragonAdventures #RobloxCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 6 Working Dragon Adventures Codes (Verified Today)
+```markdown
+Compiled and verified all **6 currently active Dragon Adventures promo codes** today:
+
+• AESubRealm — 1 Subrealm Preset Potion
+• Fluffy — 1 FluffyTSG Preset Potion
+• Galifran — 1 Galifran Preset Potion
+• Justyblox — 1 Justyblox Preset Potion
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/dragon-adventures/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 DRAGON ADVENTURES ACTIVE CODES (December 2026) — 6 WORKING TODAY!
+
+Top verified drops right now:
+• AESubRealm — 1 Subrealm Preset Potion
+• Fluffy — 1 FluffyTSG Preset Potion
+• Galifran — 1 Galifran Preset Potion
+• Justyblox — 1 Justyblox Preset Potion
+
+Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/dragon-adventures/
 (Bookmark it — updates every 3 hours automatically!)
 ```
