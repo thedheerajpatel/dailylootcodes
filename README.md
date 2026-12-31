@@ -1,6 +1,6 @@
 # DailyLootCodes.com — Automated Game Redeem Code Vault
 
-Live 24×7 automated tracker indexing **316 verified active promo codes** across **35 games** (updated every 3 hours on Cloudflare Pages).
+Live 24×7 automated tracker indexing **314 verified active promo codes** across **35 games** (updated every 3 hours on Cloudflare Pages).
 
 - **Live Portal:** https://dailylootcodes.com/
 - **New Drops Today:** https://dailylootcodes.com/new-codes/
@@ -28,7 +28,7 @@ Live 24×7 automated tracker indexing **316 verified active promo codes** across
 | Cookie Run: Kingdom | Android / iOS / PC | 9 active | [https://dailylootcodes.com/games/cookie-run-kingdom/](https://dailylootcodes.com/games/cookie-run-kingdom/) |
 | Shindo Life | Roblox | 14 active | [https://dailylootcodes.com/games/shindo-life/](https://dailylootcodes.com/games/shindo-life/) |
 | Blade Ball | Roblox | 14 active | [https://dailylootcodes.com/games/blade-ball/](https://dailylootcodes.com/games/blade-ball/) |
-| Sol's RNG | Roblox | 5 active | [https://dailylootcodes.com/games/sols-rng/](https://dailylootcodes.com/games/sols-rng/) |
+| Sol's RNG | Roblox | 3 active | [https://dailylootcodes.com/games/sols-rng/](https://dailylootcodes.com/games/sols-rng/) |
 | Fruit Battlegrounds | Roblox | 1 active | [https://dailylootcodes.com/games/fruit-battlegrounds/](https://dailylootcodes.com/games/fruit-battlegrounds/) |
 | Tower Defense Simulator | Roblox | 2 active | [https://dailylootcodes.com/games/tower-defense-simulator/](https://dailylootcodes.com/games/tower-defense-simulator/) |
 | Anime Adventures | Roblox | 5 active | [https://dailylootcodes.com/games/anime-adventures/](https://dailylootcodes.com/games/anime-adventures/) |

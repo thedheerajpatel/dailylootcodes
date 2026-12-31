@@ -2,43 +2,6 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
-## Zenless Zone Zero (9 Active) — https://dailylootcodes.com/games/zenless-zone-zero/
-**Target:** r/gachagaming | #ZenlessZoneZero | FB Gaming Groups
-### X Post
-```text
-🚨 Zenless Zone Zero NEW Codes (December 2026)! 9 active rewards verified today (incl. ZENLESSGIFT -> Polychrome x50, Official Investigator Lo).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/zenless-zone-zero/
-
-#ZenlessZoneZero #GamingCodes
-```
-### Reddit Post
-**Title:** [December 2026] All 9 Working Zenless Zone Zero Codes (Verified Today)
-```markdown
-Compiled and verified all **9 currently active Zenless Zone Zero promo codes** today:
-
-• ZENLESSGIFT — Polychrome x50, Official Investigator Log x2, W-Engine Power Supply x3, Bangboo Algorithm Module x1
-• ZZZ34SUNBRINGER — Polychrome ×60, Denny ×6666
-• ZZZHSRCOLLAB — Polychrome ×50
-• INKSHIFT34 — Polychrome ×20, Denny ×2,222
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/zenless-zone-zero/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 ZENLESS ZONE ZERO ACTIVE CODES (December 2026) — 9 WORKING TODAY!
-
-Top verified drops right now:
-• ZENLESSGIFT — Polychrome x50, Official Investigator Log x2, W-Engine Power Supply x3, Bangboo Algorithm Module x1
-• ZZZ34SUNBRINGER — Polychrome ×60, Denny ×6666
-• ZZZHSRCOLLAB — Polychrome ×50
-• INKSHIFT34 — Polychrome ×20, Denny ×2,222
-
-Claim all 9 codes step-by-step here 👉 https://dailylootcodes.com/games/zenless-zone-zero/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
 ## Anime Reborn (33 Active) — https://dailylootcodes.com/games/anime-reborn/
 **Target:** r/AnimeReborn | #AnimeReborn | FB Gaming Groups
 ### X Post
@@ -295,5 +258,42 @@ Top verified drops right now:
 • THETIMEISNEAR — RerollShard-CB 400x Technique Shards
 
 Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-last-stand/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## Warframe (5 Active) — https://dailylootcodes.com/games/warframe/
+**Target:** r/Warframe | #Warframe | FB Gaming Groups
+### X Post
+```text
+🚨 Warframe NEW Codes (December 2026)! 5 active rewards verified today (incl. Golden -> Adds Golden Parvos Glyph).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/warframe/
+
+#Warframe #GamingCodes
+```
+### Reddit Post
+**Title:** [December 2026] All 5 Working Warframe Codes (Verified Today)
+```markdown
+Compiled and verified all **5 currently active Warframe promo codes** today:
+
+• Golden — Adds Golden Parvos Glyph
+• 1999-VOICEPLAY — Adds Big Bytes Pizza Glyph
+• 1999-QUINCY — Adds Party CD Glyph
+• WF-Ironmouse — Adds Awlspan Syandanna, Ghost Kuaka Floof, Daybreak Palette
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/warframe/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 WARFRAME ACTIVE CODES (December 2026) — 5 WORKING TODAY!
+
+Top verified drops right now:
+• Golden — Adds Golden Parvos Glyph
+• 1999-VOICEPLAY — Adds Big Bytes Pizza Glyph
+• 1999-QUINCY — Adds Party CD Glyph
+• WF-Ironmouse — Adds Awlspan Syandanna, Ghost Kuaka Floof, Daybreak Palette
+
+Claim all 5 codes step-by-step here 👉 https://dailylootcodes.com/games/warframe/
 (Bookmark it — updates every 3 hours automatically!)
 ```
