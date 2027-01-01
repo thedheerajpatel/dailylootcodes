@@ -2,6 +2,37 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
+## Fruit Battlegrounds (1 Active) — https://dailylootcodes.com/games/fruit-battlegrounds/
+**Target:** r/roblox | #FruitBattlegrounds | FB Gaming Groups
+### X Post
+```text
+🚨 Fruit Battlegrounds NEW Codes (January 2027)! 1 active rewards verified today (incl. Angdk352k -> 500000 gems).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/fruit-battlegrounds/
+
+#FruitBattlegrounds #RobloxCodes
+```
+### Reddit Post
+**Title:** [January 2027] All 1 Working Fruit Battlegrounds Codes (Verified Today)
+```markdown
+Compiled and verified all **1 currently active Fruit Battlegrounds promo codes** today:
+
+• Angdk352k — 500000 gems
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/fruit-battlegrounds/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 FRUIT BATTLEGROUNDS ACTIVE CODES (January 2027) — 1 WORKING TODAY!
+
+Top verified drops right now:
+• Angdk352k — 500000 gems
+
+Claim all 1 codes step-by-step here 👉 https://dailylootcodes.com/games/fruit-battlegrounds/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
 ## Anime Reborn (33 Active) — https://dailylootcodes.com/games/anime-reborn/
 **Target:** r/AnimeReborn | #AnimeReborn | FB Gaming Groups
 ### X Post
@@ -258,42 +289,5 @@ Top verified drops right now:
 • THETIMEISNEAR — RerollShard-CB 400x Technique Shards
 
 Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-last-stand/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Warframe (5 Active) — https://dailylootcodes.com/games/warframe/
-**Target:** r/Warframe | #Warframe | FB Gaming Groups
-### X Post
-```text
-🚨 Warframe NEW Codes (January 2027)! 5 active rewards verified today (incl. Golden -> Adds Golden Parvos Glyph).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/warframe/
-
-#Warframe #GamingCodes
-```
-### Reddit Post
-**Title:** [January 2027] All 5 Working Warframe Codes (Verified Today)
-```markdown
-Compiled and verified all **5 currently active Warframe promo codes** today:
-
-• Golden — Adds Golden Parvos Glyph
-• 1999-VOICEPLAY — Adds Big Bytes Pizza Glyph
-• 1999-QUINCY — Adds Party CD Glyph
-• WF-Ironmouse — Adds Awlspan Syandanna, Ghost Kuaka Floof, Daybreak Palette
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/warframe/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 WARFRAME ACTIVE CODES (January 2027) — 5 WORKING TODAY!
-
-Top verified drops right now:
-• Golden — Adds Golden Parvos Glyph
-• 1999-VOICEPLAY — Adds Big Bytes Pizza Glyph
-• 1999-QUINCY — Adds Party CD Glyph
-• WF-Ironmouse — Adds Awlspan Syandanna, Ghost Kuaka Floof, Daybreak Palette
-
-Claim all 5 codes step-by-step here 👉 https://dailylootcodes.com/games/warframe/
 (Bookmark it — updates every 3 hours automatically!)
 ```
