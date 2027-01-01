@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:50:28+00:00",
+  "updated_at": "2027-01-01T21:38:28+00:00",
   "games": {
     "blox-fruits": {
       "slug": "blox-fruits",
@@ -170,7 +170,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "dress-to-impress": {
       "slug": "dress-to-impress",
@@ -253,7 +253,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-30T05:37:35+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "fisch": {
       "slug": "fisch",
@@ -376,7 +376,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "anime-vanguards": {
       "slug": "anime-vanguards",
@@ -430,7 +430,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "blue-lock-rivals": {
       "slug": "blue-lock-rivals",
@@ -517,7 +517,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "bee-swarm-simulator": {
       "slug": "bee-swarm-simulator",
@@ -640,7 +640,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "anime-defenders": {
       "slug": "anime-defenders",
@@ -823,7 +823,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "genshin-impact": {
       "slug": "genshin-impact",
@@ -926,7 +926,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-29T17:00:26+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "honkai-star-rail": {
       "slug": "honkai-star-rail",
@@ -1041,7 +1041,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-24T15:43:18+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "zenless-zone-zero": {
       "slug": "zenless-zone-zero",
@@ -1079,15 +1079,15 @@
           "reward": "W-Engine Energy Module ×1, Denny ×20000"
         },
         {
-          "code": "WITHCECILIA",
-          "reward": "Polychrome ×300, Senior Investigator Log ×2, W-Engine Energy Module ×3, Denny ×30,000"
-        },
-        {
           "code": "RETURN2ZZZ",
           "reward": "Polychrome ×60, Denny ×6,666"
         }
       ],
       "expired": [
+        {
+          "code": "WITHCECILIA",
+          "reward": "Polychrome ×300, Senior Investigator Log ×2, W-Engine Energy Module ×3, Denny ×30,000"
+        },
         {
           "code": "4BPDRBT459RH",
           "reward": "Expired promo reward"
@@ -1140,7 +1140,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-30T13:52:40+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "wuthering-waves": {
       "slug": "wuthering-waves",
@@ -1219,7 +1219,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "cookie-run-kingdom": {
       "slug": "cookie-run-kingdom",
@@ -1269,7 +1269,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "shindo-life": {
       "slug": "shindo-life",
@@ -1400,7 +1400,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "blade-ball": {
       "slug": "blade-ball",
@@ -1527,7 +1527,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "sols-rng": {
       "slug": "sols-rng",
@@ -1614,7 +1614,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-26T12:39:34+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "fruit-battlegrounds": {
       "slug": "fruit-battlegrounds",
@@ -1639,7 +1639,7 @@
       ],
       "new_drop_at": "2027-01-01T14:50:12+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "tower-defense-simulator": {
       "slug": "tower-defense-simulator",
@@ -1722,7 +1722,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "anime-adventures": {
       "slug": "anime-adventures",
@@ -1809,7 +1809,7 @@
       "new_codes": [],
       "new_drop_at": "",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "all-star-tower-defense": {
       "slug": "all-star-tower-defense",
@@ -1916,7 +1916,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-27T00:45:02+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "honkai-impact-3rd": {
       "slug": "honkai-impact-3rd",
@@ -1925,6 +1925,10 @@
       "category": "gacha",
       "is_trending": false,
       "active": [
+        {
+          "code": "OXXQNLNK3W",
+          "reward": "Durandal's Birthday Event"
+        },
         {
           "code": "ZYI8UOJY6Z",
           "reward": "Plan Your Next Stop with Vi"
@@ -2004,10 +2008,12 @@
           "reward": "⭐To Senadina⭐"
         }
       ],
-      "new_codes": [],
-      "new_drop_at": "2026-12-28T00:46:06+00:00",
+      "new_codes": [
+        "OXXQNLNK3W"
+      ],
+      "new_drop_at": "2027-01-01T21:38:11+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "dandys-world": {
       "slug": "dandys-world",
@@ -2086,7 +2092,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-23T15:42:40+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "doors": {
       "slug": "doors",
@@ -2241,7 +2247,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "grand-piece-online": {
       "slug": "grand-piece-online",
@@ -2328,7 +2334,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "dragon-adventures": {
       "slug": "dragon-adventures",
@@ -2427,7 +2433,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "afk-arena": {
       "slug": "afk-arena",
@@ -2550,7 +2556,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-13T18:01:14+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "anime-last-stand": {
       "slug": "anime-last-stand",
@@ -2649,7 +2655,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "ro-ghoul": {
       "slug": "ro-ghoul",
@@ -2671,7 +2677,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "solo-leveling-arise": {
       "slug": "solo-leveling-arise",
@@ -2697,7 +2703,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "reverse-1999": {
       "slug": "reverse-1999",
@@ -2717,6 +2723,22 @@
         {
           "code": "GachaGaming1999",
           "reward": "Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3"
+        },
+        {
+          "code": "SilverJubilee",
+          "reward": "Clear Drop 30 Jar of Picrasma Candy 1 Sharpodonty 20000 Enlighten II 10"
+        },
+        {
+          "code": "HappyNewYear2027",
+          "reward": "Clear Drop 30 Jar of Picrasma Candy 1 Dust 15000 Sharpodonty 15000 Simple Insight Package 2 Moment of Dissonance 3"
+        },
+        {
+          "code": "CheersToCreators",
+          "reward": "Clear Drop 30 Jar of Picrasma Candy 1 Dust 15000 Sharpodonty 15000 Simple Insight Package 2 Enlighten II 10"
+        },
+        {
+          "code": "TheFirstChiming",
+          "reward": "Clear Drop 30 Jar of Picrasma Candy 1 Dust 15000 Sharpodonty 15000 Simple Insight Package 2 Bottle of Pages 3"
         },
         {
           "code": "LegendoftheGrail",
@@ -2829,10 +2851,15 @@
           "reward": "Clear Drop 30 Jar of Picrasma Candy 1 Sharpodonty 20000 Dust 20000"
         }
       ],
-      "new_codes": [],
-      "new_drop_at": "2026-12-18T18:39:01+00:00",
+      "new_codes": [
+        "SilverJubilee",
+        "HappyNewYear2027",
+        "CheersToCreators",
+        "TheFirstChiming"
+      ],
+      "new_drop_at": "2027-01-01T21:38:11+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "warframe": {
       "slug": "warframe",
@@ -2927,7 +2954,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-14T09:07:44+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "king-legacy": {
       "slug": "king-legacy",
@@ -3005,7 +3032,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-22T15:05:32+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "anime-reborn": {
       "slug": "anime-reborn",
@@ -3212,7 +3239,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-15T13:22:19+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "99-nights-in-the-forest": {
       "slug": "99-nights-in-the-forest",
@@ -3243,7 +3270,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-15T13:22:19+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "pressure": {
       "slug": "pressure",
@@ -3330,7 +3357,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-25T17:13:27+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     },
     "infinity-nikki": {
       "slug": "infinity-nikki",
@@ -3413,7 +3440,7 @@
       "new_codes": [],
       "new_drop_at": "2026-12-22T15:05:32+00:00",
       "verified_date": "Jan 01, 2027",
-      "last_checked": "2027-01-01T14:50:28+00:00"
+      "last_checked": "2027-01-01T21:38:28+00:00"
     }
   }
 }

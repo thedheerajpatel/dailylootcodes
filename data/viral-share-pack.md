@@ -2,6 +2,80 @@
 
 Ready-to-post snippets for X, Reddit, and Facebook Gaming Groups when codes spike or Livestreams drop.
 
+## Reverse: 1999 (20 Active) — https://dailylootcodes.com/games/reverse-1999/
+**Target:** r/Reverse1999 | #Reverse1999 | FB Gaming Groups
+### X Post
+```text
+🚨 Reverse: 1999 NEW Codes (January 2027)! 20 active rewards verified today (incl. 5YRBRF9 -> Dust 19,999 Sharpodonty 19,999 Simple In).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/reverse-1999/
+
+#Reverse1999 #GamingCodes
+```
+### Reddit Post
+**Title:** [January 2027] All 20 Working Reverse: 1999 Codes (Verified Today)
+```markdown
+Compiled and verified all **20 currently active Reverse: 1999 promo codes** today:
+
+• 5YRBRF9 — Dust 19,999 Sharpodonty 19,999 Simple Insight Package 3
+• 1999GIFT — Clear Drop 50 Dust 19,999
+• GachaGaming1999 — Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3
+• SilverJubilee — Clear Drop 30 Jar of Picrasma Candy 1 Sharpodonty 20000 Enlighten II 10
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/reverse-1999/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 REVERSE: 1999 ACTIVE CODES (January 2027) — 20 WORKING TODAY!
+
+Top verified drops right now:
+• 5YRBRF9 — Dust 19,999 Sharpodonty 19,999 Simple Insight Package 3
+• 1999GIFT — Clear Drop 50 Dust 19,999
+• GachaGaming1999 — Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3
+• SilverJubilee — Clear Drop 30 Jar of Picrasma Candy 1 Sharpodonty 20000 Enlighten II 10
+
+Claim all 20 codes step-by-step here 👉 https://dailylootcodes.com/games/reverse-1999/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
+## Honkai Impact 3rd (5 Active) — https://dailylootcodes.com/games/honkai-impact-3rd/
+**Target:** r/gachagaming | #HonkaiImpact3rd | FB Gaming Groups
+### X Post
+```text
+🚨 Honkai Impact 3rd NEW Codes (January 2027)! 5 active rewards verified today (incl. OXXQNLNK3W -> Durandal's Birthday Event).
+
+Full verified list + 1-tap copy 👇
+https://dailylootcodes.com/games/honkai-impact-3rd/
+
+#HonkaiImpact3rd #GamingCodes
+```
+### Reddit Post
+**Title:** [January 2027] All 5 Working Honkai Impact 3rd Codes (Verified Today)
+```markdown
+Compiled and verified all **5 currently active Honkai Impact 3rd promo codes** today:
+
+• OXXQNLNK3W — Durandal's Birthday Event
+• ZYI8UOJY6Z — Plan Your Next Stop with Vi
+• JQSMMXE5TO — Griseo's Birthday Event
+• SEEYOU2027 — 📝 Time Together: Year-End Messages
+
+Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/honkai-impact-3rd/
+```
+### Facebook Group / WhatsApp / Discord
+```text
+🎁 HONKAI IMPACT 3RD ACTIVE CODES (January 2027) — 5 WORKING TODAY!
+
+Top verified drops right now:
+• OXXQNLNK3W — Durandal's Birthday Event
+• ZYI8UOJY6Z — Plan Your Next Stop with Vi
+• JQSMMXE5TO — Griseo's Birthday Event
+• SEEYOU2027 — 📝 Time Together: Year-End Messages
+
+Claim all 5 codes step-by-step here 👉 https://dailylootcodes.com/games/honkai-impact-3rd/
+(Bookmark it — updates every 3 hours automatically!)
+```
+
 ## Fruit Battlegrounds (1 Active) — https://dailylootcodes.com/games/fruit-battlegrounds/
 **Target:** r/roblox | #FruitBattlegrounds | FB Gaming Groups
 ### X Post
@@ -104,43 +178,6 @@ Top verified drops right now:
 • REPRESSED — Stardust 10
 
 Claim all 20 codes step-by-step here 👉 https://dailylootcodes.com/games/doors/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Reverse: 1999 (16 Active) — https://dailylootcodes.com/games/reverse-1999/
-**Target:** r/Reverse1999 | #Reverse1999 | FB Gaming Groups
-### X Post
-```text
-🚨 Reverse: 1999 NEW Codes (January 2027)! 16 active rewards verified today (incl. 5YRBRF9 -> Dust 19,999 Sharpodonty 19,999 Simple In).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/reverse-1999/
-
-#Reverse1999 #GamingCodes
-```
-### Reddit Post
-**Title:** [January 2027] All 16 Working Reverse: 1999 Codes (Verified Today)
-```markdown
-Compiled and verified all **16 currently active Reverse: 1999 promo codes** today:
-
-• 5YRBRF9 — Dust 19,999 Sharpodonty 19,999 Simple Insight Package 3
-• 1999GIFT — Clear Drop 50 Dust 19,999
-• GachaGaming1999 — Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3
-• LegendoftheGrail — Clear Drop 30 Simple Insight Package 2 Enlighten III 3 Sharpodonty 20000
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/reverse-1999/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 REVERSE: 1999 ACTIVE CODES (January 2027) — 16 WORKING TODAY!
-
-Top verified drops right now:
-• 5YRBRF9 — Dust 19,999 Sharpodonty 19,999 Simple Insight Package 3
-• 1999GIFT — Clear Drop 50 Dust 19,999
-• GachaGaming1999 — Picrasma Candy 1 Simple Insight Casket 1 Enlighten II 5 Dust 15000 Moment of Dissonance 3
-• LegendoftheGrail — Clear Drop 30 Simple Insight Package 2 Enlighten III 3 Sharpodonty 20000
-
-Claim all 16 codes step-by-step here 👉 https://dailylootcodes.com/games/reverse-1999/
 (Bookmark it — updates every 3 hours automatically!)
 ```
 
@@ -252,42 +289,5 @@ Top verified drops right now:
 • Justyblox — 1 Justyblox Preset Potion
 
 Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/dragon-adventures/
-(Bookmark it — updates every 3 hours automatically!)
-```
-
-## Anime Last Stand (6 Active) — https://dailylootcodes.com/games/anime-last-stand/
-**Target:** r/AnimeLastStand | #AnimeLastStand | FB Gaming Groups
-### X Post
-```text
-🚨 Anime Last Stand NEW Codes (January 2027)! 6 active rewards verified today (incl. VALENTINEBUGS -> ShardLock 100x Shard Locks).
-
-Full verified list + 1-tap copy 👇
-https://dailylootcodes.com/games/anime-last-stand/
-
-#AnimeLastStand #RobloxCodes
-```
-### Reddit Post
-**Title:** [January 2027] All 6 Working Anime Last Stand Codes (Verified Today)
-```markdown
-Compiled and verified all **6 currently active Anime Last Stand promo codes** today:
-
-• VALENTINEBUGS — ShardLock 100x Shard Locks
-• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
-• Update84! — PremiumShard 25x Premium Shards
-• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
-
-Full active + expired tracker (auto-checked every 3h): https://dailylootcodes.com/games/anime-last-stand/
-```
-### Facebook Group / WhatsApp / Discord
-```text
-🎁 ANIME LAST STAND ACTIVE CODES (January 2027) — 6 WORKING TODAY!
-
-Top verified drops right now:
-• VALENTINEBUGS — ShardLock 100x Shard Locks
-• HAPPYVALENTINESDAY — ShardLock 30x Shard Locks
-• Update84! — PremiumShard 25x Premium Shards
-• THETIMEISNEAR — RerollShard-CB 400x Technique Shards
-
-Claim all 6 codes step-by-step here 👉 https://dailylootcodes.com/games/anime-last-stand/
 (Bookmark it — updates every 3 hours automatically!)
 ```
