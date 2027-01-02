@@ -10,7 +10,7 @@ Live 24×7 automated tracker indexing **317 verified active promo codes** across
 - **2026 Gaming Codes Statistics (Dataset):** https://dailylootcodes.com/gaming-codes-statistics-2026/
 - **RSS / MRSS Feed:** https://dailylootcodes.com/feed.xml
 
-## Tracked Games (January 01, 2027)
+## Tracked Games (January 02, 2027)
 
 | Game | Platform | Active Codes | Live Page |
 | :--- | :--- | :--- | :--- |
